@@ -39,8 +39,62 @@ def _cutout(path, max_w, max_h):
     return rgba.resize((int(rgba.width * s), int(rgba.height * s)), Image.LANCZOS)
 
 
+def title_layer(t, top, maxw, maxcap, palette, outline=(29, 42, 107), stretch=1.15):
+    """Big glossy title with no box behind it: each letter its own bright color, white ring,
+    thick dark outline and a soft shadow. Works on busy backgrounds (skill rule 3)."""
+    import cv2
+    from scipy import ndimage as ndi
+    from covers import CAP, UPM, disk
+    ls = 0.03
+    size = min(maxw / adv(t, ls), maxcap / (CAP / UPM * stretch))
+    cap = size * CAP / UPM * stretch; ty = top + cap
+    body = text(t, W / 2, ty, size, '#000', ls=ls,
+                extra=f'transform="translate(0 {ty}) scale(1 {stretch}) translate(0 {-ty})"')
+    A = np.array(render(body).split()[3]).astype(np.float32) / 255
+    Ab = A > 0.5; Fh = ndi.binary_fill_holes(Ab)
+    rw, rp = max(12, int(size * 0.075)), max(24, int(size * 0.15))
+    white = cv2.dilate(Fh.astype(np.uint8), disk(rw)).astype(bool)
+    dark = cv2.dilate(Fh.astype(np.uint8), disk(rp)).astype(bool)
+    soft = lambda m, s=1.2: cv2.GaussianBlur(m.astype(np.float32), (0, 0), s)
+    lay = np.zeros((H, W, 4), np.float32)
+
+    def put(ma, rgb):
+        a = ma[..., None]; lay[..., :3] = lay[..., :3] * (1 - a) + np.array(rgb, np.float32) * a
+        lay[..., 3:] = lay[..., 3:] * (1 - a) + a
+    put(soft(dark), outline); put(soft(white), (255, 255, 255))
+    # one color per letter, left to right (letters = connected blobs of the filled shape)
+    lab, n = ndi.label(cv2.dilate(Fh.astype(np.uint8), disk(3)))
+    order = sorted(range(1, n + 1), key=lambda i: np.where(lab == i)[1].min())
+    y0, y1 = np.where(Ab.any(1))[0][[0, -1]]
+    tt = np.clip((np.arange(H) - y0) / max(1, y1 - y0), 0, 1)[:, None]
+    fill = np.zeros((H, W, 3), np.float32)
+    for j, i in enumerate(order):
+        c = np.array(_hex(palette[j % len(palette)]), np.float32)
+        light = c + (255 - c) * 0.45
+        m = lab == i
+        col = light[None, :] * (1 - tt) + c[None, :] * tt          # H x 3 vertical gloss
+        fill[m] = np.broadcast_to(col[:, None, :], (H, W, 3))[m]
+    a = A[..., None]; lay[..., :3] = lay[..., :3] * (1 - a) + fill * a; lay[..., 3:] = np.maximum(lay[..., 3:], a)
+    hi = Ab & ~np.roll(Ab, int(size * 0.08), axis=0); hi = cv2.erode(hi.astype(np.uint8), disk(5)).astype(bool)
+    ha = cv2.GaussianBlur(hi.astype(np.float32), (0, 0), 5) * 0.6 * A
+    lay[..., :3] = lay[..., :3] * (1 - ha[..., None]) + 255 * ha[..., None]
+    TL = Image.fromarray((lay * np.array([1, 1, 1, 255], np.float32)).clip(0, 255).astype(np.uint8), 'RGBA')
+    sh = Image.fromarray((soft(dark, 1) * 255).astype(np.uint8))
+    return TL, sh, ty + 0.16 * size * stretch
+
+
+def _glow(alpha, radius=28, strength=1.0):
+    """White halo around a shape (alpha mask, full canvas size)."""
+    g = alpha.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(radius))
+    g = g.point(lambda v: min(255, int(v * 2.2 * strength)))
+    out = Image.new('RGBA', alpha.size, (255, 255, 255, 0)); out.putalpha(g); return out
+
+
 def _title_block(c):
-    TL, sh, sub_y = bubbly_title(c['title'], 300, 2230, c.get('maxcap', 330), tuple(c['c_top']), tuple(c['c_bot']))
+    if c.get('palette'):
+        TL, sh, sub_y = title_layer(c['title'], 290, 2300, c.get('maxcap', 340), c['palette'])
+    else:
+        TL, sh, sub_y = bubbly_title(c['title'], 300, 2230, c.get('maxcap', 330), tuple(c['c_top']), tuple(c['c_bot']))
     ss = min(120, 1900 / adv(c['subtitle'], 0.01))
     return TL, sh, sub_y, ss
 
@@ -50,12 +104,12 @@ def front(book, out, art_dir):
     TL, sh, sub_y, ss = _title_block(c)
     if c.get('style', 'flat') == 'scene':
         base = prep_art(os.path.join(art_dir, c['art']))
-        al = np.array(TL.split()[3]); ys = np.where(al.max(1) > 40)[0]; xs = np.where(al.max(0) > 40)[0]
-        top, bot, x0, x1 = ys[0] - 50, sub_y + ss + 60, xs[0] - 60, xs[-1] + 60
-        P = render(f'<rect x="{x0}" y="{top}" width="{x1 - x0}" height="{bot - top}" rx="70" '
-                   f'fill="{NAVY}" fill-opacity="0.88" stroke="#fff" stroke-width="12"/>')
-        base.alpha_composite(shadow_from(P.split()[3], 0, 24, 30, 0.45)); base.alpha_composite(P)
-        sub = text(c['subtitle'], W / 2, sub_y + ss, ss, '#FFE066', [], 0.01)
+        # no box behind the title (skill rule 2): darken the sky a little at the top instead
+        depth = int(sub_y + ss + 200)
+        g = np.zeros((H, W), np.float32); g[:depth] = np.linspace(0.38, 0, depth)[:, None]
+        tint = Image.new('RGBA', (W, H), _hex(c.get('sky_tint', '#0b3a8a')) + (0,))
+        tint.putalpha(Image.fromarray((g * 255).astype(np.uint8))); base.alpha_composite(tint)
+        sub = text(c['subtitle'], W / 2, sub_y + ss, ss, '#ffffff', [(NAVY, 0.26 * ss)], 0.01)
     else:
         base = Image.new('RGBA', (W, H), _hex(c['bg']) + (255,))
         # soft lighter circle behind the characters
@@ -83,8 +137,10 @@ def _qr(url, size):
     return q.make_image(fill_color='black', back_color='white').convert('RGBA').resize((size, size), Image.NEAREST)
 
 
-def shelf(bg, this_key, picks=None, y0=1960, y1=2760):
-    """Draw the 'more books in the series' panel onto bg (RGBA back cover)."""
+def shelf(bg, this_key, picks=None, top=1990):
+    """Series shelf on the back cover: 3 other books fanned out like a hand of cards,
+    overlapping, each with a glowing white halo. No box behind them. QR code to the right once
+    series.json has qr_url."""
     s = load_series()
     others = [b for b in s['books'] if b['key'] != this_key and os.path.exists(os.path.join(SERIES, b['cover']))]
     if picks:
@@ -93,37 +149,46 @@ def shelf(bg, this_key, picks=None, y0=1960, y1=2760):
     if not others:
         return
     qr = s.get('qr_url', '').strip()
-    P = render(f'<rect x="110" y="{y0}" width="{W - 220}" height="{y1 - y0}" rx="60" fill="#ffffff" fill-opacity="0.93" '
-               f'stroke="{PUR}" stroke-width="8"/>'
-               + text(s.get('shelf_heading', 'More books in the series'), W / 2, y0 + 105, 74, PUR, [], 0.01))
-    bg.alpha_composite(shadow_from(P.split()[3], 0, 16, 20, 0.3)); bg.alpha_composite(P)
-    ch = y1 - y0 - 190; cw = int(ch / 1.294)
-    n = len(others) + (1 if qr else 0)
-    span = W - 220 - 160
-    gap = (span - n * cw) / max(1, n - 1) if n > 1 else 0
-    gap = min(gap, 170)
-    total = n * cw + (n - 1) * gap
-    x = (W - total) / 2; top = y0 + 150
+    cx_fan = 900 if qr else 1060         # keep clear of the barcode box (bottom right)
+    head_cx = cx_fan
+    hs = min(76, 1500 / adv(s.get('shelf_heading', ''), 0.01))
+    H1 = render(text(s.get('shelf_heading', 'More books in the series'), head_cx, top, hs, '#ffffff',
+                     [(PUR, 0.16 * hs)], 0.02))
+    bg.alpha_composite(_glow(H1.split()[3], 22, 0.8)); bg.alpha_composite(H1)
+    cw, ch = 470, 608
+    n = len(others)
+    rots = {1: [0], 2: [-6, 6], 3: [-9, 0, 9]}[n]
+    dx = {1: [0], 2: [-260, 260], 3: [-400, 0, 400]}[n]
+    dy = {1: [0], 2: [30, 30], 3: [50, 0, 50]}[n]
+    order = [0, 2, 1] if n == 3 else list(range(n))     # middle card on top
+    cards = {}
     for i, b in enumerate(others):
         im = Image.open(os.path.join(SERIES, b['cover'])).convert('RGBA').resize((cw, ch), Image.LANCZOS)
-        rot = (-4, 0, 4)[i] if len(others) == 3 and not qr else 0
-        card = Image.new('RGBA', (cw + 16, ch + 16), (255, 255, 255, 255)); card.paste(im, (8, 8))
-        card = card.rotate(rot, expand=True, resample=Image.BICUBIC)
-        sa = Image.new('L', (W, H), 0); sa.paste(card.split()[3], (int(x), top))
-        bg.alpha_composite(shadow_from(sa, 8, 14, 14, 0.35)); bg.alpha_composite(card, (int(x), top))
-        x += cw + gap
+        card = Image.new('RGBA', (cw + 20, ch + 20), (255, 255, 255, 255)); card.paste(im, (10, 10))
+        cards[i] = card.rotate(rots[i], expand=True, resample=Image.BICUBIC)
+    for i in order:
+        c = cards[i]
+        x, y = int(cx_fan + dx[i] - c.width / 2), int(top + 60 + dy[i])
+        a = Image.new('L', (W, H), 0); a.paste(c.split()[3], (x, y))
+        bg.alpha_composite(_glow(a, 30, 1.0))
+        bg.alpha_composite(shadow_from(a, 6, 16, 16, 0.35))
+        bg.alpha_composite(c, (x, y))
     if qr:
-        q = _qr(qr, int(cw * 0.95))
-        qy = top + (ch - q.height) // 2 - 30
-        bg.alpha_composite(q, (int(x + (cw - q.width) / 2), qy))
-        bg.alpha_composite(render(text(s.get('qr_label', 'Scan to see every book'), x + cw / 2, qy + q.height + 70, 46, PUR, [], 0)))
+        q = _qr(qr, 380)
+        qx, qy = 2080 - 190, top + 120
+        qa = Image.new('L', (W, H), 0); qa.paste(Image.new('L', q.size, 255), (qx, qy))
+        bg.alpha_composite(_glow(qa, 26, 1.0)); bg.alpha_composite(q, (qx, qy))
+        L = render(text(s.get('qr_label', 'Scan to see every book'), 2080, qy + 450, 46, '#ffffff', [(PUR, 12)], 0))
+        bg.alpha_composite(L)
 
 
 def back(book, page_pdfs, out, art_dir):
     c = book['cover']
     if c.get('style', 'flat') == 'scene' and c.get('back_art'):
         bg = prep_art(os.path.join(art_dir, c['back_art'])).convert('RGB')
-        bg = Image.blend(bg, Image.new('RGB', (W, H), (255, 255, 255)), 0.10).convert('RGBA')
+        if c.get('back_blur'):
+            bg = bg.filter(ImageFilter.GaussianBlur(c['back_blur']))
+        bg = Image.blend(bg, Image.new('RGB', (W, H), (255, 255, 255)), c.get('back_fade', 0.10)).convert('RGBA')
     else:
         col = np.array(_hex(c['bg']), float); col = (col * 0.75 + 255 * 0.25).astype(int)
         bg = Image.new('RGBA', (W, H), tuple(col) + (255,))
@@ -137,7 +202,7 @@ def back(book, page_pdfs, out, art_dir):
         body += (f'<text x="{W/2}" y="{y}" text-anchor="middle" font-family="Andika" font-weight="bold" '
                  f'font-size="56" fill="#fff">{html.escape(ln)}</text>')
         y += 78
-    pills = ''.join(pill(cx, 1830, 640, 130, lab, 60, fill=f, dash=d)
+    pills = ''.join(pill(cx, 1700, 640, 130, lab, 60, fill=f, dash=d)
                     for cx, lab, f, d in zip((520, 1275, 2030), c['features'],
                                              ('#FFC2DA', '#BDE7FF', '#FFE066'), ('#E05A92', '#3A9BD9', '#E0A800')))
     barcode = '<rect x="1830" y="2825" width="690" height="440" rx="24" fill="#fff"/>'
@@ -151,7 +216,7 @@ def back(book, page_pdfs, out, art_dir):
         card = page_thumb(p, tw).rotate(rot, expand=True, resample=Image.BICUBIC)
         sh = Image.new('RGBA', card.size, (40, 0, 60, 0))
         sh.putalpha(card.split()[3].filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * .35)))
-        x = int(W / 2 + (i - 1) * 650 - card.width / 2); yy = 1330 - card.height // 2 + (25 if i != 1 else 0)
+        x = int(W / 2 + (i - 1) * 650 - card.width / 2); yy = 1235 - card.height // 2 + (25 if i != 1 else 0)
         bg.alpha_composite(sh, (x + 12, yy + 20)); bg.alpha_composite(card, (x, yy))
     shelf(bg, book['key'], c.get('shelf'))
     bg.convert('RGB').save(out)

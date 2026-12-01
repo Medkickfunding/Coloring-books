@@ -152,7 +152,7 @@ paras = [['Dinosaurs lived millions of years ago.', 'Some were as small as a chi
          ['Every page has a fun fact.', 'Read it together before you color.'],
          ['Ask a question:', 'What color do you think this dino was?'],
          ['Nobody knows for sure,', 'so any color is the right color!'],
-         ['Using markers? Slip a sheet of paper', 'behind the page to keep the next one clean.'],
+         ['Using markers? Every picture has a blank back,', 'so colors that bleed through will not spoil the next one.'],
          ['When a page is done, say the', 'dinosaur name out loud. ROAR!'],
          ['Our dinos are drawn cute and simple for little hands.', 'Real dinosaurs looked a bit different!']]
 y = 170

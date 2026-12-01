@@ -14,7 +14,7 @@ def one(i):
     src = f'fixed/{k}.png' if k in FIXED else f'raw/{k}.webp'
     cv2.imwrite(t, cv2.imread(src))
     deframe(t, t, frac=0.35, pad=34)
-    b.build(t, n, f, f'pages/p{i+1:02d}.pdf', page_no=i + 5, frame=(k not in NOFRAME))
+    b.build(t, n, f, f'pages/p{i+1:02d}.pdf', page_no=5 + 2 * i, frame=(k not in NOFRAME))
     return k
 
 if __name__ == '__main__':
