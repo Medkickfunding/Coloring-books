@@ -11,3 +11,9 @@ Build scripts for the KDP kids coloring book series (8.5 x 11, black and white i
 Each book folder has `raw/` (AI line art from Qwen-Image), `fixed/` (hand-corrected pictures that override raw), a list file with names and fun facts, a `build_*.py` for picture pages and a `front_*.py` for the front pages. Built pages and PDFs are not stored here; rerun the scripts to make them.
 
 The Dinosaurs dedication name lives in `books/dino/dedication_name.txt`, which is git-ignored so it stays private.
+
+## Also in this repo
+
+- `skills/` the Claude skills used for this series: `kdp-coloring-book-builder` (how to research, build and publish a book), `kids-coloring-cover-design` (cover rules from the top 40 study) and `human-writing-rules` (writing style for all text).
+- `research/` niche notes and the top 40 best-seller study: analysis, data table (CSV) and the 40 front covers.
+- `listings/` Amazon listing text for each book.
