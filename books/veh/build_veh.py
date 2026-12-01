@@ -1,0 +1,26 @@
+import sys, os, cv2
+sys.path.insert(0, '/home/claude/book')
+import build_page as b
+from deframe import deframe
+from vehlist import V as D
+from concurrent.futures import ProcessPoolExecutor
+os.makedirs('prep', exist_ok=True); os.makedirs('pages', exist_ok=True)
+import os
+FIXED = {f[:-4] for f in os.listdir('fixed') if f.endswith('.png')}
+NOFRAME = set()
+
+def one(i):
+    k, n, f, _ = D[i]
+    t = f'prep/{k}.png'
+    src = f'fixed/{k}.png' if k in FIXED else f'raw/{k}.webp'
+    cv2.imwrite(t, cv2.imread(src))
+    deframe(t, t, frac=0.8, pad=34)
+    b.build(t, n, f, f'pages/p{i+1:02d}.pdf', page_no=5 + 2 * i, frame=(k not in NOFRAME))
+    return k
+
+if __name__ == '__main__':
+    keys = sys.argv[1:]
+    idx = [i for i, d in enumerate(D) if not keys or d[0] in keys]
+    with ProcessPoolExecutor(8) as ex:
+        for k in ex.map(one, idx): print(k, end=' ', flush=True)
+    print()

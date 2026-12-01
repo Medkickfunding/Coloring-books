@@ -1,0 +1,4 @@
+# Downloads made 2026-11-28 from Chrome Browser 2, in order (generic "image - 2026-11-28T....webp" names), all newer than veh-pics/.marker
+# Earlier: veh-pics/ has policecar, ambulance(old, double mouth - replace), schoolbus, dumptruck; Downloads has veh_excavator.webp; maybe veh_bulldozer.webp
+# Stray file "image - 2026-11-27T100027.789.webp" (15:00:27 UTC Nov 27) = misclick, ignore. Also one cementmixer from Browser1 UI test may not exist.
+cementmixer crane tractor garbagetruck towtruck monstertruck racecar taxi pickuptruck icecreamtruck deliveryvan camper motorcycle bicycle scooter skateboard helicopter hotairballoon rocket spaceshuttle jet seaplane blimp sailboat tugboat cruiseship submarine speedboat canoe fireboat steamtrain subway cablecar trolley forklift streetsweeper snowplow combine mailtruck bigrig car ambulance bulldozer
