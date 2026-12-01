@@ -17,3 +17,8 @@ The Dinosaurs dedication name lives in `books/dino/dedication_name.txt`, which i
 - `skills/` the Claude skills used for this series: `kdp-coloring-book-builder` (how to research, build and publish a book), `kids-coloring-cover-design` (cover rules from the top 40 study) and `human-writing-rules` (writing style for all text).
 - `research/` niche notes and the top 40 best-seller study: analysis, data table (CSV) and the 40 front covers.
 - `listings/` Amazon listing text for each book.
+
+## Making the next book
+
+Use the series toolkit in `series/` (see `series/README.md`). One command starts a book, one builds it,
+and every back cover shows 3 other books in the series, with a QR code once the series link is set.

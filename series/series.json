@@ -1,0 +1,36 @@
+{
+  "series": "Little Artist Coloring Club",
+  "shelf_heading": "Collect the whole Little Artist Coloring Club!",
+  "qr_url": "",
+  "qr_label": "Scan to see every book",
+  "books": [
+    {
+      "key": "baby-animals",
+      "title": "Baby Animals",
+      "ages": "3-5",
+      "cover": "shelf/baby-animals.jpg",
+      "amazon_url": ""
+    },
+    {
+      "key": "color-and-say",
+      "title": "Color & Say!",
+      "ages": "2-5",
+      "cover": "shelf/color-and-say.jpg",
+      "amazon_url": ""
+    },
+    {
+      "key": "dinosaurs",
+      "title": "Dinosaurs",
+      "ages": "4-7",
+      "cover": "shelf/dinosaurs.jpg",
+      "amazon_url": ""
+    },
+    {
+      "key": "things-that-go",
+      "title": "Things That Go",
+      "ages": "4-7",
+      "cover": "shelf/things-that-go.jpg",
+      "amazon_url": ""
+    }
+  ]
+}
