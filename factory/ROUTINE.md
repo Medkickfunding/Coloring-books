@@ -17,8 +17,10 @@ Book factory run for the Little Artist Coloring Club (repo Medkickfunding/colori
    Fill every TODO in the new books/KEY/subjects.py and book.json, in the style of books/ocean-animals
    (facts books) or books/unicorns (names books). Check each fun fact with a web search and drop any you cannot confirm.
    Then run `python3 factory/factory.py prompts KEY`. Commit and push to main.
-4. Start the picture run: `python3 factory/factory.py ready` names the book, then
-   `gh api -X POST repos/Medkickfunding/coloring-books/actions/workflows/factory.yml/dispatches -f ref=main -f "inputs[key]=KEY"`.
+4. The picture run starts by itself on GitHub every Monday and Thursday at 6 AM New York and takes the book
+   `python3 factory/factory.py ready` names. If a book is ready and today's run already finished with nothing to do,
+   start it once with `gh api -X POST repos/Medkickfunding/Coloring-books/actions/workflows/factory.yml/dispatches -f ref=main`.
+   If that call is refused, say in the post that he can press Run workflow on the Actions tab.
 5. Post one short message: which book is ready to upload (with where the zip is), which book is being drawn,
    and the count toward the goal from `python3 factory/factory.py status`.
 

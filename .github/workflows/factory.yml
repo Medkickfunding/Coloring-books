@@ -1,11 +1,13 @@
 # Book factory: makes the pictures for one book, checks them, builds the
 # interior, cover and listing, and saves the KDP upload package.
-# Nothing here runs on its own. It starts only when someone presses
-# "Run workflow" on GitHub, or the app's twice-a-week routine starts it.
-# It needs the HF_TOKEN secret (see factory/README.md). It never uploads to KDP.
+# It runs Monday and Thursday mornings, or when someone presses "Run workflow".
+# Until the HF_TOKEN secret is added (see factory/README.md) every run just stops
+# quietly with nothing made. It never uploads to KDP and never spends money.
 name: Book factory
 
 on:
+  schedule:
+    - cron: "0 11 * * 1,4"
   workflow_dispatch:
     inputs:
       key:
@@ -33,45 +35,47 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Stop if the Hugging Face token is missing
+      - name: Check the Hugging Face token and pick the book
+        id: pick
         run: |
           if [ -z "$HF_TOKEN" ]; then
-            echo "HF_TOKEN secret is not set. See factory/README.md, step 2."; exit 1
+            echo "HF_TOKEN secret is not set yet. See factory/README.md, step 2. Stopping with nothing made."
+            echo "go=no" >> "$GITHUB_OUTPUT"; exit 0
           fi
+          KEY="${{ inputs.key }}"
+          if [ -z "$KEY" ]; then
+            KEY=$(python3 factory/factory.py ready) || { echo "No book is ready for pictures yet."; echo "go=no" >> "$GITHUB_OUTPUT"; exit 0; }
+          fi
+          echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          echo "go=yes" >> "$GITHUB_OUTPUT"
+          echo "Book: $KEY"
 
       - uses: actions/setup-python@v5
+        if: steps.pick.outputs.go == 'yes'
         with:
           python-version: "3.11"
 
       - name: Install tools
+        if: steps.pick.outputs.go == 'yes'
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q poppler-utils qpdf
           bash series/setup.sh
           pip install -q gradio_client
 
-      - name: Pick the book
-        id: pick
-        run: |
-          KEY="${{ inputs.key }}"
-          if [ -z "$KEY" ]; then
-            KEY=$(python3 factory/factory.py ready)
-          fi
-          echo "key=$KEY" >> "$GITHUB_OUTPUT"
-          echo "Book: $KEY"
-
       - name: Make pictures (Artist)
+        if: steps.pick.outputs.go == 'yes'
         run: python3 factory/factory.py images ${{ steps.pick.outputs.key }} --live
 
       - name: Check pictures (Inspector)
-        if: inputs.pictures_only != 'yes'
+        if: steps.pick.outputs.go == 'yes' && inputs.pictures_only != 'yes'
         run: python3 factory/factory.py qc ${{ steps.pick.outputs.key }}
 
       - name: Build and package (Builder and Packer)
-        if: inputs.pictures_only != 'yes'
+        if: steps.pick.outputs.go == 'yes' && inputs.pictures_only != 'yes'
         run: python3 factory/factory.py package ${{ steps.pick.outputs.key }} --rebuild
 
       - name: Save pictures and tracker back to the repo
-        if: always()
+        if: always() && steps.pick.outputs.go == 'yes'
         run: |
           git config user.name "book-factory"
           git config user.email "book-factory@users.noreply.github.com"
@@ -80,7 +84,7 @@ jobs:
           git push || echo "Push skipped"
 
       - name: Keep the upload package
-        if: always()
+        if: always() && steps.pick.outputs.go == 'yes'
         uses: actions/upload-artifact@v4
         with:
           name: kdp-package-${{ steps.pick.outputs.key }}

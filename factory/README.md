@@ -18,7 +18,8 @@ Stages: idea, planned, pictures, checked, built, packaged, uploaded, in_review, 
 
 ## Setup (once, about 5 minutes)
 
-Nothing makes pictures until you do steps 1 and 2. Until then every command is a dry run.
+Nothing makes pictures until you do steps 1 and 2. After that, GitHub makes the next book's pictures by itself
+every Monday and Thursday at 6 AM New York. Before that, those runs stop with nothing made.
 
 1. Make a Hugging Face token.
    - Go to huggingface.co and sign in as drbizanti.
