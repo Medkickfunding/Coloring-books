@@ -1,0 +1,165 @@
+{
+  "updated": "2026-12-04",
+  "goal": 48,
+  "books_per_week": 2,
+  "live": 0,
+  "in_review": 2,
+  "uploaded": 0,
+  "done": 4,
+  "waiting_for_upload": [
+    {
+      "key": "dinosaurs",
+      "title": "Dinosaurs"
+    },
+    {
+      "key": "things-that-go",
+      "title": "Things That Go"
+    }
+  ],
+  "in_progress": [
+    {
+      "key": "ocean-animals",
+      "title": "Ocean Animals",
+      "stage": "planned",
+      "week": "2026-12-07"
+    },
+    {
+      "key": "unicorns",
+      "title": "Unicorns",
+      "stage": "planned",
+      "week": "2026-12-07"
+    }
+  ],
+  "weeks_left": 22,
+  "finish_by": "2027-05-07",
+  "niches": [
+    {
+      "id": "toddler",
+      "name": "Toddler first coloring",
+      "ages": "2-4",
+      "target": 12,
+      "live": 0,
+      "in_review": 2,
+      "started": 2
+    },
+    {
+      "id": "animals",
+      "name": "Cute animals",
+      "ages": "4-8",
+      "target": 12,
+      "live": 0,
+      "in_review": 0,
+      "started": 1
+    },
+    {
+      "id": "dinos-trucks",
+      "name": "Dinosaurs, trucks and space",
+      "ages": "4-7",
+      "target": 12,
+      "live": 0,
+      "in_review": 0,
+      "started": 2
+    },
+    {
+      "id": "magic",
+      "name": "Unicorns, mermaids and magic",
+      "ages": "4-8",
+      "target": 12,
+      "live": 0,
+      "in_review": 0,
+      "started": 1
+    }
+  ],
+  "books": [
+    {
+      "key": "baby-animals",
+      "title": "Baby Animals",
+      "niche": "toddler",
+      "ages": "3-5",
+      "stage": "in_review",
+      "paperback": "in_review",
+      "kindle": "in_review",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "live_by": "",
+      "niche_name": "Toddler first coloring"
+    },
+    {
+      "key": "color-and-say",
+      "title": "Color & Say!",
+      "niche": "toddler",
+      "ages": "2-5",
+      "stage": "in_review",
+      "paperback": "in_review",
+      "kindle": "in_review",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "live_by": "",
+      "niche_name": "Toddler first coloring"
+    },
+    {
+      "key": "dinosaurs",
+      "title": "Dinosaurs",
+      "niche": "dinos-trucks",
+      "ages": "4-7",
+      "stage": "built",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "live_by": "",
+      "niche_name": "Dinosaurs, trucks and space"
+    },
+    {
+      "key": "things-that-go",
+      "title": "Things That Go",
+      "niche": "dinos-trucks",
+      "ages": "4-7",
+      "stage": "built",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "live_by": "",
+      "niche_name": "Dinosaurs, trucks and space"
+    },
+    {
+      "key": "ocean-animals",
+      "title": "Ocean Animals",
+      "niche": "animals",
+      "ages": "4-8",
+      "stage": "planned",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "2026-12-07",
+      "live_by": "",
+      "niche_name": "Cute animals"
+    },
+    {
+      "key": "unicorns",
+      "title": "Unicorns",
+      "niche": "magic",
+      "ages": "4-8",
+      "stage": "planned",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "2026-12-07",
+      "live_by": "",
+      "niche_name": "Unicorns, mermaids and magic"
+    }
+  ]
+}

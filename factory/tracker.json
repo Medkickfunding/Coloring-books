@@ -1,0 +1,146 @@
+{
+  "updated": "2026-12-04",
+  "stages": [
+    "idea",
+    "planned",
+    "pictures",
+    "checked",
+    "built",
+    "packaged",
+    "uploaded",
+    "in_review",
+    "live"
+  ],
+  "books": [
+    {
+      "key": "baby-animals",
+      "title": "Baby Animals",
+      "niche": "toddler",
+      "ages": "3-5",
+      "stage": "in_review",
+      "paperback": "in_review",
+      "kindle": "in_review",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "notes": "21 pictures. Series plan: expand to 50 with blank backs later.",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "stage": "in_review",
+          "by": "Sadik"
+        }
+      ]
+    },
+    {
+      "key": "color-and-say",
+      "title": "Color & Say!",
+      "niche": "toddler",
+      "ages": "2-5",
+      "stage": "in_review",
+      "paperback": "in_review",
+      "kindle": "in_review",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "notes": "Cover respun for 104 pages. Kindle not in KDP Select yet; description still has the old marker tip.",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "stage": "in_review",
+          "by": "Sadik"
+        }
+      ]
+    },
+    {
+      "key": "dinosaurs",
+      "title": "Dinosaurs",
+      "niche": "dinos-trucks",
+      "ages": "4-7",
+      "stage": "built",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "notes": "50 pictures, 104 pages. Not uploaded as far as mail shows.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "stage": "built",
+          "by": "factory"
+        }
+      ]
+    },
+    {
+      "key": "things-that-go",
+      "title": "Things That Go",
+      "niche": "dinos-trucks",
+      "ages": "4-7",
+      "stage": "built",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "",
+      "notes": "50 pictures, 104 pages. Not uploaded as far as mail shows.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "stage": "built",
+          "by": "factory"
+        }
+      ]
+    },
+    {
+      "key": "ocean-animals",
+      "title": "Ocean Animals",
+      "niche": "animals",
+      "ages": "4-8",
+      "stage": "planned",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "2026-12-07",
+      "season": "",
+      "live_by": "",
+      "notes": "",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "stage": "planned",
+          "by": "planner"
+        }
+      ]
+    },
+    {
+      "key": "unicorns",
+      "title": "Unicorns",
+      "niche": "magic",
+      "ages": "4-8",
+      "stage": "planned",
+      "paperback": "not_uploaded",
+      "kindle": "skip",
+      "price": "$9.99",
+      "asin": "",
+      "amazon_url": "",
+      "planned_week": "2026-12-07",
+      "season": "",
+      "live_by": "",
+      "notes": "",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "stage": "planned",
+          "by": "planner"
+        }
+      ]
+    }
+  ]
+}

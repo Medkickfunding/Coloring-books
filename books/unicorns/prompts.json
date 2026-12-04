@@ -1,0 +1,263 @@
+{
+  "book": "unicorns",
+  "space": "mcp-tools/Qwen-Image",
+  "negative": "border, frame, text, letters, shading, gray fill, black background, screentone, extra limbs, extra eyes",
+  "aspect_ratio": "1:1",
+  "steps": 16,
+  "pictures": [
+    {
+      "key": "rainbow",
+      "name": "Rainbow Unicorn",
+      "prompt": "kids coloring book page, a cute Rainbow Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "baby",
+      "name": "Baby Unicorn",
+      "prompt": "kids coloring book page, a cute Baby Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "mermaid",
+      "name": "Mermaid Unicorn",
+      "prompt": "kids coloring book page, a cute Mermaid Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "caticorn",
+      "name": "Caticorn",
+      "prompt": "kids coloring book page, a cute Caticorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "llamacorn",
+      "name": "Llamacorn",
+      "prompt": "kids coloring book page, a cute Llamacorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "cupcake",
+      "name": "Cupcake Unicorn",
+      "prompt": "kids coloring book page, a cute Cupcake Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "sleepy",
+      "name": "Sleepy Unicorn",
+      "prompt": "kids coloring book page, a cute Sleepy Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "princess",
+      "name": "Princess Unicorn",
+      "prompt": "kids coloring book page, a cute Princess Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "flying",
+      "name": "Flying Unicorn",
+      "prompt": "kids coloring book page, a cute Flying Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "reading",
+      "name": "Bookworm Unicorn",
+      "prompt": "kids coloring book page, a cute Bookworm Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "painting",
+      "name": "Painter Unicorn",
+      "prompt": "kids coloring book page, a cute Painter Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "skating",
+      "name": "Roller Skating Unicorn",
+      "prompt": "kids coloring book page, a cute Roller Skating Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "surfing",
+      "name": "Surfer Unicorn",
+      "prompt": "kids coloring book page, a cute Surfer Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "baking",
+      "name": "Baker Unicorn",
+      "prompt": "kids coloring book page, a cute Baker Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "tea",
+      "name": "Tea Party Unicorn",
+      "prompt": "kids coloring book page, a cute Tea Party Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "camping",
+      "name": "Camping Unicorn",
+      "prompt": "kids coloring book page, a cute Camping Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "picnic",
+      "name": "Picnic Unicorn",
+      "prompt": "kids coloring book page, a cute Picnic Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "umbrella",
+      "name": "Rainy Day Unicorn",
+      "prompt": "kids coloring book page, a cute Rainy Day Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "guitar",
+      "name": "Rock Star Unicorn",
+      "prompt": "kids coloring book page, a cute Rock Star Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "soccer",
+      "name": "Soccer Unicorn",
+      "prompt": "kids coloring book page, a cute Soccer Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "chef",
+      "name": "Chef Unicorn",
+      "prompt": "kids coloring book page, a cute Chef Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "astronaut",
+      "name": "Astronaut Unicorn",
+      "prompt": "kids coloring book page, a cute Astronaut Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "doctor",
+      "name": "Doctor Unicorn",
+      "prompt": "kids coloring book page, a cute Doctor Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "teacher",
+      "name": "Teacher Unicorn",
+      "prompt": "kids coloring book page, a cute Teacher Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "balloon",
+      "name": "Balloon Ride Unicorn",
+      "prompt": "kids coloring book page, a cute Balloon Ride Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "swimming",
+      "name": "Swimming Unicorn",
+      "prompt": "kids coloring book page, a cute Swimming Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "teddy",
+      "name": "Unicorn and Teddy",
+      "prompt": "kids coloring book page, a cute Unicorn and Teddy, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "puppy",
+      "name": "Unicorn and Puppy",
+      "prompt": "kids coloring book page, a cute Unicorn and Puppy, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "bunny",
+      "name": "Unicorn and Bunny",
+      "prompt": "kids coloring book page, a cute Unicorn and Bunny, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "birthday",
+      "name": "Birthday Unicorn",
+      "prompt": "kids coloring book page, a cute Birthday Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "icecream",
+      "name": "Ice Cream Unicorn",
+      "prompt": "kids coloring book page, a cute Ice Cream Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "donut",
+      "name": "Donut Unicorn",
+      "prompt": "kids coloring book page, a cute Donut Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "castle",
+      "name": "Castle Unicorn",
+      "prompt": "kids coloring book page, a cute Castle Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "moon",
+      "name": "Moon Unicorn",
+      "prompt": "kids coloring book page, a cute Moon Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "star",
+      "name": "Star Unicorn",
+      "prompt": "kids coloring book page, a cute Star Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "flower",
+      "name": "Flower Unicorn",
+      "prompt": "kids coloring book page, a cute Flower Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "butterfly",
+      "name": "Butterfly Unicorn",
+      "prompt": "kids coloring book page, a cute Butterfly Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "snow",
+      "name": "Snowy Unicorn",
+      "prompt": "kids coloring book page, a cute Snowy Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "beach",
+      "name": "Beach Unicorn",
+      "prompt": "kids coloring book page, a cute Beach Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "ballerina",
+      "name": "Ballerina Unicorn",
+      "prompt": "kids coloring book page, a cute Ballerina Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "pajama",
+      "name": "Pajama Unicorn",
+      "prompt": "kids coloring book page, a cute Pajama Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "gardener",
+      "name": "Gardener Unicorn",
+      "prompt": "kids coloring book page, a cute Gardener Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "pirate",
+      "name": "Pirate Unicorn",
+      "prompt": "kids coloring book page, a cute Pirate Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "superhero",
+      "name": "Super Unicorn",
+      "prompt": "kids coloring book page, a cute Super Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "bike",
+      "name": "Bike Riding Unicorn",
+      "prompt": "kids coloring book page, a cute Bike Riding Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "kite",
+      "name": "Kite Flying Unicorn",
+      "prompt": "kids coloring book page, a cute Kite Flying Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "heart",
+      "name": "Heart Unicorn",
+      "prompt": "kids coloring book page, a cute Heart Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "family",
+      "name": "Unicorn Family",
+      "prompt": "kids coloring book page, a cute Unicorn Family, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "dragon",
+      "name": "Unicorn and Baby Dragon",
+      "prompt": "kids coloring book page, a cute Unicorn and Baby Dragon, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "magic",
+      "name": "Magic Wand Unicorn",
+      "prompt": "kids coloring book page, a cute Magic Wand Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    }
+  ],
+  "cover_art": {
+    "file": "front_art.png",
+    "prompt": "a happy baby unicorn with a flowing mane standing on a cloud with a rainbow, stars and hearts, cute kawaii cartoon characters, flat 2D vector style, bright cheerful colors, bold dark outlines, group of characters, plain pure white background, no text, no letters"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "key": "unicorns",
+  "title": "Unicorns",
+  "ages": "4-8",
+  "pictures": 50,
+  "label_only": false,
+  "prompt_subject": "a cute {name}, simple stars and clouds",
+  "noframe": [],
+  "front": {
+    "title_lines": [
+      "UNICORNS",
+      "COLORING BOOK"
+    ],
+    "subtitle_line": "Coloring Book with Silly Lines",
+    "stack": [
+      "RAINBOWS, CATICORNS,",
+      "BABY UNICORNS",
+      "AND MORE WITH",
+      "A SILLY LINE!"
+    ],
+    "title_samples": [
+      "rainbow",
+      "caticorn",
+      "baby"
+    ],
+    "dedication": null,
+    "intro": [
+      [
+        "Neigh! Welcome to unicorn land!",
+        "This book is full of 50 magical unicorns."
+      ],
+      [
+        "Every page has a silly line.",
+        "Read it together before you color."
+      ],
+      [
+        "Try asking:",
+        "What would your unicorn's name be?"
+      ],
+      [
+        "Using markers? Every picture has a blank back,",
+        "so colors that bleed through will not spoil the next one."
+      ],
+      [
+        "When a page is done, ask:",
+        "What color is your unicorn's mane?"
+      ]
+    ]
+  },
+  "cover": {
+    "style": "flat",
+    "bg": "#F59AC9",
+    "art": "front_art.png",
+    "back_art": null,
+    "title": "UNICORNS",
+    "subtitle": "50 Magical Unicorns to Color",
+    "pill": "50 PICTURES",
+    "pillw": 860,
+    "badge": [
+      "A silly",
+      "line on",
+      "every",
+      "page!"
+    ],
+    "c_top": [
+      255,
+      236,
+      140
+    ],
+    "c_bot": [
+      255,
+      150,
+      40
+    ],
+    "headline": "Color the magic!",
+    "head_fill": "#FFE066",
+    "blurb": [
+      "Meet 50 sweet unicorns: a caticorn, a llamacorn,",
+      "an astronaut unicorn and many more.",
+      "Every page has bold lines, big shapes and",
+      "a silly line to read together.",
+      "Every picture has a blank back. No bleed-through!"
+    ],
+    "features": [
+      "Ages 4-8",
+      "50 Pictures",
+      "Silly Lines"
+    ],
+    "sample_pages": [
+      "caticorn",
+      "birthday",
+      "astronaut"
+    ],
+    "shelf": [
+      "dinosaurs",
+      "things-that-go",
+      "ocean-animals"
+    ],
+    "art_prompt": "a happy baby unicorn with a flowing mane standing on a cloud with a rainbow, stars and hearts"
+  },
+  "listing": {
+    "title": "Unicorns Coloring Book for Kids Ages 4-8: 50 Cute Magical Unicorns to Color, Big Simple Pages with Blank Backs",
+    "subtitle": "",
+    "price": "$9.99",
+    "keywords": [
+      "unicorn coloring book for kids ages 4-8",
+      "cute unicorn coloring pages for girls",
+      "magical unicorn activity book",
+      "caticorn llamacorn rainbow coloring book",
+      "unicorn gift for girls 4 5 6 7 8",
+      "kawaii unicorn coloring book big pages",
+      "unicorn birthday party favor coloring"
+    ],
+    "categories": [
+      "Children's Books > Activities, Crafts & Games > Coloring Books",
+      "Children's Books > Fairy Tales, Folk Tales & Myths",
+      "Children's Books > Animals > Horses"
+    ],
+    "description": "A magical coloring book for little unicorn fans!\n\nMeet 50 sweet unicorns: a rainbow unicorn, a caticorn, a llamacorn, an astronaut unicorn, a birthday unicorn and many more. Every page has the unicorn's name and a silly line to read together, like \"Say neigh and open wide.\"\n\nBold lines and big shapes make it easy for kids ages 4 to 8 to color on their own.\n\nInside you will find:\n50 unicorns to color, one per page\nA silly line on every page\nEvery picture on its own page with a blank back, so markers will not bleed onto the next picture\nA \"This Book Belongs To\" page\nLarge 8.5 x 11 inch pages\n\nPart of the Little Artist Coloring Club series. A sweet gift for birthdays, holidays and road trips."
+  },
+  "amazon_url": ""
+}

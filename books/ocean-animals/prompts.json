@@ -1,0 +1,263 @@
+{
+  "book": "ocean-animals",
+  "space": "mcp-tools/Qwen-Image",
+  "negative": "border, frame, text, letters, shading, gray fill, black background, screentone, extra limbs, extra eyes",
+  "aspect_ratio": "1:1",
+  "steps": 16,
+  "pictures": [
+    {
+      "key": "dolphin",
+      "name": "Dolphin",
+      "prompt": "kids coloring book page, a cute Dolphin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "bluewhale",
+      "name": "Blue Whale",
+      "prompt": "kids coloring book page, a cute Blue Whale swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "octopus",
+      "name": "Octopus",
+      "prompt": "kids coloring book page, a cute Octopus swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seaturtle",
+      "name": "Sea Turtle",
+      "prompt": "kids coloring book page, a cute Sea Turtle swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "clownfish",
+      "name": "Clownfish",
+      "prompt": "kids coloring book page, a cute Clownfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seahorse",
+      "name": "Seahorse",
+      "prompt": "kids coloring book page, a cute Seahorse swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seastar",
+      "name": "Sea Star",
+      "prompt": "kids coloring book page, a cute Sea Star swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "jellyfish",
+      "name": "Jellyfish",
+      "prompt": "kids coloring book page, a cute Jellyfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "crab",
+      "name": "Crab",
+      "prompt": "kids coloring book page, a cute Crab swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "shark",
+      "name": "Shark",
+      "prompt": "kids coloring book page, a cute Shark swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "orca",
+      "name": "Orca",
+      "prompt": "kids coloring book page, a cute Orca swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seal",
+      "name": "Seal",
+      "prompt": "kids coloring book page, a cute Seal swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seaotter",
+      "name": "Sea Otter",
+      "prompt": "kids coloring book page, a cute Sea Otter swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "walrus",
+      "name": "Walrus",
+      "prompt": "kids coloring book page, a cute Walrus swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "penguin",
+      "name": "Penguin",
+      "prompt": "kids coloring book page, a cute Penguin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "puffin",
+      "name": "Puffin",
+      "prompt": "kids coloring book page, a cute Puffin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "manatee",
+      "name": "Manatee",
+      "prompt": "kids coloring book page, a cute Manatee swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "narwhal",
+      "name": "Narwhal",
+      "prompt": "kids coloring book page, a cute Narwhal swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "pufferfish",
+      "name": "Pufferfish",
+      "prompt": "kids coloring book page, a cute Pufferfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "stingray",
+      "name": "Stingray",
+      "prompt": "kids coloring book page, a cute Stingray swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "lobster",
+      "name": "Lobster",
+      "prompt": "kids coloring book page, a cute Lobster swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "shrimp",
+      "name": "Cleaner Shrimp",
+      "prompt": "kids coloring book page, a cute Cleaner Shrimp swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "squid",
+      "name": "Giant Squid",
+      "prompt": "kids coloring book page, a cute Giant Squid swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "urchin",
+      "name": "Sea Urchin",
+      "prompt": "kids coloring book page, a cute Sea Urchin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "hermitcrab",
+      "name": "Hermit Crab",
+      "prompt": "kids coloring book page, a cute Hermit Crab swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "coral",
+      "name": "Coral",
+      "prompt": "kids coloring book page, a cute Coral swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "swordfish",
+      "name": "Swordfish",
+      "prompt": "kids coloring book page, a cute Swordfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "angelfish",
+      "name": "Angelfish",
+      "prompt": "kids coloring book page, a cute Angelfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "humpback",
+      "name": "Humpback Whale",
+      "prompt": "kids coloring book page, a cute Humpback Whale swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "sealion",
+      "name": "Sea Lion",
+      "prompt": "kids coloring book page, a cute Sea Lion swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "beluga",
+      "name": "Beluga Whale",
+      "prompt": "kids coloring book page, a cute Beluga Whale swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "hammerhead",
+      "name": "Hammerhead Shark",
+      "prompt": "kids coloring book page, a cute Hammerhead Shark swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "whaleshark",
+      "name": "Whale Shark",
+      "prompt": "kids coloring book page, a cute Whale Shark swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "anglerfish",
+      "name": "Anglerfish",
+      "prompt": "kids coloring book page, a cute Anglerfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seaslug",
+      "name": "Sea Slug",
+      "prompt": "kids coloring book page, a cute Sea Slug swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "mantaray",
+      "name": "Manta Ray",
+      "prompt": "kids coloring book page, a cute Manta Ray swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "flyingfish",
+      "name": "Flying Fish",
+      "prompt": "kids coloring book page, a cute Flying Fish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "eel",
+      "name": "Moray Eel",
+      "prompt": "kids coloring book page, a cute Moray Eel swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "parrotfish",
+      "name": "Parrotfish",
+      "prompt": "kids coloring book page, a cute Parrotfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "pelican",
+      "name": "Pelican",
+      "prompt": "kids coloring book page, a cute Pelican swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seagull",
+      "name": "Seagull",
+      "prompt": "kids coloring book page, a cute Seagull swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "anemone",
+      "name": "Sea Anemone",
+      "prompt": "kids coloring book page, a cute Sea Anemone swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "krill",
+      "name": "Krill",
+      "prompt": "kids coloring book page, a cute Krill swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "sanddollar",
+      "name": "Sand Dollar",
+      "prompt": "kids coloring book page, a cute Sand Dollar swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seacucumber",
+      "name": "Sea Cucumber",
+      "prompt": "kids coloring book page, a cute Sea Cucumber swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "albatross",
+      "name": "Albatross",
+      "prompt": "kids coloring book page, a cute Albatross swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "horseshoecrab",
+      "name": "Horseshoe Crab",
+      "prompt": "kids coloring book page, a cute Horseshoe Crab swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "mantisshrimp",
+      "name": "Mantis Shrimp",
+      "prompt": "kids coloring book page, a cute Mantis Shrimp swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "seadragon",
+      "name": "Leafy Sea Dragon",
+      "prompt": "kids coloring book page, a cute Leafy Sea Dragon swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    },
+    {
+      "key": "tuna",
+      "name": "Tuna",
+      "prompt": "kids coloring book page, a cute Tuna swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+    }
+  ],
+  "cover_art": {
+    "file": "front_art.png",
+    "prompt": "a happy group of sea animals: a dolphin, a sea turtle, an octopus, a clownfish and a whale, cute kawaii cartoon characters, flat 2D vector style, bright cheerful colors, bold dark outlines, group of characters, plain pure white background, no text, no letters"
+  }
+}

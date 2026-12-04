@@ -1,0 +1,122 @@
+{
+  "key": "ocean-animals",
+  "title": "Ocean Animals",
+  "ages": "4-8",
+  "pictures": 50,
+  "label_only": false,
+  "prompt_subject": "a cute {name} swimming, simple bubbles and waves",
+  "noframe": [],
+  "front": {
+    "title_lines": [
+      "OCEAN ANIMALS",
+      "COLORING BOOK"
+    ],
+    "subtitle_line": "Coloring Book with Fun Facts",
+    "stack": [
+      "DOLPHINS, WHALES,",
+      "SEA TURTLES",
+      "AND MORE WITH",
+      "A FUN FACT!"
+    ],
+    "title_samples": [
+      "dolphin",
+      "octopus",
+      "seaturtle"
+    ],
+    "dedication": null,
+    "intro": [
+      [
+        "Splash! Let's dive under the sea!",
+        "This book is full of 50 friendly ocean animals."
+      ],
+      [
+        "Every page has a fun fact.",
+        "Read it together before you color."
+      ],
+      [
+        "Try asking:",
+        "Which animal would you like to swim with?"
+      ],
+      [
+        "Using markers? Every picture has a blank back,",
+        "so colors that bleed through will not spoil the next one."
+      ],
+      [
+        "When a page is done, ask:",
+        "What color is the ocean today?"
+      ]
+    ]
+  },
+  "cover": {
+    "style": "flat",
+    "bg": "#1FA7E0",
+    "art": "front_art.png",
+    "back_art": null,
+    "title": "OCEAN ANIMALS",
+    "subtitle": "50 Sea Creatures to Color and Learn",
+    "pill": "50 PICTURES",
+    "pillw": 860,
+    "badge": [
+      "A fun",
+      "fact on",
+      "every",
+      "page!"
+    ],
+    "c_top": [
+      255,
+      236,
+      140
+    ],
+    "c_bot": [
+      255,
+      150,
+      40
+    ],
+    "headline": "Dive in and color!",
+    "head_fill": "#FFE066",
+    "blurb": [
+      "Meet 50 friendly sea animals, from a giant",
+      "blue whale to a tiny sea star.",
+      "Every page has bold lines, big shapes and",
+      "a true fun fact to read together.",
+      "Every picture has a blank back. No bleed-through!"
+    ],
+    "features": [
+      "Ages 4-8",
+      "50 Pictures",
+      "Fun Facts"
+    ],
+    "sample_pages": [
+      "octopus",
+      "seahorse",
+      "seaturtle"
+    ],
+    "shelf": [
+      "dinosaurs",
+      "things-that-go",
+      "baby-animals"
+    ],
+    "art_prompt": "a happy group of sea animals: a dolphin, a sea turtle, an octopus, a clownfish and a whale"
+  },
+  "listing": {
+    "title": "Ocean Animals Coloring Book for Kids Ages 4-8: 50 Cute Sea Creatures with Fun Facts, Big Simple Pages with Blank Backs",
+    "subtitle": "",
+    "price": "$9.99",
+    "keywords": [
+      "ocean animals coloring book for kids ages 4-8",
+      "sea creatures coloring book with facts",
+      "under the sea coloring pages",
+      "shark whale dolphin coloring book",
+      "marine life activity book for kids",
+      "beach gift for boys and girls 4 5 6 7 8",
+      "sea animals learning book preschool"
+    ],
+    "categories": [
+      "Children's Books > Activities, Crafts & Games > Coloring Books",
+      "Children's Books > Animals > Marine Life",
+      "Children's Books > Education & Reference > Science Studies > Nature"
+    ],
+    "description": "Color, learn and splash!\n\nMeet 50 cute ocean animals, from a giant blue whale to a tiny sea star, a smiling octopus, a sleepy sea otter and a glowing anglerfish. Every page has the animal's name and one true fun fact to read together, like \"An octopus has three hearts.\"\n\nBold lines and big shapes make it easy for kids ages 4 to 8 to color on their own.\n\nInside you will find:\n50 sea animals to color, one per page\nA fun fact on every page\nEvery picture on its own page with a blank back, so markers will not bleed onto the next picture\nA \"This Book Belongs To\" page\nLarge 8.5 x 11 inch pages\n\nPart of the Little Artist Coloring Club series. A great gift for ocean lovers ages 4, 5, 6, 7 and 8."
+  },
+  "amazon_url": ""
+}

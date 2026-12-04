@@ -1,0 +1,316 @@
+{
+  "goal_books": 48,
+  "books_per_niche": 12,
+  "books_per_week": 2,
+  "price": "$9.99",
+  "note": "4 niches x 12 = 48. If the goal is 56, add 8 more slots (2 per niche) at the end of each list.",
+  "niches": [
+    {
+      "id": "toddler",
+      "name": "Toddler first coloring",
+      "ages": "2-4",
+      "style": "toddler",
+      "why": "Toddler books hold 3 of the 5 most-reviewed spots in the Nov 2026 top-40 study (7,900 to 19,600 ratings each). Crowded, but buyers come back for every age step.",
+      "match": [
+        "toddler",
+        "ages 1",
+        "ages 2",
+        "first words",
+        "preschool",
+        "dot marker",
+        "baby"
+      ],
+      "slots": [
+        {
+          "key": "color-and-say",
+          "title": "Color & Say!"
+        },
+        {
+          "key": "baby-animals",
+          "title": "Baby Animals"
+        },
+        {
+          "key": "easter-toddler",
+          "title": "Easter Basket",
+          "season": "easter",
+          "live_by": "2027-02-20"
+        },
+        {
+          "key": "farm-friends",
+          "title": "Farm Friends"
+        },
+        {
+          "key": "first-foods",
+          "title": "Yummy First Foods"
+        },
+        {
+          "key": "my-house",
+          "title": "Things in My House"
+        },
+        {
+          "key": "abc-animals",
+          "title": "ABC Animals"
+        },
+        {
+          "key": "count-123",
+          "title": "Count to 20"
+        },
+        {
+          "key": "shapes-colors",
+          "title": "Shapes and Colors"
+        },
+        {
+          "key": "bedtime",
+          "title": "Bedtime Snuggles"
+        },
+        {
+          "key": "christmas-toddler",
+          "title": "My First Christmas",
+          "season": "christmas",
+          "live_by": "2027-10-15"
+        },
+        {
+          "key": "halloween-toddler",
+          "title": "Not-So-Spooky Halloween",
+          "season": "halloween",
+          "live_by": "2027-09-15"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "Cute animals",
+      "ages": "4-8",
+      "style": "facts",
+      "why": "Big Book of Colouring: Animals is #5 of all children's coloring books today; Ocean Scene (#26) and Cozy Capybara (#21) also sit in the top 30. Animals sell all year.",
+      "match": [
+        "animal",
+        "ocean",
+        "sea life",
+        "capybara",
+        "cat",
+        "dog",
+        "pets",
+        "zoo",
+        "farm",
+        "jungle",
+        "axolotl",
+        "sloth"
+      ],
+      "slots": [
+        {
+          "key": "ocean-animals",
+          "title": "Ocean Animals"
+        },
+        {
+          "key": "capybara",
+          "title": "Capybara and Friends"
+        },
+        {
+          "key": "cats-dogs",
+          "title": "Cats and Dogs"
+        },
+        {
+          "key": "jungle",
+          "title": "Jungle Animals"
+        },
+        {
+          "key": "axolotl",
+          "title": "Axolotls"
+        },
+        {
+          "key": "woodland",
+          "title": "Woodland Animals"
+        },
+        {
+          "key": "bugs",
+          "title": "Bugs and Butterflies"
+        },
+        {
+          "key": "birds",
+          "title": "Birds"
+        },
+        {
+          "key": "arctic",
+          "title": "Polar Animals"
+        },
+        {
+          "key": "sloths",
+          "title": "Sloths and Slow Friends"
+        },
+        {
+          "key": "valentine-animals",
+          "title": "Love Bugs Valentine",
+          "season": "valentine",
+          "live_by": "2027-01-20"
+        },
+        {
+          "key": "christmas-animals",
+          "title": "Christmas Animals",
+          "season": "christmas",
+          "live_by": "2027-10-15"
+        }
+      ]
+    },
+    {
+      "id": "dinos-trucks",
+      "name": "Dinosaurs, trucks and space",
+      "ages": "4-7",
+      "style": "facts",
+      "why": "Big Book of Colouring for Boys is #15 today and Paint by Sticker Dinosaurs is #56 with 5,100 ratings. The Nov 2026 study found room for a well-made trucks or dinosaur book.",
+      "match": [
+        "dinosaur",
+        "truck",
+        "vehicle",
+        "construction",
+        "rocket",
+        "robot",
+        "train",
+        "monster truck",
+        "boys",
+        "shark",
+        "outer space",
+        "astronaut",
+        "planet"
+      ],
+      "slots": [
+        {
+          "key": "dinosaurs",
+          "title": "Dinosaurs"
+        },
+        {
+          "key": "things-that-go",
+          "title": "Things That Go"
+        },
+        {
+          "key": "construction-trucks",
+          "title": "Construction Trucks"
+        },
+        {
+          "key": "space",
+          "title": "Outer Space"
+        },
+        {
+          "key": "silly-dinosaurs",
+          "title": "Silly Dinosaurs"
+        },
+        {
+          "key": "robots",
+          "title": "Robots"
+        },
+        {
+          "key": "trains",
+          "title": "Trains"
+        },
+        {
+          "key": "sharks",
+          "title": "Sharks"
+        },
+        {
+          "key": "rescue",
+          "title": "Fire Trucks and Rescue Heroes"
+        },
+        {
+          "key": "monster-trucks",
+          "title": "Monster Trucks"
+        },
+        {
+          "key": "pirates",
+          "title": "Pirates"
+        },
+        {
+          "key": "knights-dragons",
+          "title": "Knights and Dragons"
+        }
+      ]
+    },
+    {
+      "id": "magic",
+      "name": "Unicorns, mermaids and magic",
+      "ages": "4-8",
+      "style": "names",
+      "why": "Princess, Unicorn, Fairy and Mermaid is #55 today, Big Book of Colouring for Girls is #19, and a mermaid book was #4 by reviews in the Nov 2026 study. The series has no book here yet.",
+      "match": [
+        "unicorn",
+        "mermaid",
+        "princess",
+        "fairy",
+        "fairies",
+        "magic",
+        "girls",
+        "rainbow",
+        "ballerina"
+      ],
+      "slots": [
+        {
+          "key": "unicorns",
+          "title": "Unicorns"
+        },
+        {
+          "key": "mermaids",
+          "title": "Mermaids"
+        },
+        {
+          "key": "princesses",
+          "title": "Princesses"
+        },
+        {
+          "key": "fairies",
+          "title": "Fairies"
+        },
+        {
+          "key": "sweets",
+          "title": "Cute Sweets and Treats"
+        },
+        {
+          "key": "baby-dragons",
+          "title": "Baby Dragons"
+        },
+        {
+          "key": "magic-pets",
+          "title": "Magical Pets"
+        },
+        {
+          "key": "rainbows",
+          "title": "Rainbows and Sunshine"
+        },
+        {
+          "key": "ballerinas",
+          "title": "Ballerinas"
+        },
+        {
+          "key": "easter-magic",
+          "title": "Easter Bunnies",
+          "season": "easter",
+          "live_by": "2027-02-20"
+        },
+        {
+          "key": "valentine-magic",
+          "title": "Valentine Sweethearts",
+          "season": "valentine",
+          "live_by": "2027-01-20"
+        },
+        {
+          "key": "christmas-magic",
+          "title": "Christmas Magic",
+          "season": "christmas",
+          "live_by": "2027-10-15"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "id": "bold-easy",
+      "name": "Bold and Easy cozy, for adults and kids",
+      "match": [
+        "cozy",
+        "bold and easy",
+        "bold & easy",
+        "stress relief",
+        "relaxation"
+      ],
+      "why": "Not one of the 4 niches. Coco Wyo's Cozy and Bold & Easy books hold 13 of the 60 best sellers read on Dec 4, 2026. Worth one test book."
+    }
+  ]
+}

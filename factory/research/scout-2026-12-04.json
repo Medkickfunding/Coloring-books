@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-04",
+  "source": "bestsellers-2026-12-04.json",
+  "titles_read": 60,
+  "skipped_licensed_or_sticker": 27,
+  "ranking": [
+    {
+      "niche": "bold-easy",
+      "books": 18,
+      "score": 13.702848311627637,
+      "examples": [
+        "#2 Cozy Cuties: Coloring Book for Adults and Kids (Cozy Spaces Coloring)C (5994 ratings)",
+        "#3 Cozy Corner: Coloring Book for Adults and Kids (Cozy Spaces Coloring)C (2957 ratings)",
+        "#4 Stress Relief: Coloring Book for Adults and Kids, Bold and Easy, Simpl (9052 ratings)",
+        "#6 Cozy Christmas: Coloring Book for Adults and Kids (Cozy Spaces Colorin (2161 ratings)"
+      ]
+    },
+    {
+      "niche": "animals",
+      "books": 6,
+      "score": 3.5420053626202717,
+      "examples": [
+        "#4 Stress Relief: Coloring Book for Adults and Kids, Bold and Easy, Simpl (9052 ratings)",
+        "#5 Big Book of Colouring: Animals: For Children Ages 4+ (Big Books of Col (2148 ratings)",
+        "#21 Cozy Capybara: Coloring Book for Adults and Kids (Cozy Spaces Coloring (139 ratings)",
+        "#23 Scissor Skills Preschool Activity Book: Learn to Cut Lines, Shapes, Fr (4903 ratings)"
+      ]
+    },
+    {
+      "niche": "magic",
+      "books": 4,
+      "score": 2.318985268312167,
+      "examples": [
+        "#16 My Favorite Bible Verses Coloring for Girls, Ages 8-12Christian Art Pu (274 ratings)",
+        "#19 Big Book of Colouring for Girls: Children Ages 4+ (Big Books of Colour (1611 ratings)",
+        "#55 Princess, Unicorn, Fairy, and Mermaid: Cute Coloring Book For Kids Age (818 ratings)",
+        "#62 Hopscotch Girls I Am Confident Brave & Beautiful Inspirational Colorin (34185 ratings)"
+      ]
+    },
+    {
+      "niche": "toddler",
+      "books": 4,
+      "score": 1.6424810788591886,
+      "examples": [
+        "#23 Scissor Skills Preschool Activity Book: Learn to Cut Lines, Shapes, Fr (4903 ratings)",
+        "#28 Wishy Washy (Water Reveal Edition): A Reusable Water Reveal Activity B (370 ratings)",
+        "#51 Dot Markers Activity Book Fun Creative Coloring: Toddler Craft Fill th (1527 ratings)",
+        "#76 Dot Markers Activity Book: Letters, Numbers and Shapes Art Coloring fo (656 ratings)"
+      ]
+    },
+    {
+      "niche": "dinos-trucks",
+      "books": 1,
+      "score": 0.7917219495314145,
+      "examples": [
+        "#15 Big Book of Colouring for Boys: For Children Ages 4+ (Big Books of Col (1155 ratings)"
+      ]
+    }
+  ],
+  "unmatched_words": [
+    "christmas",
+    "best",
+    "ever",
+    "society",
+    "pageant",
+    "award",
+    "winning",
+    "holiday",
+    "classic",
+    "laughter",
+    "spirit",
+    "major"
+  ],
+  "unmatched_top": [
+    "#8 The Best Christmas Pageant Ever: An Award-Winning Holiday Classic of Laughter an",
+    "#57 Me: A Compendium: A Fill-in Journal for Kids (Wee Society)Wee Society",
+    "#60 Christmas in the MangerNola Buck",
+    "#63 Christmas Coloring Book For Kids: Cute And Easy Christmas Stocking Stuffer Color",
+    "#78 Gravity Falls: Don't Color This Book!: It's Cursed!Emmy Cicierega"
+  ]
+}

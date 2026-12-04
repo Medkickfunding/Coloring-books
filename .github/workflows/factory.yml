@@ -1,0 +1,91 @@
+# Book factory: makes the pictures for one book, checks them, builds the
+# interior, cover and listing, and saves the KDP upload package.
+# Nothing here runs on its own. It starts only when someone presses
+# "Run workflow" on GitHub, or the app's twice-a-week routine starts it.
+# It needs the HF_TOKEN secret (see factory/README.md). It never uploads to KDP.
+name: Book factory
+
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "Book key, for example ocean-animals. Leave empty to make the next planned book."
+        required: false
+        default: ""
+      pictures_only:
+        description: "Only make pictures (yes/no)"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: book-factory
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stop if the Hugging Face token is missing
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "HF_TOKEN secret is not set. See factory/README.md, step 2."; exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q poppler-utils qpdf
+          bash series/setup.sh
+          pip install -q gradio_client
+
+      - name: Pick the book
+        id: pick
+        run: |
+          KEY="${{ inputs.key }}"
+          if [ -z "$KEY" ]; then
+            KEY=$(python3 factory/factory.py ready)
+          fi
+          echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          echo "Book: $KEY"
+
+      - name: Make pictures (Artist)
+        run: python3 factory/factory.py images ${{ steps.pick.outputs.key }} --live
+
+      - name: Check pictures (Inspector)
+        if: inputs.pictures_only != 'yes'
+        run: python3 factory/factory.py qc ${{ steps.pick.outputs.key }}
+
+      - name: Build and package (Builder and Packer)
+        if: inputs.pictures_only != 'yes'
+        run: python3 factory/factory.py package ${{ steps.pick.outputs.key }} --rebuild
+
+      - name: Save pictures and tracker back to the repo
+        if: always()
+        run: |
+          git config user.name "book-factory"
+          git config user.email "book-factory@users.noreply.github.com"
+          git add books/${{ steps.pick.outputs.key }} factory/tracker.json factory/jarvis_feed.json series/series.json series/shelf || true
+          git commit -m "Factory run: ${{ steps.pick.outputs.key }}" || echo "Nothing new to save"
+          git push || echo "Push skipped"
+
+      - name: Keep the upload package
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kdp-package-${{ steps.pick.outputs.key }}
+          path: |
+            books/${{ steps.pick.outputs.key }}/out/
+            books/${{ steps.pick.outputs.key }}/qc.json
+          if-no-files-found: warn
+          retention-days: 30
