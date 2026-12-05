@@ -1,0 +1,324 @@
+{
+ "updated": "2026-12-05",
+ "doc_url": "https://claude.ai/artifact/QaP1gEid5QX9QZK3TCxfcP",
+ "headline": "Kids themed coloring stays the base, with small tests of Bold & Easy, seniors word search and one optional cookbook; KDP takes 2 new paperbacks a week, so Fridays become hardcovers.",
+ "niches": [
+  {
+   "name": "Kids themed coloring (axolotl, highland cow, capybara, trucks, dinosaurs, horses, frogs)",
+   "kind": "coloring",
+   "verdict": "go",
+   "price": "$9.99",
+   "why": "Newcomers still reach the top 10 (Midas Tools recount, Dec 2) and the pipeline already builds it"
+  },
+  {
+   "name": "Seasonal kids (Valentine, Easter)",
+   "kind": "coloring",
+   "verdict": "go",
+   "price": "$9.99",
+   "why": "Live 7+ weeks before each holiday"
+  },
+  {
+   "name": "Bold & Easy for adults and kids",
+   "kind": "coloring",
+   "verdict": "test",
+   "price": "$9.99",
+   "why": "Biggest demand, but one publisher holds 13 of the top 60 kids spots"
+  },
+  {
+   "name": "Large-print word search for seniors",
+   "kind": "activity",
+   "verdict": "test",
+   "price": "$9.99",
+   "why": "Same price, generator-built; competition ratings are opinions only"
+  },
+  {
+   "name": "Cookbooks (black ink)",
+   "kind": "cooking",
+   "verdict": "test",
+   "price": "$12.99-$16.99",
+   "why": "About 2x per copy, but recipes must be cooked and checked; optional March test"
+  },
+  {
+   "name": "Toddler coloring",
+   "kind": "coloring",
+   "verdict": "skip",
+   "price": "$9.99",
+   "why": "0 of 9 newcomers in the top 10"
+  },
+  {
+   "name": "Kids activity (mazes, dot-to-dot, tracing)",
+   "kind": "activity",
+   "verdict": "skip",
+   "price": "$8.99",
+   "why": "About half the royalty per copy"
+  },
+  {
+   "name": "Journals and planners",
+   "kind": "other",
+   "verdict": "skip",
+   "price": "$6.99",
+   "why": "Low-content: $1.06 a copy, slow review, no series"
+  },
+  {
+   "name": "Christmas coloring for adults",
+   "kind": "coloring",
+   "verdict": "test",
+   "price": "$9.99",
+   "why": "Room at the top, but for September 2027"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-07",
+   "title": "Dinosaurs",
+   "niche": "kids-dinosaurs",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Things That Go",
+   "niche": "kids-vehicles",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Ocean Animals",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Construction Trucks",
+   "niche": "kids-vehicles",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Capybara and Friends",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Love Bugs Valentine",
+   "niche": "seasonal-valentine",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Axolotls",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Silly Dinosaurs",
+   "niche": "kids-dinosaurs",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "Highland Cows",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "Easter Basket",
+   "niche": "seasonal-easter",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "Cozy Animals",
+   "niche": "bold-easy-adults-kids",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "Horses",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Dinosaurs",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  },
+  {
+   "date": "2027-01-18",
+   "title": "Frogs",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-20",
+   "title": "Big Print Word Search Vol 1",
+   "niche": "seniors-word-search",
+   "kind": "activity",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "Things That Go",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  },
+  {
+   "date": "2027-01-25",
+   "title": "Easter Bunnies",
+   "niche": "seasonal-easter",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-27",
+   "title": "Fire Trucks and Rescue",
+   "niche": "kids-vehicles",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-01-29",
+   "title": "Construction Trucks",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  },
+  {
+   "date": "2027-02-01",
+   "title": "Sharks",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-03",
+   "title": "Cozy Sweet Treats",
+   "niche": "bold-easy-adults-kids",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-05",
+   "title": "Capybara and Friends",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  },
+  {
+   "date": "2027-02-08",
+   "title": "Unicorns",
+   "niche": "kids-magic",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-10",
+   "title": "Monster Trucks",
+   "niche": "kids-vehicles",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-12",
+   "title": "Axolotls",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  },
+  {
+   "date": "2027-02-15",
+   "title": "Sloths",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-17",
+   "title": "Big Print Word Search Vol 2",
+   "niche": "seniors-word-search",
+   "kind": "activity",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-19",
+   "title": "Ocean Animals",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  },
+  {
+   "date": "2027-02-22",
+   "title": "Woodland Animals",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-24",
+   "title": "Outer Space",
+   "niche": "kids-space",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-02-26",
+   "title": "Highland Cows",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  },
+  {
+   "date": "2027-03-01",
+   "title": "Bugs and Butterflies",
+   "niche": "kids-animals",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-03-03",
+   "title": "Trains",
+   "niche": "kids-vehicles",
+   "kind": "coloring",
+   "format": "paperback"
+  },
+  {
+   "date": "2027-03-05",
+   "title": "Silly Dinosaurs",
+   "niche": "hardcover edition",
+   "kind": "coloring",
+   "format": "hardcover",
+   "status": "proposed"
+  }
+ ],
+ "notes": [
+  "KDP allows 2 new titles per format per week (paperback, hardcover, ebook each), reset Sunday 00:00 UTC",
+  "Plan: 2 paperbacks Mon and Wed; from Jan 15 a hardcover edition on Fridays (pending his OK; hardcover print cost not checked)",
+  "26 paperbacks and 8 hardcovers Dec 7 to Mar 6; 5 built books banked at Mar 6",
+  "Income figures are estimates; Amazon publishes no sales per book"
+ ]
+}
