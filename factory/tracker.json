@@ -31,7 +31,9 @@
           "stage": "in_review",
           "by": "Sadik"
         }
-      ]
+      ],
+      "cover_thumb": "series/shelf/baby-animals.jpg",
+      "kind": "coloring"
     },
     {
       "key": "color-and-say",
@@ -52,7 +54,9 @@
           "stage": "in_review",
           "by": "Sadik"
         }
-      ]
+      ],
+      "cover_thumb": "series/shelf/color-and-say.jpg",
+      "kind": "coloring"
     },
     {
       "key": "dinosaurs",
@@ -74,7 +78,9 @@
           "by": "factory"
         }
       ],
-      "publish_date": "2026-12-07"
+      "publish_date": "2026-12-07",
+      "cover_thumb": "series/shelf/dinosaurs.jpg",
+      "kind": "coloring"
     },
     {
       "key": "things-that-go",
@@ -96,7 +102,9 @@
           "by": "factory"
         }
       ],
-      "publish_date": "2026-12-09"
+      "publish_date": "2026-12-09",
+      "cover_thumb": "series/shelf/things-that-go.jpg",
+      "kind": "coloring"
     },
     {
       "key": "ocean-animals",
@@ -120,7 +128,8 @@
           "by": "planner"
         }
       ],
-      "publish_date": "2026-12-11"
+      "publish_date": "2026-12-11",
+      "kind": "coloring"
     },
     {
       "key": "unicorns",
@@ -144,7 +153,8 @@
           "by": "planner"
         }
       ],
-      "publish_date": "2026-12-14"
+      "publish_date": "2026-12-14",
+      "kind": "coloring"
     }
   ]
 }

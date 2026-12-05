@@ -28,7 +28,7 @@ STAGES = ['idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'saved'
           'rejected', 'uploading', 'uploaded', 'in_review', 'live']
 DONE = {'built', 'packaged', 'saved', 'awaiting_approval', 'approved', 'uploading', 'uploaded', 'in_review', 'live'}
 CALENDAR = os.path.join(FACTORY, 'calendar.json')
-SALES = os.path.join(FACTORY, 'sales.json')
+STRATEGY_LINE = os.path.join(FACTORY, 'strategy_today.json')  # one idea a day, no numbers (public repo)
 PUBLISH_DAYS = (0, 2, 4)  # Monday, Wednesday, Friday: one book every 2 days, weekend off
 DRIVE_BOOKS = 'AI business > Books'
 SPACE = os.environ.get('QWEN_SPACE', 'mcp-tools/Qwen-Image')
@@ -83,8 +83,10 @@ def set_stage(key, stage, by='factory', **extra):
         if v is not None:
             b[k] = v
     b.setdefault('history', []).append({'date': str(today()), 'stage': stage, 'by': by})
+    site_fields(b)
     T['updated'] = str(today())
     save(TRACKER, T)
+    refresh_agents(T['books'], ran=by)                            # agents.json, read live by book.sireenai.com
     save(os.path.join(FACTORY, 'jarvis_feed.json'), summary())  # Ledger keeps the Jarvis feed current
     save(os.path.join(FACTORY, 'mo_feed.json'), mo_feed())        # and the feed Mo reads for WhatsApp nudges
     return b
@@ -523,11 +525,80 @@ def agents_now(books):
         job = f"{mine[0]['title']} ({mine[0]['stage']})" if mine else 'idle'
         if len(mine) > 1:
             job += f" and {len(mine) - 1} more"
-        out.append({k: ag[k] for k in ('id', 'name', 'role', 'runs', 'status')} | {'current_job': job, 'boss': ag['id'] == A.get('boss')})
+        out.append({k: ag.get(k, '') for k in ('id', 'name', 'role', 'runs', 'schedule', 'status', 'doing', 'book', 'last_run')} | {'current_job': job, 'boss': ag['id'] == A.get('boss')})
     return out
 
 
+def site_fields(b):
+    """Extra fields book.sireenai.com shows: a phone-sized cover, subtitle, kind."""
+    thumb = os.path.join('series', 'shelf', f"{b['key']}.jpg")
+    if os.path.exists(os.path.join(REPO, thumb)):
+        b['cover_thumb'] = thumb
+    b.setdefault('kind', 'coloring')
+    bj = os.path.join(BOOKS, b['key'], 'book.json')
+    if os.path.exists(bj) and not b.get('subtitle'):
+        sub = load(bj).get('subtitle', '')
+        if sub and 'TODO' not in sub:
+            b['subtitle'] = sub
+
+
+AGENT_BUSY = {'idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'saved', 'approved', 'uploading', 'rejected'}
+
+
+def refresh_agents(books=None, ran=None):
+    """Write factory/agents.json in the shape the book site reads:
+    status is working, idle, waiting, off or needs_you; doing is one plain line; book is a tracker key."""
+    path = os.path.join(FACTORY, 'agents.json')
+    if not os.path.exists(path):
+        return
+    A = load(path)
+    books = books if books is not None else tracker()['books']
+    now = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    for ag in A['agents']:
+        mine = [b for b in books if b['stage'] in ag.get('stage', [])]
+        mine.sort(key=lambda b: b.get('publish_date') or '9999')
+        blocked = ag.get('blocked_by', '')
+        if ag['id'] == 'mo':
+            wait = [b for b in books if b['stage'] == 'awaiting_approval']
+            ag['status'] = 'needs_you' if wait else 'idle'
+            ag['doing'] = (f"Waiting for your yes on {wait[0]['title']}" + (f" and {len(wait) - 1} more" if len(wait) > 1 else '')) if wait \
+                else 'Watching the chain; nothing waits for you'
+            ag['book'] = wait[0]['key'] if wait else ''
+        elif blocked:
+            ag['status'], ag['doing'], ag['book'] = 'waiting', blocked, (mine[0]['key'] if mine else '')
+        elif mine:
+            b = mine[0]
+            ag['status'] = 'working' if b['stage'] in AGENT_BUSY or ag['id'] == 'tally' else 'idle'
+            ag['doing'] = ag.get('verb', 'Working on') + f" {b['title']}" + (f" and {len(mine) - 1} more" if len(mine) > 1 else '')
+            ag['book'] = b['key']
+        else:
+            ag['status'], ag['doing'], ag['book'] = 'idle', 'Nothing to do right now', ''
+        if ran and ran == ag['id']:
+            ag['last_run'] = now
+        ag.setdefault('last_run', '')
+    A['updated'] = now
+    save(path, A)
+
+
+def agent_block(a):
+    """Mark an agent as waiting on something (or clear it with an empty reason)."""
+    path = os.path.join(FACTORY, 'agents.json')
+    A = load(path)
+    ag = next((x for x in A['agents'] if x['id'] == a.agent), None)
+    if not ag:
+        raise SystemExit(f"no agent {a.agent}")
+    ag['blocked_by'] = a.reason
+    save(path, A)
+    refresh_agents(ran=a.agent if a.ran else None)
+    print(a.agent, '->', a.reason or 'unblocked')
+
+
 def jarvis(a):
+    T = tracker()
+    for b in T['books']:
+        site_fields(b)
+    save(TRACKER, T)
+    refresh_agents(T['books'])
     s = summary()
     out = a.out or os.path.join(FACTORY, 'jarvis_feed.json')
     save(out, s)
@@ -724,10 +795,9 @@ def mo_feed():
     wait = [{'key': b['key'], 'title': b['title'], 'drive_url': b.get('drive_url', ''), 'pdf_url': b.get('pdf_url', ''),
              'since': next((h['date'] for h in reversed(b.get('history', [])) if h['stage'] == 'awaiting_approval'), '')}
             for b in T['books'] if b['stage'] == 'awaiting_approval']
-    sales = load(SALES) if os.path.exists(SALES) else {'days': []}
-    last = sales['days'][-1] if sales['days'] else {}
-    return {'updated': str(today()), 'waiting_for_your_yes': wait, 'latest_sales_day': last.get('date', ''),
-            'latest_sales_line': last.get('summary', ''),
+    last = load(STRATEGY_LINE) if os.path.exists(STRATEGY_LINE) else {}
+    return {'updated': str(today()), 'waiting_for_your_yes': wait, 'strategy_day': last.get('date', ''),
+            'strategy_today': last.get('line', ''),
             'message_hint': 'If waiting_for_your_yes is not empty, WhatsApp Sadik once per book: title, the pdf_url to read '
                             'on his phone, and that he can approve it in the book-ai-projects chat.'}
 
@@ -735,8 +805,13 @@ def mo_feed():
 # ---------------------------------------------------------------- Sales
 
 def sales(a):
-    """Add one day of public Amazon numbers for one book. Royalties are added only from his KDP report."""
-    S = load(SALES) if os.path.exists(SALES) else {'days': []}
+    """Add one day of Amazon numbers for one book. Sales and money never go in this public repo:
+    pass --hub with the path of sireenai-hub's book/public/data/sales.json (private, password-locked site).
+    The history lives next to it as sales_history.json. Only the day's strategy line goes to mo_feed.json here."""
+    if not a.hub:
+        raise SystemExit('pass --hub /path/to/sireenai-hub/book/public/data/sales.json (sales stay out of this public repo)')
+    hist_path = os.path.join(os.path.dirname(a.hub), 'sales_history.json')
+    S = load(hist_path) if os.path.exists(hist_path) else {'days': []}
     day = a.date or str(today())
     row = next((r for r in S['days'] if r['date'] == day), None)
     if not row:
@@ -749,8 +824,27 @@ def sales(a):
             rec[k] = v
     if a.summary:
         row['summary'] = a.summary
-    save(SALES, S)
-    save(os.path.join(FACTORY, 'mo_feed.json'), mo_feed())
+    save(hist_path, S)
+    # the shape book.sireenai.com reads, from each book's latest numbers
+    latest = {}
+    for r in S['days']:
+        for k, v in r['books'].items():
+            latest.setdefault(k, {}).update(v)
+    units = {k: sum(r['books'].get(k, {}).get('units', 0) or 0 for r in S['days']) for k in latest}
+    roy = {k: round(sum(r['books'].get(k, {}).get('royalty', 0) or 0 for r in S['days']), 2) for k in latest}
+    rows = [{'key': k, 'units': units[k], 'royalty_usd': roy[k], 'reviews': v.get('reviews', 0), 'rating': v.get('rating', 0),
+             'bsr': v.get('bsr', 0)} for k, v in latest.items()]
+    out = {'updated': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+           'totals': {'units': sum(r['units'] for r in rows), 'royalty_usd': round(sum(r['royalty_usd'] for r in rows), 2),
+                      'reviews': sum(r['reviews'] for r in rows)},
+           'books': rows, 'strategy_today': S['days'][-1].get('summary', '') if S['days'] else ''}
+    save(a.hub, out)
+    if a.summary:
+        M = load(STRATEGY_LINE) if os.path.exists(STRATEGY_LINE) else {}
+        M.update({'date': day, 'line': a.summary})
+        save(STRATEGY_LINE, M)
+        save(os.path.join(FACTORY, 'mo_feed.json'), mo_feed())
+    refresh_agents(ran='tally')
     print(day, a.key, rec)
 
 
@@ -771,7 +865,9 @@ def main():
     x = sp.add_parser('sales'); x.add_argument('key'); x.add_argument('--date')
     for k in ('bsr', 'reviews', 'units'): x.add_argument('--' + k, type=int)
     for k in ('rating', 'price', 'royalty'): x.add_argument('--' + k, type=float)
-    x.add_argument('--summary')
+    x.add_argument('--summary'); x.add_argument('--hub', help="path to sireenai-hub's book/public/data/sales.json")
+    x = sp.add_parser('agent', help='mark an agent as waiting on something; empty reason clears it')
+    x.add_argument('agent'); x.add_argument('reason'); x.add_argument('--ran', action='store_true')
     x = sp.add_parser('prompts'); x.add_argument('key')
     x = sp.add_parser('images'); x.add_argument('key'); x.add_argument('--live', action='store_true'); x.add_argument('--only', nargs='*')
     x = sp.add_parser('qc'); x.add_argument('key')
@@ -789,7 +885,7 @@ def main():
         return
     {'status': status, 'scout': scout, 'next': next_titles, 'prompts': prompts, 'images': images, 'qc': qc,
      'build': build, 'package': package, 'jarvis': jarvis, 'ready': ready_key, 'calendar': calendar, 'due': due,
-     'files': files, 'approve': approve, 'reject': reject, 'sales': sales}[a.cmd](a)
+     'files': files, 'approve': approve, 'reject': reject, 'sales': sales, 'agent': agent_block}[a.cmd](a)
 
 
 if __name__ == '__main__':

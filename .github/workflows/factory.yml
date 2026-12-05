@@ -113,7 +113,7 @@ jobs:
         run: |
           git config user.name "book-factory"
           git config user.email "book-factory@users.noreply.github.com"
-          git add books/${{ steps.pick.outputs.key }} factory/tracker.json factory/jarvis_feed.json series/series.json series/shelf || true
+          git add books/${{ steps.pick.outputs.key }} factory/tracker.json factory/jarvis_feed.json factory/agents.json factory/mo_feed.json series/series.json series/shelf || true
           git commit -m "Factory run: ${{ steps.pick.outputs.key }}" || echo "Nothing new to save"
           git push || echo "Push skipped"
 

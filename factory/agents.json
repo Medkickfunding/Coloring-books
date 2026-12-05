@@ -1,18 +1,203 @@
 {
-  "note": "Every agent in the book chain. The book site and Jarvis read this through jarvis_feed.json. current_job is filled in from the tracker each time a stage changes.",
+  "note": "Every agent in the book chain. book.sireenai.com reads this file live. status, doing, book and last_run are rewritten by factory.py on every stage change; edit role, schedule, verb, stage and blocked_by here.",
   "boss": "mo",
   "agents": [
-    {"id": "mo", "name": "Mo", "role": "Boss. Watches the whole chain and WhatsApps Sadik when a book needs his yes.", "runs": "Mo's hourly check (jarvis-project)", "reads": "factory/mo_feed.json", "status": "needs a change in Mo to read mo_feed.json", "stage": ["awaiting_approval"]},
-    {"id": "scout", "name": "Scout", "role": "Research. Reads Amazon best sellers for the next book's niche and names 3 books to match or beat.", "runs": "Book planner routine, Sun, Tue, Thu", "status": "ready", "stage": ["idea"]},
-    {"id": "planner", "name": "Planner", "role": "Keeps the 3-a-week calendar and starts each book 6 days before its date.", "runs": "Book planner routine", "status": "ready", "stage": ["idea"]},
-    {"id": "writer", "name": "Writer", "role": "New book name, 50 picture subjects, a checked fun fact per page, listing text.", "runs": "Book planner routine", "status": "ready", "stage": ["planned"]},
-    {"id": "artist", "name": "Artist", "role": "Draws the 50 pages and the cover art with Qwen-Image on Hugging Face.", "runs": "GitHub, every morning Mon to Sat", "status": "waiting on the HF_TOKEN secret", "stage": ["planned", "pictures", "rejected"]},
-    {"id": "inspector", "name": "Inspector", "role": "Machine check of every picture: empty, too dark, gray shading, frames.", "runs": "GitHub, right after Artist", "status": "waiting on Artist", "stage": ["pictures"]},
-    {"id": "builder", "name": "Builder", "role": "Front and back cover, interior with blank pages, interior without blank pages, page sheets, listing.", "runs": "GitHub, right after Inspector", "status": "waiting on Artist", "stage": ["checked", "built"]},
-    {"id": "checker", "name": "Checker", "role": "Looks at every page and both covers against Sadik's cleanup rules and sends back anything wonky.", "runs": "Book checker routine, daily 1 PM", "status": "ready", "stage": ["packaged"]},
-    {"id": "saver", "name": "Saver", "role": "Makes the book's folder in Drive (AI business > Books > name) and puts every file in it.", "runs": "Book checker routine", "status": "ready", "stage": ["saved"]},
-    {"id": "uploader", "name": "Uploader", "role": "After Sadik's yes, fills KDP in his Chrome and stops at his steps (sign-in, rights, Publish).", "runs": "Started when Sadik approves a book", "status": "ready, Chrome connected", "stage": ["approved", "uploading"]},
-    {"id": "tally", "name": "Tally", "role": "Daily sales rank, reviews and estimated sales per book, plus one new idea to sell more.", "runs": "Book sales routine, daily 7 PM", "status": "ready", "stage": ["in_review", "live"]},
-    {"id": "ledger", "name": "Ledger", "role": "Keeps the tracker and writes the feeds for Jarvis, Mo and the book site.", "runs": "Every stage change", "status": "running", "stage": []}
-  ]
+    {
+      "id": "mo",
+      "name": "Mo",
+      "role": "Boss. Watches the whole chain and WhatsApps Sadik when a book needs his yes.",
+      "runs": "Mo's hourly check (jarvis-project)",
+      "reads": "factory/mo_feed.json",
+      "stage": [
+        "awaiting_approval"
+      ],
+      "schedule": "Mo's hourly check",
+      "verb": "",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Watching the chain; nothing waits for you",
+      "book": "",
+      "last_run": ""
+    },
+    {
+      "id": "scout",
+      "name": "Scout",
+      "role": "Research. Reads Amazon best sellers for the next book's niche and names 3 books to match or beat.",
+      "runs": "Book planner routine, Sun, Tue, Thu",
+      "stage": [
+        "idea"
+      ],
+      "schedule": "Sun, Tue, Thu 4 PM",
+      "verb": "Researching",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": ""
+    },
+    {
+      "id": "planner",
+      "name": "Planner",
+      "role": "Keeps the 3-a-week calendar and starts each book 6 days before its date.",
+      "runs": "Book planner routine",
+      "stage": [
+        "idea"
+      ],
+      "schedule": "Sun, Tue, Thu 4 PM",
+      "verb": "Starting",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": ""
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "role": "New book name, 50 picture subjects, a checked fun fact per page, listing text.",
+      "runs": "Book planner routine",
+      "stage": [
+        "planned"
+      ],
+      "schedule": "Sun, Tue, Thu 4 PM",
+      "verb": "Writing pages for",
+      "blocked_by": "",
+      "status": "working",
+      "doing": "Writing pages for Ocean Animals and 1 more",
+      "book": "ocean-animals",
+      "last_run": ""
+    },
+    {
+      "id": "artist",
+      "name": "Artist",
+      "role": "Draws the 50 pages and the cover art with Qwen-Image on Hugging Face.",
+      "runs": "GitHub, every morning Mon to Sat",
+      "stage": [
+        "planned",
+        "pictures",
+        "rejected"
+      ],
+      "schedule": "Mon to Sat 6 AM",
+      "verb": "Drawing",
+      "blocked_by": "Waiting for the Hugging Face token on GitHub",
+      "status": "waiting",
+      "doing": "Waiting for the Hugging Face token on GitHub",
+      "book": "ocean-animals",
+      "last_run": ""
+    },
+    {
+      "id": "inspector",
+      "name": "Inspector",
+      "role": "Machine check of every picture: empty, too dark, gray shading, frames.",
+      "runs": "GitHub, right after Artist",
+      "stage": [
+        "pictures"
+      ],
+      "schedule": "Mon to Sat 6 AM",
+      "verb": "Checking pictures for",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": ""
+    },
+    {
+      "id": "builder",
+      "name": "Builder",
+      "role": "Front and back cover, interior with blank pages, interior without blank pages, page sheets, listing.",
+      "runs": "GitHub, right after Inspector",
+      "stage": [
+        "checked",
+        "built"
+      ],
+      "schedule": "Mon to Sat 6 AM",
+      "verb": "Building",
+      "blocked_by": "",
+      "status": "working",
+      "doing": "Building Dinosaurs and 1 more",
+      "book": "dinosaurs",
+      "last_run": ""
+    },
+    {
+      "id": "checker",
+      "name": "Checker",
+      "role": "Looks at every page and both covers against Sadik's cleanup rules and sends back anything wonky.",
+      "runs": "Book checker routine, daily 1 PM",
+      "stage": [
+        "packaged"
+      ],
+      "schedule": "Mon to Sat 1 PM",
+      "verb": "Checking every page of",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": ""
+    },
+    {
+      "id": "saver",
+      "name": "Saver",
+      "role": "Makes the book's folder in Drive (AI business > Books > name) and puts every file in it.",
+      "runs": "Book checker routine",
+      "stage": [
+        "saved"
+      ],
+      "schedule": "Mon to Sat 1 PM",
+      "verb": "Saving to Drive",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": ""
+    },
+    {
+      "id": "uploader",
+      "name": "Uploader",
+      "role": "After Sadik's yes, fills KDP in his Chrome and stops at his steps (sign-in, rights, Publish).",
+      "runs": "Started when Sadik approves a book",
+      "stage": [
+        "approved",
+        "uploading"
+      ],
+      "schedule": "When you approve a book",
+      "verb": "Uploading to KDP",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": ""
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "role": "Daily sales rank, reviews and estimated sales per book, plus one new idea to sell more.",
+      "runs": "Book sales routine, daily 7 PM",
+      "stage": [
+        "in_review",
+        "live"
+      ],
+      "schedule": "Daily 7 PM",
+      "verb": "Tracking sales for",
+      "blocked_by": "",
+      "status": "working",
+      "doing": "Tracking sales for Baby Animals and 1 more",
+      "book": "baby-animals",
+      "last_run": "2026-12-05T06:00:32Z"
+    },
+    {
+      "id": "ledger",
+      "name": "Ledger",
+      "role": "Keeps the tracker and writes the feeds for Jarvis, Mo and the book site.",
+      "runs": "Every stage change",
+      "stage": [],
+      "schedule": "Every stage change",
+      "verb": "Keeping the tracker",
+      "blocked_by": "",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": ""
+    }
+  ],
+  "updated": "2026-12-05T06:00:32Z"
 }
