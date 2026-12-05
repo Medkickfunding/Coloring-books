@@ -1,13 +1,15 @@
 # Book factory: makes the pictures for one book, checks them, builds the
 # interior, cover and listing, and saves the KDP upload package.
-# It runs Monday and Thursday mornings, or when someone presses "Run workflow".
+# It runs every morning Monday to Saturday (3 books a week, Mon/Wed/Fri dates; a day's leftover
+# pictures finish the next morning), or when someone presses "Run workflow".
+# Mode "legacy" rebuilds Dinosaurs and Things That Go from their saved pictures (no token needed).
 # Until the HF_TOKEN secret is added (see factory/README.md) every run just stops
 # quietly with nothing made. It never uploads to KDP and never spends money.
 name: Book factory
 
 on:
   schedule:
-    - cron: "0 11 * * 1,4"
+    - cron: "0 11 * * 1-6"
   workflow_dispatch:
     inputs:
       key:
@@ -18,6 +20,10 @@ on:
         description: "Only make pictures (yes/no)"
         required: false
         default: "no"
+      legacy:
+        description: "Rebuild the older books instead: dinosaurs, things-that-go, or both (leave empty for normal runs)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -27,7 +33,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  legacy:
+    if: github.event_name == 'workflow_dispatch' && inputs.legacy != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install tools
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q poppler-utils qpdf
+          bash series/setup.sh
+          sudo mkdir -p /home/claude && sudo ln -sfn "$GITHUB_WORKSPACE/book" /home/claude/book
+      - name: Rebuild
+        run: |
+          if [ "${{ inputs.legacy }}" = "both" ]; then python3 factory/legacy.py dinosaurs things-that-go; else python3 factory/legacy.py ${{ inputs.legacy }}; fi
+      - name: Keep the files
+        uses: actions/upload-artifact@v4
+        with:
+          name: kdp-package-legacy-${{ inputs.legacy }}
+          path: |
+            books/dinosaurs/out/
+            books/things-that-go/out/
+          if-no-files-found: warn
+          retention-days: 30
+
   make:
+    if: github.event_name == 'schedule' || inputs.legacy == ''
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:

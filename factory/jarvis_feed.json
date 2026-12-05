@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-04",
   "goal": 48,
-  "books_per_week": 2,
+  "books_per_week": 3,
   "live": 0,
   "in_review": 2,
   "uploaded": 0,
@@ -30,8 +30,8 @@
       "week": "2026-12-07"
     }
   ],
-  "weeks_left": 22,
-  "finish_by": "2027-05-07",
+  "weeks_left": 15,
+  "finish_by": "2027-03-20",
   "niches": [
     {
       "id": "toddler",
@@ -83,8 +83,12 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
+      "publish_date": "",
       "live_by": "",
-      "niche_name": "Toddler first coloring"
+      "drive_url": "",
+      "pdf_url": "",
+      "niche_name": "Toddler first coloring",
+      "cover": "series/shelf/baby-animals.jpg"
     },
     {
       "key": "color-and-say",
@@ -98,8 +102,12 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
+      "publish_date": "",
       "live_by": "",
-      "niche_name": "Toddler first coloring"
+      "drive_url": "",
+      "pdf_url": "",
+      "niche_name": "Toddler first coloring",
+      "cover": "series/shelf/color-and-say.jpg"
     },
     {
       "key": "dinosaurs",
@@ -113,8 +121,12 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
+      "publish_date": "2026-12-07",
       "live_by": "",
-      "niche_name": "Dinosaurs, trucks and space"
+      "drive_url": "",
+      "pdf_url": "",
+      "niche_name": "Dinosaurs, trucks and space",
+      "cover": "series/shelf/dinosaurs.jpg"
     },
     {
       "key": "things-that-go",
@@ -128,8 +140,12 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
+      "publish_date": "2026-12-09",
       "live_by": "",
-      "niche_name": "Dinosaurs, trucks and space"
+      "drive_url": "",
+      "pdf_url": "",
+      "niche_name": "Dinosaurs, trucks and space",
+      "cover": "series/shelf/things-that-go.jpg"
     },
     {
       "key": "ocean-animals",
@@ -143,8 +159,12 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "2026-12-07",
+      "publish_date": "2026-12-11",
       "live_by": "",
-      "niche_name": "Cute animals"
+      "drive_url": "",
+      "pdf_url": "",
+      "niche_name": "Cute animals",
+      "cover": ""
     },
     {
       "key": "unicorns",
@@ -158,8 +178,553 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "2026-12-07",
+      "publish_date": "2026-12-14",
       "live_by": "",
-      "niche_name": "Unicorns, mermaids and magic"
+      "drive_url": "",
+      "pdf_url": "",
+      "niche_name": "Unicorns, mermaids and magic",
+      "cover": ""
+    }
+  ],
+  "agents": [
+    {
+      "id": "mo",
+      "name": "Mo",
+      "role": "Boss. Watches the whole chain and WhatsApps Sadik when a book needs his yes.",
+      "runs": "Mo's hourly check (jarvis-project)",
+      "status": "needs a change in Mo to read mo_feed.json",
+      "current_job": "idle",
+      "boss": true
+    },
+    {
+      "id": "scout",
+      "name": "Scout",
+      "role": "Research. Reads Amazon best sellers for the next book's niche and names 3 books to match or beat.",
+      "runs": "Book planner routine, Sun, Tue, Thu",
+      "status": "ready",
+      "current_job": "idle",
+      "boss": false
+    },
+    {
+      "id": "planner",
+      "name": "Planner",
+      "role": "Keeps the 3-a-week calendar and starts each book 6 days before its date.",
+      "runs": "Book planner routine",
+      "status": "ready",
+      "current_job": "idle",
+      "boss": false
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "role": "New book name, 50 picture subjects, a checked fun fact per page, listing text.",
+      "runs": "Book planner routine",
+      "status": "ready",
+      "current_job": "Ocean Animals (planned) and 1 more",
+      "boss": false
+    },
+    {
+      "id": "artist",
+      "name": "Artist",
+      "role": "Draws the 50 pages and the cover art with Qwen-Image on Hugging Face.",
+      "runs": "GitHub, every morning Mon to Sat",
+      "status": "waiting on the HF_TOKEN secret",
+      "current_job": "Ocean Animals (planned) and 1 more",
+      "boss": false
+    },
+    {
+      "id": "inspector",
+      "name": "Inspector",
+      "role": "Machine check of every picture: empty, too dark, gray shading, frames.",
+      "runs": "GitHub, right after Artist",
+      "status": "waiting on Artist",
+      "current_job": "idle",
+      "boss": false
+    },
+    {
+      "id": "builder",
+      "name": "Builder",
+      "role": "Front and back cover, interior with blank pages, interior without blank pages, page sheets, listing.",
+      "runs": "GitHub, right after Inspector",
+      "status": "waiting on Artist",
+      "current_job": "Dinosaurs (built) and 1 more",
+      "boss": false
+    },
+    {
+      "id": "checker",
+      "name": "Checker",
+      "role": "Looks at every page and both covers against Sadik's cleanup rules and sends back anything wonky.",
+      "runs": "Book checker routine, daily 1 PM",
+      "status": "ready",
+      "current_job": "idle",
+      "boss": false
+    },
+    {
+      "id": "saver",
+      "name": "Saver",
+      "role": "Makes the book's folder in Drive (AI business > Books > name) and puts every file in it.",
+      "runs": "Book checker routine",
+      "status": "ready",
+      "current_job": "idle",
+      "boss": false
+    },
+    {
+      "id": "uploader",
+      "name": "Uploader",
+      "role": "After Sadik's yes, fills KDP in his Chrome and stops at his steps (sign-in, rights, Publish).",
+      "runs": "Started when Sadik approves a book",
+      "status": "ready, Chrome connected",
+      "current_job": "idle",
+      "boss": false
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "role": "Daily sales rank, reviews and estimated sales per book, plus one new idea to sell more.",
+      "runs": "Book sales routine, daily 7 PM",
+      "status": "ready",
+      "current_job": "Baby Animals (in_review) and 1 more",
+      "boss": false
+    },
+    {
+      "id": "ledger",
+      "name": "Ledger",
+      "role": "Keeps the tracker and writes the feeds for Jarvis, Mo and the book site.",
+      "runs": "Every stage change",
+      "status": "running",
+      "current_job": "idle",
+      "boss": false
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-07",
+      "day": "Mon",
+      "key": "dinosaurs",
+      "title": "Dinosaurs",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "built"
+    },
+    {
+      "date": "2026-12-09",
+      "day": "Wed",
+      "key": "things-that-go",
+      "title": "Things That Go",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "built"
+    },
+    {
+      "date": "2026-12-11",
+      "day": "Fri",
+      "key": "ocean-animals",
+      "title": "Ocean Animals",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "planned"
+    },
+    {
+      "date": "2026-12-14",
+      "day": "Mon",
+      "key": "unicorns",
+      "title": "Unicorns",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "planned"
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Wed",
+      "key": "valentine-animals",
+      "title": "Love Bugs Valentine",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "valentine",
+      "live_by": "2027-01-20",
+      "stage": "idea"
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Fri",
+      "key": "valentine-magic",
+      "title": "Valentine Sweethearts",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "valentine",
+      "live_by": "2027-01-20",
+      "stage": "idea"
+    },
+    {
+      "date": "2026-12-21",
+      "day": "Mon",
+      "key": "farm-friends",
+      "title": "Farm Friends",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2026-12-23",
+      "day": "Wed",
+      "key": "capybara",
+      "title": "Capybara and Friends",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Fri",
+      "key": "construction-trucks",
+      "title": "Construction Trucks",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2026-12-28",
+      "day": "Mon",
+      "key": "mermaids",
+      "title": "Mermaids",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "key": "first-foods",
+      "title": "Yummy First Foods",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-01",
+      "day": "Fri",
+      "key": "cats-dogs",
+      "title": "Cats and Dogs",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-04",
+      "day": "Mon",
+      "key": "space",
+      "title": "Outer Space",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-06",
+      "day": "Wed",
+      "key": "princesses",
+      "title": "Princesses",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-08",
+      "day": "Fri",
+      "key": "my-house",
+      "title": "Things in My House",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-11",
+      "day": "Mon",
+      "key": "easter-toddler",
+      "title": "Easter Basket",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "easter",
+      "live_by": "2027-02-20",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-13",
+      "day": "Wed",
+      "key": "easter-magic",
+      "title": "Easter Bunnies",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "easter",
+      "live_by": "2027-02-20",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-15",
+      "day": "Fri",
+      "key": "jungle",
+      "title": "Jungle Animals",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-18",
+      "day": "Mon",
+      "key": "silly-dinosaurs",
+      "title": "Silly Dinosaurs",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-20",
+      "day": "Wed",
+      "key": "axolotl",
+      "title": "Axolotls",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-22",
+      "day": "Fri",
+      "key": "robots",
+      "title": "Robots",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-25",
+      "day": "Mon",
+      "key": "fairies",
+      "title": "Fairies",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-27",
+      "day": "Wed",
+      "key": "abc-animals",
+      "title": "ABC Animals",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-01-29",
+      "day": "Fri",
+      "key": "woodland",
+      "title": "Woodland Animals",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-01",
+      "day": "Mon",
+      "key": "trains",
+      "title": "Trains",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-03",
+      "day": "Wed",
+      "key": "sweets",
+      "title": "Cute Sweets and Treats",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-05",
+      "day": "Fri",
+      "key": "count-123",
+      "title": "Count to 20",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-08",
+      "day": "Mon",
+      "key": "bugs",
+      "title": "Bugs and Butterflies",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-10",
+      "day": "Wed",
+      "key": "sharks",
+      "title": "Sharks",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-12",
+      "day": "Fri",
+      "key": "baby-dragons",
+      "title": "Baby Dragons",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-15",
+      "day": "Mon",
+      "key": "shapes-colors",
+      "title": "Shapes and Colors",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-17",
+      "day": "Wed",
+      "key": "birds",
+      "title": "Birds",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-19",
+      "day": "Fri",
+      "key": "rescue",
+      "title": "Fire Trucks and Rescue Heroes",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-22",
+      "day": "Mon",
+      "key": "magic-pets",
+      "title": "Magical Pets",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-24",
+      "day": "Wed",
+      "key": "bedtime",
+      "title": "Bedtime Snuggles",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-02-26",
+      "day": "Fri",
+      "key": "arctic",
+      "title": "Polar Animals",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-03-01",
+      "day": "Mon",
+      "key": "monster-trucks",
+      "title": "Monster Trucks",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-03-03",
+      "day": "Wed",
+      "key": "rainbows",
+      "title": "Rainbows and Sunshine",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
+    },
+    {
+      "date": "2027-03-05",
+      "day": "Fri",
+      "key": "sloths",
+      "title": "Sloths and Slow Friends",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea"
     }
   ]
 }

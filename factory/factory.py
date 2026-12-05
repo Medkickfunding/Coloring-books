@@ -24,8 +24,13 @@ BOOKS = os.path.join(REPO, 'books')
 TOOLKIT = os.path.join(REPO, 'series', 'toolkit')
 NICHES = os.path.join(FACTORY, 'niches.json')
 TRACKER = os.path.join(FACTORY, 'tracker.json')
-STAGES = ['idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'uploaded', 'in_review', 'live']
-DONE = {'built', 'packaged', 'uploaded', 'in_review', 'live'}
+STAGES = ['idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'saved', 'awaiting_approval', 'approved',
+          'rejected', 'uploading', 'uploaded', 'in_review', 'live']
+DONE = {'built', 'packaged', 'saved', 'awaiting_approval', 'approved', 'uploading', 'uploaded', 'in_review', 'live'}
+CALENDAR = os.path.join(FACTORY, 'calendar.json')
+SALES = os.path.join(FACTORY, 'sales.json')
+PUBLISH_DAYS = (0, 2, 4)  # Monday, Wednesday, Friday: one book every 2 days, weekend off
+DRIVE_BOOKS = 'AI business > Books'
 SPACE = os.environ.get('QWEN_SPACE', 'mcp-tools/Qwen-Image')
 STEPS = int(os.environ.get('QWEN_STEPS', '16'))
 LEAD_WEEKS = 3          # start a seasonal book this many weeks before its live_by date
@@ -81,6 +86,7 @@ def set_stage(key, stage, by='factory', **extra):
     T['updated'] = str(today())
     save(TRACKER, T)
     save(os.path.join(FACTORY, 'jarvis_feed.json'), summary())  # Ledger keeps the Jarvis feed current
+    save(os.path.join(FACTORY, 'mo_feed.json'), mo_feed())        # and the feed Mo reads for WhatsApp nudges
     return b
 
 
@@ -230,8 +236,10 @@ def next_titles(a):
 def ready_key(a):
     """Print the next book the picture run should make: started, words filled in, prompts written."""
     T = tracker()
-    order = sorted((b for b in T['books'] if b['stage'] in ('planned', 'pictures', 'checked')),
-                   key=lambda b: (b.get('planned_week') or '9999', b['key']))
+    horizon = str(today() + dt.timedelta(days=getattr(a, 'days', 6) or 6))
+    order = sorted((b for b in T['books'] if b['stage'] in ('planned', 'pictures', 'checked', 'rejected')
+                    and (b.get('publish_date') or b.get('planned_week') or '9999') <= horizon),
+                   key=lambda b: (b.get('publish_date') or b.get('planned_week') or '9999', b['key']))
     for b in order:
         d = os.path.join(BOOKS, b['key'])
         words = ''.join(open(os.path.join(d, f)).read() for f in ('book.json', 'subjects.py') if os.path.exists(os.path.join(d, f)))
@@ -481,7 +489,7 @@ def summary():
     per = []
     for n in N['niches']:
         bs = [b for b in books if b['niche'] == n['id']]
-        per.append({'id': n['id'], 'name': n['name'], 'ages': n['ages'], 'target': N['books_per_niche'],
+        per.append({'id': n['id'], 'name': n['name'], 'ages': n['ages'], 'target': len(n['slots']),
                     'live': sum(1 for b in bs if b['stage'] == 'live'),
                     'in_review': sum(1 for b in bs if b['stage'] == 'in_review'),
                     'started': len(bs)})
@@ -494,8 +502,29 @@ def summary():
             'weeks_left': weeks, 'finish_by': str(today() + dt.timedelta(weeks=weeks)),
             'niches': per,
             'books': [{k: b.get(k, '') for k in ('key', 'title', 'niche', 'ages', 'stage', 'paperback', 'kindle', 'price',
-                                                 'asin', 'amazon_url', 'planned_week', 'live_by')} | {'niche_name': nm[b['niche']]['name']}
-                      for b in books]}
+                                                 'asin', 'amazon_url', 'planned_week', 'publish_date', 'live_by', 'drive_url',
+                                                 'pdf_url')}
+                      | {'niche_name': nm.get(b['niche'], {}).get('name', b['niche']),
+                         'cover': f"series/shelf/{b['key']}.jpg" if os.path.exists(os.path.join(REPO, 'series', 'shelf', f"{b['key']}.jpg")) else ''}
+                      for b in books],
+            'agents': agents_now(books),
+            'calendar': load(CALENDAR)['books'] if os.path.exists(CALENDAR) else []}
+
+
+def agents_now(books):
+    path = os.path.join(FACTORY, 'agents.json')
+    if not os.path.exists(path):
+        return []
+    A = load(path)
+    out = []
+    for ag in A['agents']:
+        mine = [b for b in books if b['stage'] in ag.get('stage', [])]
+        mine.sort(key=lambda b: b.get('publish_date') or '9999')
+        job = f"{mine[0]['title']} ({mine[0]['stage']})" if mine else 'idle'
+        if len(mine) > 1:
+            job += f" and {len(mine) - 1} more"
+        out.append({k: ag[k] for k in ('id', 'name', 'role', 'runs', 'status')} | {'current_job': job, 'boss': ag['id'] == A.get('boss')})
+    return out
 
 
 def jarvis(a):
@@ -503,6 +532,226 @@ def jarvis(a):
     out = a.out or os.path.join(FACTORY, 'jarvis_feed.json')
     save(out, s)
     print('wrote', out)
+
+
+# ---------------------------------------------------------------- Calendar (3 books a week)
+
+def publish_dates(start, weeks):
+    d = start
+    out = []
+    while len(out) < weeks * len(PUBLISH_DAYS):
+        if d.weekday() in PUBLISH_DAYS:
+            out.append(d)
+        d += dt.timedelta(days=1)
+    return out
+
+
+def calendar(a):
+    """Lay out one book per publish day (Mon, Wed, Fri) for the next N weeks.
+    Order: books already built but not uploaded, then books already planned, then seasonal books
+    in their window, then the niche with the fewest books. Titles come from niches.json, so when the
+    strategy changes niches.json, run this again and the open dates refill."""
+    T, N = tracker(), niches()
+    start = dt.date.fromisoformat(a.start) if a.start else monday(today())
+    dates = publish_dates(start, a.weeks)
+    nm = {n['id']: n for n in N['niches']}
+    rows = []
+    # 1. built, not uploaded; 2. planned or in progress
+    first = [b for b in T['books'] if b['stage'] in ('built', 'packaged', 'saved', 'awaiting_approval', 'approved')]
+    then = [b for b in T['books'] if b['stage'] in ('planned', 'pictures', 'checked', 'rejected')]
+    queue = [(b['key'], b['title'], b['niche'], b.get('season', ''), b.get('live_by', ''), b['stage']) for b in first + then]
+    used = {b['key'] for b in T['books']}
+    count = {n['id']: sum(1 for b in T['books'] if b['niche'] == n['id']) for n in N['niches']}
+    seasonal = []
+    for n in N['niches']:
+        for s in n['slots']:
+            if s['key'] not in used and s.get('live_by'):
+                seasonal.append((dt.date.fromisoformat(s['live_by']), n, s))
+    seasonal.sort(key=lambda x: x[0])
+    qi = 0
+    for d in dates:
+        if qi < len(queue):
+            k, t, niche, season, live_by, stage = queue[qi]; qi += 1
+            rows.append({'date': str(d), 'day': d.strftime('%a'), 'key': k, 'title': t, 'niche': niche,
+                         'niche_name': nm.get(niche, {}).get('name', niche), 'season': season, 'live_by': live_by,
+                         'stage': stage})
+            continue
+        pick = None
+        for i, (lb, n, s) in enumerate(seasonal):
+            # due if the publish date sits between 6 weeks and 1 week before the season's live-by date
+            if lb - dt.timedelta(weeks=6) <= d <= lb - dt.timedelta(days=7):
+                pick = (n, s); seasonal.pop(i); break
+        if not pick:
+            opts = []
+            for n in N['niches']:
+                for s in n['slots']:
+                    if s['key'] in used or s.get('live_by'):
+                        continue
+                    opts.append((count[n['id']], N['niches'].index(n), n, s)); break
+            if not opts:
+                rows.append({'date': str(d), 'day': d.strftime('%a'), 'key': '', 'title': 'OPEN: add titles to niches.json',
+                             'niche': '', 'niche_name': '', 'season': '', 'live_by': '', 'stage': 'idea'})
+                continue
+            opts.sort(key=lambda x: x[:2])
+            pick = opts[0][2:]
+        n, s = pick
+        used.add(s['key']); count[n['id']] += 1
+        rows.append({'date': str(d), 'day': d.strftime('%a'), 'key': s['key'], 'title': s['title'], 'niche': n['id'],
+                     'niche_name': n['name'], 'season': s.get('season', ''), 'live_by': s.get('live_by', ''), 'stage': 'idea'})
+    cal = {'made': str(today()), 'start': str(start), 'weeks': a.weeks, 'publish_days': 'Mon, Wed, Fri', 'books': rows}
+    if a.dry_run:
+        for r in rows:
+            print(r['date'], r['day'], r['key'] or '-', '|', r['title'], '|', r['niche_name'], r['season'])
+        return cal
+    save(CALENDAR, cal)
+    # stamp publish dates on books already in the tracker
+    T = tracker()
+    for r in rows:
+        b = book_row(T, r['key']) if r['key'] else None
+        if b:
+            b['publish_date'] = r['date']
+    save(TRACKER, T)
+    write_calendar_md(cal)
+    print(f"calendar: {len(rows)} books from {rows[0]['date']} to {rows[-1]['date']} -> factory/calendar.json, factory/CALENDAR.md")
+    return cal
+
+
+def write_calendar_md(cal):
+    lines = ['# Book calendar', '',
+             f"One book every publish day (Mon, Wed, Fri), {cal['weeks']} weeks from {cal['start']}. Made {cal['made']}.",
+             'The date is the day the book should reach you for approval. Seasonal books are placed so they are live',
+             'at least a week before their season. Run `python3 factory/factory.py calendar --weeks 13` to refill.', '',
+             '| Date | Day | Book | Niche | Note |', '|---|---|---|---|---|']
+    for r in cal['books']:
+        note = r['season'] and f"{r['season']}, live by {r['live_by']}" or ''
+        if r['stage'] not in ('idea',):
+            note = (note + '; ' if note else '') + f"now {r['stage']}"
+        lines.append(f"| {r['date']} | {r['day']} | {r['title']} | {r['niche_name']} | {note} |")
+    open(os.path.join(FACTORY, 'CALENDAR.md'), 'w').write('\n'.join(lines) + '\n')
+
+
+def due(a):
+    """Planner: start every calendar book whose date is within --days and is not in the tracker yet."""
+    if not os.path.exists(CALENDAR):
+        raise SystemExit('No calendar yet. Run: python3 factory/factory.py calendar --weeks 13')
+    cal, N = load(CALENDAR), niches()
+    nm = {n['id']: n for n in N['niches']}
+    horizon = str(today() + dt.timedelta(days=a.days))
+    started = []
+    for r in cal['books']:
+        if not r['key'] or r['date'] > horizon:
+            continue
+        T = tracker()
+        if book_row(T, r['key']):
+            continue
+        n = nm[r['niche']]
+        if not os.path.isdir(os.path.join(BOOKS, r['key'])):
+            cmd = [sys.executable, os.path.join(TOOLKIT, 'new_book.py'), r['key'], r['title'], '--ages', n['ages']]
+            if n['style'] == 'toddler':
+                cmd.append('--toddler')
+            if a.dry_run:
+                print('would start', r['key'], r['date']); continue
+            subprocess.run(cmd, check=True, cwd=REPO)
+        T = tracker()
+        T['books'].append({'key': r['key'], 'title': r['title'], 'niche': r['niche'], 'ages': n['ages'],
+                           'stage': 'planned', 'paperback': 'not_uploaded', 'kindle': 'skip', 'price': N['price'],
+                           'asin': '', 'amazon_url': '', 'planned_week': str(monday(dt.date.fromisoformat(r['date'])) - dt.timedelta(days=7)),
+                           'publish_date': r['date'], 'season': r.get('season', ''), 'live_by': r.get('live_by', ''),
+                           'notes': '', 'history': [{'date': str(today()), 'stage': 'planned', 'by': 'planner'}]})
+        T['updated'] = str(today())
+        save(TRACKER, T)
+        started.append(r['key'])
+    print('started:', ' '.join(started) if started else 'nothing new')
+    todo = []
+    for b in tracker()['books']:
+        if b['stage'] != 'planned':
+            continue
+        d = os.path.join(BOOKS, b['key'])
+        words = ''.join(open(os.path.join(d, f)).read() for f in ('book.json', 'subjects.py') if os.path.exists(os.path.join(d, f)))
+        if 'TODO' in words or not os.path.exists(os.path.join(d, 'prompts.json')):
+            todo.append(f"{b['key']} (publish {b.get('publish_date', '?')})")
+    if todo:
+        print('Writer next, fill the words for:', ', '.join(todo))
+
+
+# ---------------------------------------------------------------- Checker, approval, Drive
+
+OUT_FILES = [  # (file pattern in books/KEY/out, name in the Drive folder)
+    ('{s}_KDP_Interior_8.5x11.pdf', '{t} - Interior WITH blank pages (paperback).pdf'),
+    ('{s}_Interior_No_Blank_Pages_8.5x11.pdf', '{t} - Interior NO blank pages (ebook).pdf'),
+    ('{s}_KDP_Cover_Full_Wrap.pdf', '{t} - Cover full wrap (paperback).pdf'),
+    ('{s}_KDP_Cover_Full_Wrap_No_Blank_Pages.pdf', '{t} - Cover full wrap (no-blank version).pdf'),
+    ('{s}_Front_Cover.png', '{t} - Front cover.png'),
+    ('{s}_Front_Cover.jpg', '{t} - Front cover.jpg'),
+    ('{s}_Back_Cover.png', '{t} - Back cover.png'),
+    ('{s}_Cover_Preview.png', '{t} - Cover preview.png'),
+    ('Listing_text.txt', '{t} - Listing text.txt'),
+    ('KDP_Upload_Steps.txt', '{t} - KDP upload steps.txt'),
+]
+
+
+def files(a):
+    """Print the files the Saver uploads to Drive, with their Drive names, as JSON."""
+    sys_path_toolkit()
+    from common import load_book, book_dir
+    d = book_dir(a.key)
+    try:
+        bk = load_book(a.key)
+    except Exception:  # older books (Dinosaurs, Things That Go) have no book.json
+        bk = {'title': book_row(tracker(), a.key)['title']}
+    s = bk['title'].replace('&', 'and').replace('!', '').replace(' ', '_')
+    title = bk['title']
+    rows = []
+    for src, name in OUT_FILES:
+        f = os.path.join(d, 'out', src.format(s=s))
+        rows.append({'file': os.path.relpath(f, REPO), 'drive_name': name.format(t=bk['title']), 'exists': os.path.exists(f)})
+    print(json.dumps({'book': a.key, 'drive_folder': f"{DRIVE_BOOKS} > {title}", 'files': rows}, indent=2))
+
+
+def approve(a):
+    b = set_stage(a.key, 'approved', by='sadik')
+    print(f"{b['title']}: approved. Uploader next: start the KDP upload thread (factory/agents/4_uploader.md).")
+
+
+def reject(a):
+    b = set_stage(a.key, 'rejected', by='sadik', notes=a.note)
+    print(f"{b['title']}: sent back. Note: {a.note}")
+
+
+def mo_feed():
+    """What Mo needs: books waiting for Sadik's yes (with the Drive link) and the latest sales line."""
+    T = tracker()
+    wait = [{'key': b['key'], 'title': b['title'], 'drive_url': b.get('drive_url', ''), 'pdf_url': b.get('pdf_url', ''),
+             'since': next((h['date'] for h in reversed(b.get('history', [])) if h['stage'] == 'awaiting_approval'), '')}
+            for b in T['books'] if b['stage'] == 'awaiting_approval']
+    sales = load(SALES) if os.path.exists(SALES) else {'days': []}
+    last = sales['days'][-1] if sales['days'] else {}
+    return {'updated': str(today()), 'waiting_for_your_yes': wait, 'latest_sales_day': last.get('date', ''),
+            'latest_sales_line': last.get('summary', ''),
+            'message_hint': 'If waiting_for_your_yes is not empty, WhatsApp Sadik once per book: title, the pdf_url to read '
+                            'on his phone, and that he can approve it in the book-ai-projects chat.'}
+
+
+# ---------------------------------------------------------------- Sales
+
+def sales(a):
+    """Add one day of public Amazon numbers for one book. Royalties are added only from his KDP report."""
+    S = load(SALES) if os.path.exists(SALES) else {'days': []}
+    day = a.date or str(today())
+    row = next((r for r in S['days'] if r['date'] == day), None)
+    if not row:
+        row = {'date': day, 'books': {}, 'summary': ''}
+        S['days'].append(row)
+    rec = row['books'].setdefault(a.key, {})
+    for k in ('bsr', 'reviews', 'rating', 'price', 'units', 'royalty'):
+        v = getattr(a, k)
+        if v is not None:
+            rec[k] = v
+    if a.summary:
+        row['summary'] = a.summary
+    save(SALES, S)
+    save(os.path.join(FACTORY, 'mo_feed.json'), mo_feed())
+    print(day, a.key, rec)
 
 
 # ---------------------------------------------------------------- main
@@ -513,7 +762,16 @@ def main():
     sp.add_parser('status')
     x = sp.add_parser('scout'); x.add_argument('file')
     x = sp.add_parser('next'); x.add_argument('--n', type=int, default=2); x.add_argument('--week'); x.add_argument('--dry-run', action='store_true')
-    sp.add_parser('ready')
+    x = sp.add_parser('ready'); x.add_argument('--days', type=int, default=6)
+    x = sp.add_parser('calendar'); x.add_argument('--weeks', type=int, default=13); x.add_argument('--start'); x.add_argument('--dry-run', action='store_true')
+    x = sp.add_parser('due'); x.add_argument('--days', type=int, default=6); x.add_argument('--dry-run', action='store_true')
+    x = sp.add_parser('files'); x.add_argument('key')
+    x = sp.add_parser('approve'); x.add_argument('key')
+    x = sp.add_parser('reject'); x.add_argument('key'); x.add_argument('--note', required=True)
+    x = sp.add_parser('sales'); x.add_argument('key'); x.add_argument('--date')
+    for k in ('bsr', 'reviews', 'units'): x.add_argument('--' + k, type=int)
+    for k in ('rating', 'price', 'royalty'): x.add_argument('--' + k, type=float)
+    x.add_argument('--summary')
     x = sp.add_parser('prompts'); x.add_argument('key')
     x = sp.add_parser('images'); x.add_argument('key'); x.add_argument('--live', action='store_true'); x.add_argument('--only', nargs='*')
     x = sp.add_parser('qc'); x.add_argument('key')
@@ -521,14 +779,17 @@ def main():
     x = sp.add_parser('package'); x.add_argument('key'); x.add_argument('--rebuild', action='store_true')
     x = sp.add_parser('set'); x.add_argument('key'); x.add_argument('stage')
     x.add_argument('--paperback'); x.add_argument('--kindle'); x.add_argument('--asin'); x.add_argument('--url')
+    x.add_argument('--drive-url'); x.add_argument('--pdf-url'); x.add_argument('--note'); x.add_argument('--by', default='sadik')
     x = sp.add_parser('jarvis'); x.add_argument('--out')
     a = p.parse_args()
     if a.cmd == 'set':
-        b = set_stage(a.key, a.stage, by='sadik', paperback=a.paperback, kindle=a.kindle, asin=a.asin, amazon_url=a.url)
+        b = set_stage(a.key, a.stage, by=a.by, paperback=a.paperback, kindle=a.kindle, asin=a.asin, amazon_url=a.url,
+                      drive_url=a.drive_url, pdf_url=a.pdf_url, notes=a.note)
         print(f"{b['title']}: {b['stage']}")
         return
     {'status': status, 'scout': scout, 'next': next_titles, 'prompts': prompts, 'images': images, 'qc': qc,
-     'build': build, 'package': package, 'jarvis': jarvis, 'ready': ready_key}[a.cmd](a)
+     'build': build, 'package': package, 'jarvis': jarvis, 'ready': ready_key, 'calendar': calendar, 'due': due,
+     'files': files, 'approve': approve, 'reject': reject, 'sales': sales}[a.cmd](a)
 
 
 if __name__ == '__main__':

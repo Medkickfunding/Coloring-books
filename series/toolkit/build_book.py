@@ -6,7 +6,8 @@
   python3 series/toolkit/build_book.py KEY front       # 4 front pages
   python3 series/toolkit/build_book.py KEY interior    # assemble interior PDF with blank backs
   python3 series/toolkit/build_book.py KEY cover       # front, back (with series shelf), full wrap
-  python3 series/toolkit/build_book.py KEY all         # pictures + front + interior + cover + zip
+  python3 series/toolkit/build_book.py KEY sheets      # page sheets (10 pages each) for the Checker
+  python3 series/toolkit/build_book.py KEY all         # pictures + front + interior (2 versions) + cover + zip + sheets
 
 Outputs go to books/KEY/out/ (git-ignored PDFs). Picture sources: books/KEY/fixed/<k>.png wins over raw/<k>.webp|png.
 """
@@ -77,6 +78,11 @@ def interior(key):
     subprocess.run(['qpdf', '--empty', '--pages', *parts, '--', out], check=True)
     n = len(parts)
     print(f'interior: {n} pages -> {out}')
+    # second version with no blank pages behind the pictures (ebook, or a thinner print run)
+    nob = [p for p in parts if p != blank]
+    out2 = f'{d}/out/{slug(bk)}_Interior_No_Blank_Pages_8.5x11.pdf'
+    subprocess.run(['qpdf', '--empty', '--pages', *nob, '--', out2], check=True)
+    print(f'interior without blank pages: {len(nob)} pages -> {out2}')
     if n > PAGE_COST_LIMIT:
         print(f'WARNING: {n} pages is over {PAGE_COST_LIMIT}; KDP print cost goes up. Use fewer pictures.')
     return out, n
@@ -95,7 +101,13 @@ def cover(key, pages=None):
     cv.back(bk, samples, bpng, f'{d}/cover_art')
     s = slug(bk)
     w, h, spine = cv.wrap(bpng, fpng, pages, f'{d}/out/{s}_KDP_Cover_Full_Wrap.pdf', f'{d}/out/{s}_Cover_Preview.png')
-    Image.open(fpng).save(f'{d}/out/{s}_Front_Cover.jpg', quality=92)
+    Image.open(fpng).convert('RGB').save(f'{d}/out/{s}_Front_Cover.jpg', quality=92)
+    shutil.copyfile(fpng, f'{d}/out/{s}_Front_Cover.png')
+    shutil.copyfile(bpng, f'{d}/out/{s}_Back_Cover.png')
+    # matching wrap for the no-blank-pages interior (thinner spine)
+    nob_pages = 4 + len(S)
+    if nob_pages >= 24:
+        cv.wrap(bpng, fpng, nob_pages, f'{d}/out/{s}_KDP_Cover_Full_Wrap_No_Blank_Pages.pdf')
     print(f'cover {w:.4f} x {h:.4f} in, spine {spine:.4f} in ({pages} pages)')
     # keep the series shelf up to date with this book's front cover
     im = Image.open(fpng).convert('RGB'); im = im.resize((700, int(im.height * 700 / im.width)), Image.LANCZOS)
@@ -123,10 +135,34 @@ def package(key):
     listing(key)
     z = f'{d}/out/{bk["title"]} - FINAL.zip'
     with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
-        for f in (f'{s}_KDP_Interior_8.5x11.pdf', f'{s}_KDP_Cover_Full_Wrap.pdf', f'{s}_Front_Cover.jpg',
-                  f'{s}_Cover_Preview.png', 'Listing_text.txt'):
-            zf.write(f'{d}/out/{f}', f'{s}/{f}')
+        for f in (f'{s}_KDP_Interior_8.5x11.pdf', f'{s}_Interior_No_Blank_Pages_8.5x11.pdf', f'{s}_KDP_Cover_Full_Wrap.pdf',
+                  f'{s}_KDP_Cover_Full_Wrap_No_Blank_Pages.pdf', f'{s}_Front_Cover.jpg', f'{s}_Front_Cover.png',
+                  f'{s}_Back_Cover.png', f'{s}_Cover_Preview.png', 'Listing_text.txt'):
+            if os.path.exists(f'{d}/out/{f}'):
+                zf.write(f'{d}/out/{f}', f'{s}/{f}')
     print('zip:', z)
+
+
+def sheets(key):
+    """Render every page of the no-blank interior to small images, 10 pages per sheet, for the Checker to look at."""
+    from PIL import Image, ImageDraw
+    d, bk = book_dir(key), load_book(key)
+    pdf = f'{d}/out/{slug(bk)}_Interior_No_Blank_Pages_8.5x11.pdf'
+    tmp, out = f'{d}/prep/sheets', f'{d}/out/check'
+    shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp); os.makedirs(out, exist_ok=True)
+    subprocess.run(['pdftoppm', '-r', '40', '-png', pdf, f'{tmp}/pg'], check=True)
+    pages = sorted(os.listdir(tmp))
+    for n in range(0, len(pages), 10):
+        ims = [Image.open(f'{tmp}/{p}').convert('RGB') for p in pages[n:n + 10]]
+        w, h = ims[0].size
+        sheet = Image.new('RGB', (5 * w + 60, 2 * (h + 40) + 20), 'white')
+        dr = ImageDraw.Draw(sheet)
+        for i, im in enumerate(ims):
+            x, y = 10 + (i % 5) * (w + 10), 10 + (i // 5) * (h + 40)
+            sheet.paste(im, (x, y + 30)); dr.rectangle([x - 1, y + 29, x + w, y + 30 + h], outline='#999')
+            dr.text((x, y + 8), f'page {n + i + 1}', fill='black')
+        sheet.save(f'{out}/sheet_{n // 10 + 1:02d}.jpg', quality=85)
+    print(f'{len(pages)} pages -> {out}/sheet_*.jpg')
 
 
 def check(key):
@@ -165,7 +201,8 @@ if __name__ == '__main__':
     elif step == 'front': front(key)
     elif step == 'interior': interior(key)
     elif step == 'cover': cover(key)
+    elif step == 'sheets': sheets(key)
     elif step == 'all':
-        pictures(key); front(key); _, n = interior(key); cover(key, n); package(key)
+        pictures(key); front(key); _, n = interior(key); cover(key, n); package(key); sheets(key)
     else:
         raise SystemExit(__doc__)

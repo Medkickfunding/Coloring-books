@@ -73,7 +73,8 @@
           "stage": "built",
           "by": "factory"
         }
-      ]
+      ],
+      "publish_date": "2026-12-07"
     },
     {
       "key": "things-that-go",
@@ -94,7 +95,8 @@
           "stage": "built",
           "by": "factory"
         }
-      ]
+      ],
+      "publish_date": "2026-12-09"
     },
     {
       "key": "ocean-animals",
@@ -117,7 +119,8 @@
           "stage": "planned",
           "by": "planner"
         }
-      ]
+      ],
+      "publish_date": "2026-12-11"
     },
     {
       "key": "unicorns",
@@ -140,7 +143,8 @@
           "stage": "planned",
           "by": "planner"
         }
-      ]
+      ],
+      "publish_date": "2026-12-14"
     }
   ]
 }
