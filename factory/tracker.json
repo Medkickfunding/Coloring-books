@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "stages": [
     "idea",
     "planned",
@@ -17,19 +17,24 @@
       "title": "Baby Animals",
       "niche": "toddler",
       "ages": "3-5",
-      "stage": "in_review",
-      "paperback": "in_review",
+      "stage": "live",
+      "paperback": "live",
       "kindle": "in_review",
       "price": "$9.99",
-      "asin": "",
-      "amazon_url": "",
+      "asin": "B0HTTR69YD",
+      "amazon_url": "https://www.amazon.com/dp/B0HTTR69YD",
       "planned_week": "",
-      "notes": "21 pictures. Series plan: expand to 50 with blank backs later.",
+      "notes": "KDP email Dec 4: paperback published; Kindle status not confirmed by email",
       "history": [
         {
           "date": "2026-12-03",
           "stage": "in_review",
           "by": "Sadik"
+        },
+        {
+          "date": "2026-12-06",
+          "stage": "live",
+          "by": "tally"
         }
       ],
       "cover_thumb": "series/shelf/baby-animals.jpg",
@@ -40,19 +45,24 @@
       "title": "Color & Say!",
       "niche": "toddler",
       "ages": "2-5",
-      "stage": "in_review",
-      "paperback": "in_review",
-      "kindle": "in_review",
+      "stage": "live",
+      "paperback": "live",
+      "kindle": "live",
       "price": "$9.99",
-      "asin": "",
-      "amazon_url": "",
+      "asin": "B0HV12919L",
+      "amazon_url": "https://www.amazon.com/dp/B0HV12919L",
       "planned_week": "",
-      "notes": "Cover respun for 104 pages. Kindle not in KDP Select yet; description still has the old marker tip.",
+      "notes": "KDP emails Dec 5: paperback published, Kindle live, Kindle not in KDP Select",
       "history": [
         {
           "date": "2026-12-03",
           "stage": "in_review",
           "by": "Sadik"
+        },
+        {
+          "date": "2026-12-06",
+          "stage": "live",
+          "by": "tally"
         }
       ],
       "cover_thumb": "series/shelf/color-and-say.jpg",

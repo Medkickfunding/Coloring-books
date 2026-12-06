@@ -182,7 +182,7 @@
       "status": "working",
       "doing": "Tracking sales for Baby Animals and 1 more",
       "book": "baby-animals",
-      "last_run": "2026-12-05T06:00:32Z"
+      "last_run": "2026-12-06T13:02:41Z"
     },
     {
       "id": "ledger",
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-05T06:00:32Z"
+  "updated": "2026-12-06T13:02:41Z"
 }
