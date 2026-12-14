@@ -35,9 +35,13 @@ SPACE = os.environ.get('QWEN_SPACE', 'mcp-tools/Qwen-Image')
 STEPS = int(os.environ.get('QWEN_STEPS', '16'))
 LEAD_WEEKS = 3          # start a seasonal book this many weeks before its live_by date
 
-STYLE = ('kids coloring book page, {what}, kawaii, bold thick black outlines, big simple shapes, '
-         'pure white background, no shading, no gray, no text{extra}')
-NEG = 'border, frame, text, letters, shading, gray fill, black background, screentone, extra limbs, extra eyes'
+# Picture rules come from skills/kids-coloring-interior-style and skills/coloring-page-checker.
+STYLE = ('kids coloring book page, {what}, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, '
+         'whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, '
+         'wheels and legs left white, pure white background, no shading, no gray, no text{extra}')
+NEG = ('border, frame, text, letters, numbers, shading, gray fill, black background, screentone, solid black fill, '
+       'black wheels, silhouette, cropped, cut off, out of frame, extra limbs, missing legs, extra eyes, uneven eyes, '
+       'broken lines, scary face')
 COVER = ('{what}, cute kawaii cartoon characters, flat 2D vector style, bright cheerful colors, bold dark outlines, '
          'group of characters, plain pure white background, no text, no letters')
 
@@ -267,7 +271,8 @@ def prompts(a):
     if todo:
         raise SystemExit(f'{len(todo)} subjects still say TODO in books/{a.key}/subjects.py')
     toddler = bk.get('label_only')
-    extra = ', one object only, no background' if toddler else ', small stars and hearts around'
+    extra = (', one object only, centered, no background, no ground line' if toddler
+             else ', simple scene with a ground line and one or two background items, small stars and hearts in the sky')
     pics = [{'key': k, 'name': n, 'prompt': STYLE.format(what=bk.get('prompt_subject', '{name}').format(name=n), extra=extra)}
             for k, n, _ in S]
     art = bk['cover'].get('art') or 'front_art.png'
@@ -318,6 +323,12 @@ def images(a):
             print('  would make', os.path.relpath(f, REPO), ':', p[:90])
         print('Dry run. Add --live to make them.')
         return
+    # One book is about 51 pictures, roughly 15 to 20 minutes of GPU time. His PRO plan gives 40
+    # free minutes a day, so one book per run stays free. The cap keeps a run from going past it.
+    cap = int(os.environ.get('MAX_PICTURES_PER_RUN', '55'))
+    if len(todo) > cap:
+        print(f'Making {cap} now; the next run makes the other {len(todo) - cap}.')
+        todo = todo[:cap]
     c, api, params = _client()
     ok = fail = 0
     for p, f in todo:
@@ -336,7 +347,7 @@ def images(a):
             except Exception as e:
                 msg = str(e)
                 print(f'  try {attempt + 1} failed for {os.path.basename(f)}: {msg[:160]}', flush=True)
-                if 'quota' in msg.lower():
+                if any(w in msg.lower() for w in ('quota', 'credit', 'billing', 'payment', 'pro subscribers')):
                     print('Daily Hugging Face GPU quota is used up. The next run picks up where this one stopped.')
                     print(f'made {ok}, stopped early'); return finish_images(a.key, ok, len(todo))
                 time.sleep(20 * (attempt + 1))
@@ -357,16 +368,26 @@ def finish_images(key, ok, want):
 
 # ---------------------------------------------------------------- Inspector
 
-def qc_one(path):
-    """Cheap checks a person would catch at a glance. Returns a list of problems."""
+def qc_one(path, final=False):
+    """Checks a machine can do. Returns a list of problems.
+
+    The full list of what a person checks by eye is in skills/coloring-page-checker/SKILL.md.
+    These catch the problems Dr. Bizanti flagged on the first books that show up as numbers:
+    frames, solid black fills, gray patches, pictures that end in a hard cut line, and the gray
+    paper edge Qwen sometimes leaves around the page. final=True checks a finished page from
+    prep/ (after the frame was cropped), so a gray edge there is a problem, not something to crop.
+    """
     import numpy as np
     from PIL import Image
+    from scipy import ndimage as ndi
     g = np.asarray(Image.open(path).convert('L').resize((512, 512)), dtype=np.float32)
     probs = []
-    # Qwen often draws the page as a sheet of paper on a gray table. The toolkit's deframe step
-    # crops that away, so judge only the middle of the sheet in that case.
     rim = np.r_[g[:16].ravel(), g[-16:].ravel(), g[:, :16].ravel(), g[:, -16:].ravel()]
     if ((rim > 60) & (rim < 200)).mean() > 0.5:
+        if final:
+            probs.append('gray paper edge left around the picture')
+        # Qwen often draws the page as a sheet of paper on a gray table. The toolkit's deframe step
+        # crops that away, so judge only the middle of the sheet.
         g = g[103:409, 103:409]
     dark = g < 100
     mid = (g >= 100) & (g < 200)
@@ -381,7 +402,49 @@ def qc_one(path):
     edges = [dark[:b].mean(1), dark[-b:].mean(1), dark[:, :b].mean(0), dark[:, -b:].mean(0)]
     if sum(1 for e in edges if e.max() > 0.6) >= 3:
         probs.append('frame or border')
+    # Solid black: what is left after shaving 7 pixels off every line. Outlines vanish, filled
+    # wheels, legs, trees and windows stay. (His notes: Utahraptor legs, tractor wheel, mud puddle.)
+    er = ndi.binary_erosion(dark, structure=np.ones((15, 15)))
+    lab, n = ndi.label(er)
+    if n and np.bincount(lab.ravel())[1:].max() / dark.size > 0.009:
+        probs.append('large solid black area (wheel, leg, tree or window filled in?)')
+    # Gray patches: flat gray areas a child cannot color over cleanly. The pink-gray cheek blush is
+    # lighter than 205 and passes.
+    gray = ndi.binary_erosion((g >= 110) & (g < 205), structure=np.ones((5, 5)))
+    lab, n = ndi.label(gray)
+    if n and np.bincount(lab.ravel())[1:].max() / dark.size > 0.0015:
+        probs.append('gray patch inside the drawing')
+    # Hard cut line: the drawing stops in a straight line short of the page edge, cutting through
+    # legs, grass or wheels. (His notes: tractor top, school bus and crane bottoms, palm tree top.)
+    h = dark.shape[0]
+    for side, M in (('bottom', dark), ('top', dark[::-1]), ('right', dark.T), ('left', dark.T[::-1])):
+        rows = np.where(M.any(1))[0]
+        if not len(rows) or rows[-1] >= h - 6:
+            continue
+        last = rows[-1]
+        cuts = max(int((np.diff(M[r].astype(int)) == 1).sum() + M[r][0]) for r in (last, last - 1))
+        if cuts >= 6:
+            probs.append(f'cut off in a straight line at the {side}')
     return probs
+
+
+def recheck(a):
+    """Final check of a built book: every page in prep/ with final=True. Writes qc_final.json."""
+    d = os.path.join(BOOKS, a.key, 'prep')
+    if not os.path.isdir(d):
+        raise SystemExit(f'No finished pages for {a.key} yet. Run build first.')
+    rep = {}
+    for f in sorted(os.listdir(d)):
+        if f.endswith('.png'):
+            p = qc_one(os.path.join(d, f), final=True)
+            if p:
+                rep[f[:-4]] = p
+    save(os.path.join(BOOKS, a.key, 'qc_final.json'), {'date': str(today()), 'flagged': rep,
+         'note': 'Machine flags only. Do the full-size eye check in skills/coloring-page-checker/SKILL.md too.'})
+    print(f'{len(rep)} pages flagged in {a.key}')
+    for k, v in rep.items():
+        print(f'  {k}: {", ".join(v)}')
+    return rep
 
 
 def qc(a):
@@ -755,6 +818,7 @@ OUT_FILES = [  # (file pattern in books/KEY/out, name in the Drive folder)
     ('{s}_Front_Cover.png', '{t} - Front cover.png'),
     ('{s}_Front_Cover.jpg', '{t} - Front cover.jpg'),
     ('{s}_Back_Cover.png', '{t} - Back cover.png'),
+    ('{s}_Back_Cover.jpg', '{t} - Back cover.jpg'),
     ('{s}_Cover_Preview.png', '{t} - Cover preview.png'),
     ('Listing_text.txt', '{t} - Listing text.txt'),
     ('KDP_Upload_Steps.txt', '{t} - KDP upload steps.txt'),
@@ -871,6 +935,7 @@ def main():
     x = sp.add_parser('prompts'); x.add_argument('key')
     x = sp.add_parser('images'); x.add_argument('key'); x.add_argument('--live', action='store_true'); x.add_argument('--only', nargs='*')
     x = sp.add_parser('qc'); x.add_argument('key')
+    x = sp.add_parser('recheck'); x.add_argument('key')
     x = sp.add_parser('build'); x.add_argument('key')
     x = sp.add_parser('package'); x.add_argument('key'); x.add_argument('--rebuild', action='store_true')
     x = sp.add_parser('set'); x.add_argument('key'); x.add_argument('stage')
@@ -883,7 +948,7 @@ def main():
                       drive_url=a.drive_url, pdf_url=a.pdf_url, notes=a.note)
         print(f"{b['title']}: {b['stage']}")
         return
-    {'status': status, 'scout': scout, 'next': next_titles, 'prompts': prompts, 'images': images, 'qc': qc,
+    {'status': status, 'scout': scout, 'next': next_titles, 'prompts': prompts, 'images': images, 'qc': qc, 'recheck': recheck,
      'build': build, 'package': package, 'jarvis': jarvis, 'ready': ready_key, 'calendar': calendar, 'due': due,
      'files': files, 'approve': approve, 'reject': reject, 'sales': sales, 'agent': agent_block}[a.cmd](a)
 

@@ -11,7 +11,7 @@ Scout reads the Amazon kids coloring best seller list once a month and scores th
 Planner picks the next title: seasonal books first (Valentine, Easter, Halloween, Christmas), then the niche with the fewest books.
 Writer (the app's twice-a-week routine) fills in the 50 picture names and one checked fun fact or silly line per page, plus the listing.
 Artist makes the 50 pictures and the cover art with Qwen-Image on Hugging Face.
-Inspector checks every picture: empty pages, too much black, gray shading, frames.
+Inspector checks every picture: empty pages, too much black, gray shading and gray patches, frames, solid black fills, pictures cut off in a hard line. After the build it checks the finished pages again (`factory.py recheck KEY`). The full rules are in skills/coloring-page-checker.
 Builder makes the interior PDF, the full-wrap cover PDF and the listing text with the series toolkit.
 Packer zips it all with step-by-step KDP upload notes.
 Ledger keeps `factory/tracker.json` (every book, its niche and stage) and writes `factory/jarvis_feed.json` for Jarvis.

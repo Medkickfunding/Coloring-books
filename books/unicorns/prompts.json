@@ -1,259 +1,259 @@
 {
   "book": "unicorns",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "border, frame, text, letters, shading, gray fill, black background, screentone, extra limbs, extra eyes",
+  "negative": "border, frame, text, letters, numbers, shading, gray fill, black background, screentone, solid black fill, black wheels, silhouette, cropped, cut off, out of frame, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "pictures": [
     {
       "key": "rainbow",
       "name": "Rainbow Unicorn",
-      "prompt": "kids coloring book page, a cute Rainbow Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Rainbow Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "baby",
       "name": "Baby Unicorn",
-      "prompt": "kids coloring book page, a cute Baby Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Baby Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mermaid",
       "name": "Mermaid Unicorn",
-      "prompt": "kids coloring book page, a cute Mermaid Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Mermaid Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "caticorn",
       "name": "Caticorn",
-      "prompt": "kids coloring book page, a cute Caticorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Caticorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "llamacorn",
       "name": "Llamacorn",
-      "prompt": "kids coloring book page, a cute Llamacorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Llamacorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "cupcake",
       "name": "Cupcake Unicorn",
-      "prompt": "kids coloring book page, a cute Cupcake Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Cupcake Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "sleepy",
       "name": "Sleepy Unicorn",
-      "prompt": "kids coloring book page, a cute Sleepy Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sleepy Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "princess",
       "name": "Princess Unicorn",
-      "prompt": "kids coloring book page, a cute Princess Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Princess Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "flying",
       "name": "Flying Unicorn",
-      "prompt": "kids coloring book page, a cute Flying Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Flying Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "reading",
       "name": "Bookworm Unicorn",
-      "prompt": "kids coloring book page, a cute Bookworm Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Bookworm Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "painting",
       "name": "Painter Unicorn",
-      "prompt": "kids coloring book page, a cute Painter Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Painter Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "skating",
       "name": "Roller Skating Unicorn",
-      "prompt": "kids coloring book page, a cute Roller Skating Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Roller Skating Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "surfing",
       "name": "Surfer Unicorn",
-      "prompt": "kids coloring book page, a cute Surfer Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Surfer Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "baking",
       "name": "Baker Unicorn",
-      "prompt": "kids coloring book page, a cute Baker Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Baker Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "tea",
       "name": "Tea Party Unicorn",
-      "prompt": "kids coloring book page, a cute Tea Party Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Tea Party Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "camping",
       "name": "Camping Unicorn",
-      "prompt": "kids coloring book page, a cute Camping Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Camping Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "picnic",
       "name": "Picnic Unicorn",
-      "prompt": "kids coloring book page, a cute Picnic Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Picnic Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "umbrella",
       "name": "Rainy Day Unicorn",
-      "prompt": "kids coloring book page, a cute Rainy Day Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Rainy Day Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "guitar",
       "name": "Rock Star Unicorn",
-      "prompt": "kids coloring book page, a cute Rock Star Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Rock Star Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "soccer",
       "name": "Soccer Unicorn",
-      "prompt": "kids coloring book page, a cute Soccer Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Soccer Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "chef",
       "name": "Chef Unicorn",
-      "prompt": "kids coloring book page, a cute Chef Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Chef Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "astronaut",
       "name": "Astronaut Unicorn",
-      "prompt": "kids coloring book page, a cute Astronaut Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Astronaut Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "doctor",
       "name": "Doctor Unicorn",
-      "prompt": "kids coloring book page, a cute Doctor Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Doctor Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "teacher",
       "name": "Teacher Unicorn",
-      "prompt": "kids coloring book page, a cute Teacher Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Teacher Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "balloon",
       "name": "Balloon Ride Unicorn",
-      "prompt": "kids coloring book page, a cute Balloon Ride Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Balloon Ride Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "swimming",
       "name": "Swimming Unicorn",
-      "prompt": "kids coloring book page, a cute Swimming Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Swimming Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "teddy",
       "name": "Unicorn and Teddy",
-      "prompt": "kids coloring book page, a cute Unicorn and Teddy, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Unicorn and Teddy, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "puppy",
       "name": "Unicorn and Puppy",
-      "prompt": "kids coloring book page, a cute Unicorn and Puppy, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Unicorn and Puppy, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "bunny",
       "name": "Unicorn and Bunny",
-      "prompt": "kids coloring book page, a cute Unicorn and Bunny, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Unicorn and Bunny, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "birthday",
       "name": "Birthday Unicorn",
-      "prompt": "kids coloring book page, a cute Birthday Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Birthday Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "icecream",
       "name": "Ice Cream Unicorn",
-      "prompt": "kids coloring book page, a cute Ice Cream Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Ice Cream Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "donut",
       "name": "Donut Unicorn",
-      "prompt": "kids coloring book page, a cute Donut Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Donut Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "castle",
       "name": "Castle Unicorn",
-      "prompt": "kids coloring book page, a cute Castle Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Castle Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "moon",
       "name": "Moon Unicorn",
-      "prompt": "kids coloring book page, a cute Moon Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Moon Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "star",
       "name": "Star Unicorn",
-      "prompt": "kids coloring book page, a cute Star Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Star Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "flower",
       "name": "Flower Unicorn",
-      "prompt": "kids coloring book page, a cute Flower Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Flower Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "butterfly",
       "name": "Butterfly Unicorn",
-      "prompt": "kids coloring book page, a cute Butterfly Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Butterfly Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "snow",
       "name": "Snowy Unicorn",
-      "prompt": "kids coloring book page, a cute Snowy Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Snowy Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "beach",
       "name": "Beach Unicorn",
-      "prompt": "kids coloring book page, a cute Beach Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Beach Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "ballerina",
       "name": "Ballerina Unicorn",
-      "prompt": "kids coloring book page, a cute Ballerina Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Ballerina Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "pajama",
       "name": "Pajama Unicorn",
-      "prompt": "kids coloring book page, a cute Pajama Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Pajama Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "gardener",
       "name": "Gardener Unicorn",
-      "prompt": "kids coloring book page, a cute Gardener Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Gardener Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "pirate",
       "name": "Pirate Unicorn",
-      "prompt": "kids coloring book page, a cute Pirate Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Pirate Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "superhero",
       "name": "Super Unicorn",
-      "prompt": "kids coloring book page, a cute Super Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Super Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "bike",
       "name": "Bike Riding Unicorn",
-      "prompt": "kids coloring book page, a cute Bike Riding Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Bike Riding Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "kite",
       "name": "Kite Flying Unicorn",
-      "prompt": "kids coloring book page, a cute Kite Flying Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Kite Flying Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "heart",
       "name": "Heart Unicorn",
-      "prompt": "kids coloring book page, a cute Heart Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Heart Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "family",
       "name": "Unicorn Family",
-      "prompt": "kids coloring book page, a cute Unicorn Family, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Unicorn Family, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "dragon",
       "name": "Unicorn and Baby Dragon",
-      "prompt": "kids coloring book page, a cute Unicorn and Baby Dragon, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Unicorn and Baby Dragon, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "magic",
       "name": "Magic Wand Unicorn",
-      "prompt": "kids coloring book page, a cute Magic Wand Unicorn, simple stars and clouds, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Magic Wand Unicorn, simple stars and clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     }
   ],
   "cover_art": {

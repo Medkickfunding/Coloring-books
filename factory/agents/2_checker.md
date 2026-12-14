@@ -11,8 +11,10 @@ Read factory/agents/README.md first.
    `gh api repos/Medkickfunding/Coloring-books/actions/runs?per_page=5` and download each book's
    `kdp-package-KEY` artifact (`gh api repos/Medkickfunding/Coloring-books/actions/artifacts/ID/zip > pkg.zip`).
    Unzip it into a new empty folder.
-2. Checker: open every image in out/check/sheet_*.jpg and both covers (Front_Cover.png, Back_Cover.png, Cover_Preview.png).
-   Sadik's cleanup rules, from the earlier books:
+2. Checker: load skills/coloring-page-checker/SKILL.md and follow it. Run `python3 factory/factory.py recheck KEY`,
+   then open every page in books/KEY/prep/ at full size, one at a time, and both covers (Front_Cover.png,
+   Back_Cover.png, Cover_Preview.png). Contact sheets in out/check/sheet_*.jpg are only a first look.
+   Short version of Sadik's rules (the skill has the full list with his examples):
    - nothing cut off at any edge; nothing closer than 0.375 in to the page edge; page number badge present
    - no frame or border around a picture, no black fill, no gray shading
    - no extra eyes, limbs, tails or fingers; the animal or thing matches its name; no broken or doubled outlines

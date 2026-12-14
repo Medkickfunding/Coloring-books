@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "flagged": {
+    "canoe": [
+      "cut off in a straight line at the right",
+      "cut off in a straight line at the left"
+    ],
+    "cementmixer": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "combine": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "crane": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "dumptruck": [
+      "large solid black area (wheel, leg, tree or window filled in?)",
+      "gray patch inside the drawing"
+    ],
+    "firetruck": [
+      "gray paper edge left around the picture",
+      "too much black (36%)"
+    ],
+    "hotairballoon": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "monstertruck": [
+      "gray shading (13%)",
+      "gray patch inside the drawing"
+    ],
+    "motorcycle": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "racecar": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "spaceshuttle": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "subway": [
+      "too much black (31%)",
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ]
+  },
+  "note": "Machine flags only. Do the full-size eye check in skills/coloring-page-checker/SKILL.md too."
+}

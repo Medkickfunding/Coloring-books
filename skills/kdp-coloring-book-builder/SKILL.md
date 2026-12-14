@@ -14,7 +14,7 @@ Use this every time Sadik wants a new coloring book, or wants to update one. He 
 - Price $9.99 (60% royalty, about $3.15 per copy). Never below $9.99 unless he asks; below it the royalty drops to 50%.
 - Title always states the picture count and age range, e.g. "Dinosaurs Coloring Book: 50 Cute Dinos with Fun Facts, for Kids Ages 4-7".
 - One series name and one publisher name on every book so Amazon links them.
-- Covers follow the kids-coloring-cover-design skill (flat bright background, big title straight on it, flat 2D characters matching the inside pages, age and count badges, back cover with a grid of inside pages). Load that skill before building any cover.
+- Covers follow the kids-coloring-cover-design skill (flat bright background, big title straight on it, flat 2D characters matching the inside pages, age and count badges, back cover with a grid of inside pages). Load that skill before building any cover. Inside pages follow kids-coloring-interior-style, and every book passes coloring-page-checker before it goes to Sadik.
 - Interior footer: page number in a scalloped bubble, copyright line under it. No name or year in the copyright.
 - Ages 2-4: thickest lines, one object, no background, only the word in big letters under the picture. Ages 4-7: bold lines, simple scene, name plus one true fun fact in a speech bubble.
 
@@ -35,11 +35,11 @@ Use this every time Sadik wants a new coloring book, or wants to update one. He 
 
 ## Step 3: Generate the pictures
 
-- Hugging Face Space Qwen-Image (FLUX.1 Krea as backup), driven in his Chrome with Claude in Chrome. He has HF PRO.
-- Reload the Space before every run (a second run on the same page errors). Settings: 1:1 ratio, negative prompt set.
-- Prompt pattern: "kids coloring book page, [subject], kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text" plus small stars, hearts and moons for 4-7 books only. Negative: "border, frame, text, letters, shading, gray fill, black background, screentone, extra limbs, extra eyes".
+- The factory makes them on GitHub Actions with the Hugging Face Space Qwen-Image (mcp-tools/Qwen-Image) through gradio_client and his HF_TOKEN secret: `python3 factory/factory.py prompts KEY`, then `images KEY --live`. He has HF PRO, which gives 40 free GPU minutes a day; one book is about 51 pictures and 15 to 20 minutes, and the factory stops at the daily limit instead of buying credits.
+- By hand (backup): the same Space in his Chrome. Reload it before every run (a second run on the same page errors). Settings: 1:1 ratio, negative prompt set.
+- Prompt pattern: STYLE and NEG in factory/factory.py, which follow kids-coloring-interior-style. Ages 2-4: one centered object, no background. Ages 4-8: a simple scene with a ground line, small stars and hearts in the sky.
 - Downloads land in ~/Downloads. Copy each with `cat f > newname` before staging (hardlinked files fail to stage), then stage to the workspace.
-- Reject and redo any picture with a frame, black fill, extra eyes or limbs, a wrong animal, garbled text, or broken outlines.
+- Check every picture with coloring-page-checker (machine pass `factory.py qc KEY`, then the eye pass at full size). Redo any that fail.
 
 ## Step 4: Build the interior
 
@@ -48,7 +48,7 @@ Use this every time Sadik wants a new coloring book, or wants to update one. He 
 - Fonts: Fredoka Bold (names, numbers), Andika (facts, small text), Anton (title page).
 - Front pages: 1 title page (big stacked type plus 3 sample animals), 2 copyright page, 3 "This Book Belongs To", 4 Introduction (wavy underline, short kid-friendly lines, footer rule).
 - Picture pages on odd page numbers, blank page after each. Assemble with pypdf.
-- Render 4 to 6 pages to PNG and look at them before delivering.
+- Run `python3 factory/factory.py recheck KEY` on the finished pages and do the coloring-page-checker eye pass on every page and both covers before delivering.
 
 ## Step 5: Build the cover
 

@@ -1,259 +1,259 @@
 {
   "book": "ocean-animals",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "border, frame, text, letters, shading, gray fill, black background, screentone, extra limbs, extra eyes",
+  "negative": "border, frame, text, letters, numbers, shading, gray fill, black background, screentone, solid black fill, black wheels, silhouette, cropped, cut off, out of frame, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "pictures": [
     {
       "key": "dolphin",
       "name": "Dolphin",
-      "prompt": "kids coloring book page, a cute Dolphin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Dolphin swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "bluewhale",
       "name": "Blue Whale",
-      "prompt": "kids coloring book page, a cute Blue Whale swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Blue Whale swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "octopus",
       "name": "Octopus",
-      "prompt": "kids coloring book page, a cute Octopus swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Octopus swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seaturtle",
       "name": "Sea Turtle",
-      "prompt": "kids coloring book page, a cute Sea Turtle swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Turtle swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "clownfish",
       "name": "Clownfish",
-      "prompt": "kids coloring book page, a cute Clownfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Clownfish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seahorse",
       "name": "Seahorse",
-      "prompt": "kids coloring book page, a cute Seahorse swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Seahorse swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seastar",
       "name": "Sea Star",
-      "prompt": "kids coloring book page, a cute Sea Star swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Star swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "jellyfish",
       "name": "Jellyfish",
-      "prompt": "kids coloring book page, a cute Jellyfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Jellyfish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "crab",
       "name": "Crab",
-      "prompt": "kids coloring book page, a cute Crab swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Crab swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "shark",
       "name": "Shark",
-      "prompt": "kids coloring book page, a cute Shark swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Shark swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "orca",
       "name": "Orca",
-      "prompt": "kids coloring book page, a cute Orca swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Orca swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seal",
       "name": "Seal",
-      "prompt": "kids coloring book page, a cute Seal swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Seal swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seaotter",
       "name": "Sea Otter",
-      "prompt": "kids coloring book page, a cute Sea Otter swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Otter swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "walrus",
       "name": "Walrus",
-      "prompt": "kids coloring book page, a cute Walrus swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Walrus swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "penguin",
       "name": "Penguin",
-      "prompt": "kids coloring book page, a cute Penguin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Penguin swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "puffin",
       "name": "Puffin",
-      "prompt": "kids coloring book page, a cute Puffin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Puffin swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "manatee",
       "name": "Manatee",
-      "prompt": "kids coloring book page, a cute Manatee swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Manatee swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "narwhal",
       "name": "Narwhal",
-      "prompt": "kids coloring book page, a cute Narwhal swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Narwhal swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "pufferfish",
       "name": "Pufferfish",
-      "prompt": "kids coloring book page, a cute Pufferfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Pufferfish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "stingray",
       "name": "Stingray",
-      "prompt": "kids coloring book page, a cute Stingray swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Stingray swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "lobster",
       "name": "Lobster",
-      "prompt": "kids coloring book page, a cute Lobster swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Lobster swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "shrimp",
       "name": "Cleaner Shrimp",
-      "prompt": "kids coloring book page, a cute Cleaner Shrimp swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Cleaner Shrimp swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "squid",
       "name": "Giant Squid",
-      "prompt": "kids coloring book page, a cute Giant Squid swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Giant Squid swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "urchin",
       "name": "Sea Urchin",
-      "prompt": "kids coloring book page, a cute Sea Urchin swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Urchin swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "hermitcrab",
       "name": "Hermit Crab",
-      "prompt": "kids coloring book page, a cute Hermit Crab swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Hermit Crab swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "coral",
       "name": "Coral",
-      "prompt": "kids coloring book page, a cute Coral swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Coral swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "swordfish",
       "name": "Swordfish",
-      "prompt": "kids coloring book page, a cute Swordfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Swordfish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "angelfish",
       "name": "Angelfish",
-      "prompt": "kids coloring book page, a cute Angelfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Angelfish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "humpback",
       "name": "Humpback Whale",
-      "prompt": "kids coloring book page, a cute Humpback Whale swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Humpback Whale swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "sealion",
       "name": "Sea Lion",
-      "prompt": "kids coloring book page, a cute Sea Lion swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Lion swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "beluga",
       "name": "Beluga Whale",
-      "prompt": "kids coloring book page, a cute Beluga Whale swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Beluga Whale swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "hammerhead",
       "name": "Hammerhead Shark",
-      "prompt": "kids coloring book page, a cute Hammerhead Shark swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Hammerhead Shark swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "whaleshark",
       "name": "Whale Shark",
-      "prompt": "kids coloring book page, a cute Whale Shark swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Whale Shark swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "anglerfish",
       "name": "Anglerfish",
-      "prompt": "kids coloring book page, a cute Anglerfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Anglerfish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seaslug",
       "name": "Sea Slug",
-      "prompt": "kids coloring book page, a cute Sea Slug swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Slug swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mantaray",
       "name": "Manta Ray",
-      "prompt": "kids coloring book page, a cute Manta Ray swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Manta Ray swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "flyingfish",
       "name": "Flying Fish",
-      "prompt": "kids coloring book page, a cute Flying Fish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Flying Fish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "eel",
       "name": "Moray Eel",
-      "prompt": "kids coloring book page, a cute Moray Eel swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Moray Eel swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "parrotfish",
       "name": "Parrotfish",
-      "prompt": "kids coloring book page, a cute Parrotfish swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Parrotfish swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "pelican",
       "name": "Pelican",
-      "prompt": "kids coloring book page, a cute Pelican swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Pelican swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seagull",
       "name": "Seagull",
-      "prompt": "kids coloring book page, a cute Seagull swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Seagull swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "anemone",
       "name": "Sea Anemone",
-      "prompt": "kids coloring book page, a cute Sea Anemone swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Anemone swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "krill",
       "name": "Krill",
-      "prompt": "kids coloring book page, a cute Krill swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Krill swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "sanddollar",
       "name": "Sand Dollar",
-      "prompt": "kids coloring book page, a cute Sand Dollar swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sand Dollar swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seacucumber",
       "name": "Sea Cucumber",
-      "prompt": "kids coloring book page, a cute Sea Cucumber swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Sea Cucumber swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "albatross",
       "name": "Albatross",
-      "prompt": "kids coloring book page, a cute Albatross swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Albatross swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "horseshoecrab",
       "name": "Horseshoe Crab",
-      "prompt": "kids coloring book page, a cute Horseshoe Crab swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Horseshoe Crab swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mantisshrimp",
       "name": "Mantis Shrimp",
-      "prompt": "kids coloring book page, a cute Mantis Shrimp swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Mantis Shrimp swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seadragon",
       "name": "Leafy Sea Dragon",
-      "prompt": "kids coloring book page, a cute Leafy Sea Dragon swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Leafy Sea Dragon swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "tuna",
       "name": "Tuna",
-      "prompt": "kids coloring book page, a cute Tuna swimming, simple bubbles and waves, kawaii, bold thick black outlines, big simple shapes, pure white background, no shading, no gray, no text, small stars and hearts around"
+      "prompt": "kids coloring book page, a cute Tuna swimming, simple bubbles and waves, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     }
   ],
   "cover_art": {

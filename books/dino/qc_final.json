@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "flagged": {
+    "argentinosaurus": [
+      "gray patch inside the drawing"
+    ],
+    "baryonyx": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "coelophysis": [
+      "gray patch inside the drawing",
+      "cut off in a straight line at the bottom"
+    ],
+    "edmontosaurus": [
+      "cut off in a straight line at the bottom"
+    ],
+    "gallimimus": [
+      "cut off in a straight line at the bottom"
+    ],
+    "lambeosaurus": [
+      "gray patch inside the drawing"
+    ],
+    "pachycephalosaurus": [
+      "cut off in a straight line at the bottom",
+      "cut off in a straight line at the right"
+    ],
+    "pachyrhinosaurus": [
+      "large solid black area (wheel, leg, tree or window filled in?)",
+      "gray patch inside the drawing"
+    ],
+    "psittacosaurus": [
+      "cut off in a straight line at the bottom"
+    ],
+    "saurolophus": [
+      "cut off in a straight line at the right"
+    ],
+    "stegosaurus": [
+      "gray patch inside the drawing"
+    ],
+    "triceratops": [
+      "gray paper edge left around the picture"
+    ]
+  },
+  "note": "Machine flags only. Do the full-size eye check in skills/coloring-page-checker/SKILL.md too."
+}

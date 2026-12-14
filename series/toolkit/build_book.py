@@ -104,6 +104,7 @@ def cover(key, pages=None):
     Image.open(fpng).convert('RGB').save(f'{d}/out/{s}_Front_Cover.jpg', quality=92)
     shutil.copyfile(fpng, f'{d}/out/{s}_Front_Cover.png')
     shutil.copyfile(bpng, f'{d}/out/{s}_Back_Cover.png')
+    Image.open(bpng).convert('RGB').save(f'{d}/out/{s}_Back_Cover.jpg', quality=92)
     # matching wrap for the no-blank-pages interior (thinner spine)
     nob_pages = 4 + len(S)
     if nob_pages >= 24:
@@ -137,7 +138,7 @@ def package(key):
     with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
         for f in (f'{s}_KDP_Interior_8.5x11.pdf', f'{s}_Interior_No_Blank_Pages_8.5x11.pdf', f'{s}_KDP_Cover_Full_Wrap.pdf',
                   f'{s}_KDP_Cover_Full_Wrap_No_Blank_Pages.pdf', f'{s}_Front_Cover.jpg', f'{s}_Front_Cover.png',
-                  f'{s}_Back_Cover.png', f'{s}_Cover_Preview.png', 'Listing_text.txt'):
+                  f'{s}_Back_Cover.png', f'{s}_Back_Cover.jpg', f'{s}_Cover_Preview.png', 'Listing_text.txt'):
             if os.path.exists(f'{d}/out/{f}'):
                 zf.write(f'{d}/out/{f}', f'{s}/{f}')
     print('zip:', z)
