@@ -95,3 +95,9 @@ You do this by hand every 2 days. The one-page checklist is factory/KDP_UPLOAD.m
 | Covers | skills/kids-coloring-cover-design |
 | Every check | skills/coloring-page-checker |
 | All words he reads | skills/human-writing-rules |
+
+## Book folders (Dec 17)
+- Google Drive: AI business > Books > [book title]. One folder per book, named with the title.
+- Each folder holds: front cover image, back cover image, Print PDF (a blank page behind each picture, for the paperback) and Digital PDF (no blank pages, for the ebook), plus the cover wraps and listing text.
+- 2 books a week are published (Amazon's paperback limit). The third book each week is Standby: built and checked, then kept for a week with no new book. Seasonal books always publish.
+- iCloud copy: the same folder also goes to iCloud Drive > Business AI > Books > [book title]. This step runs on Sadik's Mac and waits until Claude Duet has Computer use there.

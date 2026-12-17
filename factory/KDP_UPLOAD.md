@@ -22,3 +22,6 @@ Every 2 days, about 15 minutes. Start when Mo WhatsApps you, or the chat says "[
 11. Type "uploaded [book name]" in the chat. I mark it in the pipeline sheet. Amazon emails within 72 hours when it is live, and the evening report picks that up.
 
 Stop and tell me instead if KDP asks for tax or bank details, the Previewer shows a problem, or Amazon rejects the title or content.
+
+
+Files: open Google Drive > AI business > Books > [book title]. Upload the Print PDF (blank page behind each picture) for the paperback and the Digital PDF (no blank pages) for the Kindle ebook. A copy goes to iCloud Drive > Business AI > Books once your Mac is connected.

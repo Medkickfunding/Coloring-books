@@ -1,42 +1,42 @@
-No,Publish date,Day,Book,Key,Series,Ages,Season,Price,Stage,Pictures (of 50),Checker,Reviewer,Drive folder,Paperback,Kindle,ASIN,Amazon link,Next step
-1,,,Baby Animals,baby-animals,Toddler first coloring,3-5,,$9.99,Live on Amazon,,Made before the checker,Made before the reviewer,,Live,In review,B0HTTR69YD,https://www.amazon.com/dp/B0HTTR69YD,Tally tracks sales daily
-2,,,Color & Say!,color-and-say,Toddler first coloring,2-5,,$9.99,Live on Amazon,,Made before the checker,Made before the reviewer,,Live,Live,B0HV12919L,https://www.amazon.com/dp/B0HV12919L,Tally tracks sales daily
-3,2026-12-16,Wed,Dinosaurs,dinosaurs,"Dinosaurs, trucks and space",4-7,,$9.99,Built,50,,,,Not yet,Not planned,,,Behind its date. About 25 pages need redrawing first (list in the Dec 14 recheck)
-4,2026-12-18,Fri,Things That Go,things-that-go,"Dinosaurs, trucks and space",4-7,,$9.99,Built,50,,,,Not yet,Not planned,,,About 13 pages need redrawing first (list in the Dec 14 recheck)
-5,2026-12-21,Mon,Ocean Animals,ocean-animals,Cute animals,4-8,,$9.99,Pages written,0,,,,Not yet,Not planned,,,Waiting for the Hugging Face token on GitHub
-6,2026-12-23,Wed,Unicorns,unicorns,"Unicorns, mermaids and magic",4-8,,$9.99,Pages written,0,,,,Not yet,Not planned,,,Waiting for the Hugging Face token on GitHub
-7,2026-12-25,Fri,Love Bugs Valentine,valentine-animals,Cute animals,4-8,valentine,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-8,2026-12-28,Mon,Valentine Sweethearts,valentine-magic,"Unicorns, mermaids and magic",4-8,valentine,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-9,2026-12-30,Wed,Farm Friends,farm-friends,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-10,2027-01-01,Fri,Capybara and Friends,capybara,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-11,2027-01-04,Mon,Construction Trucks,construction-trucks,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-12,2027-01-06,Wed,Mermaids,mermaids,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-13,2027-01-08,Fri,Yummy First Foods,first-foods,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-14,2027-01-11,Mon,Easter Basket,easter-toddler,Toddler first coloring,2-4,easter,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-15,2027-01-13,Wed,Easter Bunnies,easter-magic,"Unicorns, mermaids and magic",4-8,easter,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-16,2027-01-15,Fri,Cats and Dogs,cats-dogs,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-17,2027-01-18,Mon,Outer Space,space,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-18,2027-01-20,Wed,Jungle Animals,jungle,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-19,2027-01-22,Fri,Silly Dinosaurs,silly-dinosaurs,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-20,2027-01-25,Mon,Princesses,princesses,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-21,2027-01-27,Wed,Things in My House,my-house,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-22,2027-01-29,Fri,Axolotls,axolotl,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-23,2027-02-01,Mon,Robots,robots,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-24,2027-02-03,Wed,Fairies,fairies,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-25,2027-02-05,Fri,ABC Animals,abc-animals,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-26,2027-02-08,Mon,Woodland Animals,woodland,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-27,2027-02-10,Wed,Trains,trains,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-28,2027-02-12,Fri,Cute Sweets and Treats,sweets,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-29,2027-02-15,Mon,Count to 20,count-123,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-30,2027-02-17,Wed,Bugs and Butterflies,bugs,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-31,2027-02-19,Fri,Sharks,sharks,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-32,2027-02-22,Mon,Baby Dragons,baby-dragons,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-33,2027-02-24,Wed,Shapes and Colors,shapes-colors,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-34,2027-02-26,Fri,Birds,birds,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-35,2027-03-01,Mon,Fire Trucks and Rescue Heroes,rescue,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-36,2027-03-03,Wed,Magical Pets,magic-pets,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-37,2027-03-05,Fri,Bedtime Snuggles,bedtime,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-38,2027-03-08,Mon,Polar Animals,arctic,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-39,2027-03-10,Wed,Monster Trucks,monster-trucks,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-40,2027-03-12,Fri,Rainbows and Sunshine,rainbows,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
-41,2027-03-15,Mon,Sloths and Slow Friends,sloths,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+No,Publish date,Day,Plan,Book,Key,Series,Ages,Season,Price,Stage,Pictures (of 50),Checker,Reviewer,Drive folder,Paperback,Kindle,ASIN,Amazon link,Next step
+1,,,,Baby Animals,baby-animals,Toddler first coloring,3-5,,$9.99,Live on Amazon,,Made before the checker,Made before the reviewer,,Live,In review,B0HTTR69YD,https://www.amazon.com/dp/B0HTTR69YD,Tally tracks sales daily
+2,,,,Color & Say!,color-and-say,Toddler first coloring,2-5,,$9.99,Live on Amazon,,Made before the checker,Made before the reviewer,,Live,Live,B0HV12919L,https://www.amazon.com/dp/B0HV12919L,Tally tracks sales daily
+3,2026-12-16,Wed,Publish,Dinosaurs,dinosaurs,"Dinosaurs, trucks and space",4-7,,$9.99,Built,50,,,,Not yet,Not planned,,,Behind its date. About 25 pages need redrawing first (list in the Dec 14 recheck)
+4,2026-12-18,Fri,Publish,Things That Go,things-that-go,"Dinosaurs, trucks and space",4-7,,$9.99,Built,50,,,,Not yet,Not planned,,,About 13 pages need redrawing first (list in the Dec 14 recheck)
+5,2026-12-21,Mon,Publish,Ocean Animals,ocean-animals,Cute animals,4-8,,$9.99,Pages written,0,,,,Not yet,Not planned,,,Waiting for the Hugging Face token on GitHub
+6,2026-12-23,Wed,Standby,Unicorns,unicorns,"Unicorns, mermaids and magic",4-8,,$9.99,Pages written,0,,,,Not yet,Not planned,,,"Standby: build and check, then keep it to publish in a week with no new book. Waiting for the Hugging Face token on GitHub"
+7,2026-12-25,Fri,Publish,Love Bugs Valentine,valentine-animals,Cute animals,4-8,valentine,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+8,2026-12-28,Mon,Publish,Valentine Sweethearts,valentine-magic,"Unicorns, mermaids and magic",4-8,valentine,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+9,2026-12-30,Wed,Publish,Farm Friends,farm-friends,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+10,2027-01-01,Fri,Standby,Capybara and Friends,capybara,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+11,2027-01-04,Mon,Publish,Construction Trucks,construction-trucks,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+12,2027-01-06,Wed,Publish,Mermaids,mermaids,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+13,2027-01-08,Fri,Standby,Yummy First Foods,first-foods,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+14,2027-01-11,Mon,Publish,Easter Basket,easter-toddler,Toddler first coloring,2-4,easter,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+15,2027-01-13,Wed,Publish,Easter Bunnies,easter-magic,"Unicorns, mermaids and magic",4-8,easter,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+16,2027-01-15,Fri,Standby,Cats and Dogs,cats-dogs,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+17,2027-01-18,Mon,Publish,Outer Space,space,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+18,2027-01-20,Wed,Publish,Jungle Animals,jungle,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+19,2027-01-22,Fri,Standby,Silly Dinosaurs,silly-dinosaurs,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+20,2027-01-25,Mon,Publish,Princesses,princesses,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+21,2027-01-27,Wed,Publish,Things in My House,my-house,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+22,2027-01-29,Fri,Standby,Axolotls,axolotl,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+23,2027-02-01,Mon,Publish,Robots,robots,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+24,2027-02-03,Wed,Publish,Fairies,fairies,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+25,2027-02-05,Fri,Standby,ABC Animals,abc-animals,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+26,2027-02-08,Mon,Publish,Woodland Animals,woodland,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+27,2027-02-10,Wed,Publish,Trains,trains,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+28,2027-02-12,Fri,Standby,Cute Sweets and Treats,sweets,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+29,2027-02-15,Mon,Publish,Count to 20,count-123,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+30,2027-02-17,Wed,Publish,Bugs and Butterflies,bugs,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+31,2027-02-19,Fri,Standby,Sharks,sharks,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+32,2027-02-22,Mon,Publish,Baby Dragons,baby-dragons,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+33,2027-02-24,Wed,Publish,Shapes and Colors,shapes-colors,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+34,2027-02-26,Fri,Standby,Birds,birds,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+35,2027-03-01,Mon,Publish,Fire Trucks and Rescue Heroes,rescue,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+36,2027-03-03,Wed,Publish,Magical Pets,magic-pets,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+37,2027-03-05,Fri,Standby,Bedtime Snuggles,bedtime,Toddler first coloring,2-4,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+38,2027-03-08,Mon,Publish,Polar Animals,arctic,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+39,2027-03-10,Wed,Publish,Monster Trucks,monster-trucks,"Dinosaurs, trucks and space",4-7,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date
+40,2027-03-12,Fri,Standby,Rainbows and Sunshine,rainbows,"Unicorns, mermaids and magic",4-8,,$9.99,Idea,0,,,,,,,,"Standby: build and check, then keep it to publish in a week with no new book. Scout and Writer start it 6 days before its date"
+41,2027-03-15,Mon,Publish,Sloths and Slow Friends,sloths,Cute animals,4-8,,$9.99,Idea,0,,,,,,,,Scout and Writer start it 6 days before its date

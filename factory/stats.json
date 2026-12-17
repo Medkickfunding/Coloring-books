@@ -1,7 +1,9 @@
 {
   "updated": "2026-12-17",
   "books_per_week": 3,
+  "publish_per_week": 2,
   "total_planned": 41,
+  "standby": 12,
   "live": 2,
   "in_review": 0,
   "ready_to_upload": 0,

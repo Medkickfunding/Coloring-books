@@ -34,7 +34,8 @@ DONE = {'built', 'packaged', 'proofed', 'reviewed', 'saved', 'awaiting_approval'
 CALENDAR = os.path.join(FACTORY, 'calendar.json')
 STRATEGY_LINE = os.path.join(FACTORY, 'strategy_today.json')  # one idea a day, no numbers (public repo)
 PUBLISH_DAYS = (0, 2, 4)  # Monday, Wednesday, Friday: one book every 2 days, weekend off
-DRIVE_BOOKS = 'AI business > Books'
+DRIVE_BOOKS = 'AI business > Books'  # one folder per book, named with the book's title
+ICLOUD_BOOKS = 'iCloud Drive > Business AI > Books'  # copy of each book folder, done on Sadik's Mac (waits on Claude Duet Computer use)
 SPACE = os.environ.get('QWEN_SPACE', 'mcp-tools/Qwen-Image')
 STEPS = int(os.environ.get('QWEN_STEPS', '16'))
 LEAD_WEEKS = 3          # start a seasonal book this many weeks before its live_by date
@@ -687,6 +688,24 @@ def publish_dates(start, weeks):
     return out
 
 
+def mark_standby(rows):
+    """3 built a week, 2 published (the KDP paperback limit). In each week with 3 books, the last book
+    with no season becomes 'standby': built and checked like the rest, then kept to publish in a week
+    with no new book. Seasonal books always publish."""
+    weeks = {}
+    for r in rows:
+        d = dt.date.fromisoformat(r['date'])
+        weeks.setdefault(d - dt.timedelta(days=d.weekday()), []).append(r)
+    for wk in weeks.values():
+        for r in wk:
+            r['plan'] = 'publish'
+        if len(wk) >= 3:
+            spare = [r for r in wk if not r.get('season')]
+            if spare:
+                spare[-1]['plan'] = 'standby'
+    return rows
+
+
 def calendar(a):
     """Lay out one book per publish day (Mon, Wed, Fri) for the next N weeks.
     Order: books already built but not uploaded, then books already planned, then seasonal books
@@ -739,7 +758,9 @@ def calendar(a):
         used.add(s['key']); count[n['id']] += 1
         rows.append({'date': str(d), 'day': d.strftime('%a'), 'key': s['key'], 'title': s['title'], 'niche': n['id'],
                      'niche_name': n['name'], 'season': s.get('season', ''), 'live_by': s.get('live_by', ''), 'stage': 'idea'})
-    cal = {'made': str(today()), 'start': str(start), 'weeks': a.weeks, 'publish_days': 'Mon, Wed, Fri', 'books': rows}
+    mark_standby(rows)
+    cal = {'made': str(today()), 'start': str(start), 'weeks': a.weeks, 'publish_days': 'Mon, Wed, Fri',
+           'publish_per_week': 2, 'books': rows}
     if a.dry_run:
         for r in rows:
             print(r['date'], r['day'], r['key'] or '-', '|', r['title'], '|', r['niche_name'], r['season'])
@@ -759,15 +780,18 @@ def calendar(a):
 
 def write_calendar_md(cal):
     lines = ['# Book calendar', '',
-             f"One book every publish day (Mon, Wed, Fri), {cal['weeks']} weeks from {cal['start']}. Made {cal['made']}.",
-             'The date is the day the book should reach you for approval. Seasonal books are placed so they are live',
+             f"One book built every build day (Mon, Wed, Fri), {cal['weeks']} weeks from {cal['start']}. Made {cal['made']}.",
+             'Amazon takes 2 new paperbacks a week, so 2 books a week are published and the third is Standby:',
+             'built and checked, then kept to publish in a week with no new book. Seasonal books always publish.',
+             'The date is the day the book should reach you. Seasonal books are placed so they are live',
              'at least a week before their season. Run `python3 factory/factory.py calendar --weeks 13` to refill.', '',
-             '| Date | Day | Book | Niche | Note |', '|---|---|---|---|---|']
+             '| Date | Day | Book | Niche | Plan | Note |', '|---|---|---|---|---|---|']
     for r in cal['books']:
         note = r['season'] and f"{r['season']}, live by {r['live_by']}" or ''
         if r['stage'] not in ('idea',):
             note = (note + '; ' if note else '') + f"now {r['stage']}"
-        lines.append(f"| {r['date']} | {r['day']} | {r['title']} | {r['niche_name']} | {note} |")
+        plan = 'Standby' if r.get('plan') == 'standby' else 'Publish'
+        lines.append(f"| {r['date']} | {r['day']} | {r['title']} | {r['niche_name']} | {plan} | {note} |")
     open(os.path.join(FACTORY, 'CALENDAR.md'), 'w').write('\n'.join(lines) + '\n')
 
 
@@ -818,8 +842,8 @@ def due(a):
 # ---------------------------------------------------------------- Checker, approval, Drive
 
 OUT_FILES = [  # (file pattern in books/KEY/out, name in the Drive folder)
-    ('{s}_KDP_Interior_8.5x11.pdf', '{t} - Interior WITH blank pages (paperback).pdf'),
-    ('{s}_Interior_No_Blank_Pages_8.5x11.pdf', '{t} - Interior NO blank pages (ebook).pdf'),
+    ('{s}_KDP_Interior_8.5x11.pdf', '{t} - Print PDF (blank page behind each picture).pdf'),
+    ('{s}_Interior_No_Blank_Pages_8.5x11.pdf', '{t} - Digital PDF (no blank pages).pdf'),
     ('{s}_KDP_Cover_Full_Wrap.pdf', '{t} - Cover full wrap (paperback).pdf'),
     ('{s}_KDP_Cover_Full_Wrap_No_Blank_Pages.pdf', '{t} - Cover full wrap (no-blank version).pdf'),
     ('{s}_Front_Cover.png', '{t} - Front cover.png'),
@@ -929,10 +953,15 @@ def pipeline_rows():
             note = 'Waiting for the Hugging Face token on GitHub'
         if b.get('notes') and st not in ('live', 'in_review'):
             note = b['notes']
+        cplan = next((c.get('plan', '') for c in cal if c['key'] == key), '')
+        if cplan == 'standby' and st not in ('live', 'in_review', 'uploaded'):
+            note = 'Standby: build and check, then keep it to publish in a week with no new book. ' + note
         if d and d < today() and st not in ('awaiting_approval', 'approved', 'uploaded', 'in_review', 'live'):
             note = 'Behind its date. ' + note
         rows.append({
-            'No': i, 'Publish date': date, 'Day': d.strftime('%a') if d else '', 'Book': b.get('title', key), 'Key': key,
+            'No': i, 'Publish date': date, 'Day': d.strftime('%a') if d else '',
+            'Plan': 'Standby' if cplan == 'standby' else ('Publish' if cplan else ''),
+            'Book': b.get('title', key), 'Key': key,
             'Series': n.get('name', b.get('niche', '')), 'Ages': b.get('ages') or n.get('ages', ''),
             'Season': b.get('season', ''), 'Price': b.get('price', '$9.99'),
             'Stage': PLAIN.get(st, st), 'Pictures (of 50)': picture_count(key) or ('' if st in ('live', 'in_review') else 0),
@@ -982,7 +1011,9 @@ def stats(a=None):
     behind = [c['title'] for c in cal if dt.date.fromisoformat(c['date']) < t
               and st(c['key']) not in group['live'] | group['in_review'] | group['ready_to_upload']]
     nxt = next((c for c in cal if dt.date.fromisoformat(c['date']) >= t), None)
-    S = {'updated': str(t), 'books_per_week': N.get('books_per_week', 3), 'total_planned': len(keys)}
+    S = {'updated': str(t), 'books_per_week': N.get('books_per_week', 3), 'publish_per_week': 2,
+         'total_planned': len(keys),
+         'standby': sum(1 for c in cal if c.get('plan') == 'standby' and st(c['key']) not in group['live'] | group['in_review'])}
     S |= {g: count(keys, g) for g in group}
     S |= {'series': series, 'due_this_week': this_week, 'behind': behind,
           'next_due': {'date': nxt['date'], 'title': nxt['title']} if nxt else {},
