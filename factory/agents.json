@@ -5,7 +5,7 @@
     {
       "id": "mo",
       "name": "Mo",
-      "role": "Boss. Watches the whole chain and WhatsApps Sadik when a book needs his yes.",
+      "role": "Boss. Watches the whole chain and WhatsApps Sadik when a book is in Drive and ready for him to upload.",
       "runs": "Mo's hourly check (jarvis-project)",
       "reads": "factory/mo_feed.json",
       "stage": [
@@ -121,7 +121,7 @@
     {
       "id": "checker",
       "name": "Checker",
-      "role": "Looks at every page and both covers against Sadik's cleanup rules and sends back anything wonky.",
+      "role": "Looks at every page and both covers at full size against Sadik's cleanup rules and sends back anything wonky.",
       "runs": "Book checker routine, daily 1 PM",
       "stage": [
         "packaged"
@@ -135,32 +135,32 @@
       "last_run": ""
     },
     {
-      "id": "saver",
-      "name": "Saver",
-      "role": "Makes the book's folder in Drive (AI business > Books > name) and puts every file in it.",
-      "runs": "Book checker routine",
+      "id": "reviewer",
+      "name": "Reviewer",
+      "role": "Second pair of eyes in a fresh session: complete lines, nothing misaligned, pictures match their names, facts right, cover as strong as the top sellers. Passes it or sends it back.",
+      "runs": "Book reviewer routine, daily 3 PM",
       "stage": [
-        "saved"
+        "proofed"
       ],
-      "schedule": "Mon to Sat 1 PM",
-      "verb": "Saving to Drive",
+      "schedule": "Mon to Sat 3 PM",
+      "verb": "Reviewing",
       "blocked_by": "",
       "status": "idle",
-      "doing": "Nothing to do right now",
       "book": "",
+      "doing": "Nothing to do right now",
       "last_run": ""
     },
     {
-      "id": "uploader",
-      "name": "Uploader",
-      "role": "After Sadik's yes, fills KDP in his Chrome and stops at his steps (sign-in, rights, Publish).",
-      "runs": "Started when Sadik approves a book",
+      "id": "saver",
+      "name": "Saver",
+      "role": "After the Reviewer passes a book, makes its Drive folder (AI business > Books > name) and puts every file in it.",
+      "runs": "Book reviewer routine",
       "stage": [
-        "approved",
-        "uploading"
+        "reviewed",
+        "saved"
       ],
-      "schedule": "When you approve a book",
-      "verb": "Uploading to KDP",
+      "schedule": "Mon to Sat 3 PM",
+      "verb": "Saving to Drive",
       "blocked_by": "",
       "status": "idle",
       "doing": "Nothing to do right now",
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-06T13:02:41Z"
+  "updated": "2026-12-17T00:42:32Z"
 }

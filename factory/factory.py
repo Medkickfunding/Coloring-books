@@ -24,9 +24,13 @@ BOOKS = os.path.join(REPO, 'books')
 TOOLKIT = os.path.join(REPO, 'series', 'toolkit')
 NICHES = os.path.join(FACTORY, 'niches.json')
 TRACKER = os.path.join(FACTORY, 'tracker.json')
-STAGES = ['idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'saved', 'awaiting_approval', 'approved',
-          'rejected', 'uploading', 'uploaded', 'in_review', 'live']
-DONE = {'built', 'packaged', 'saved', 'awaiting_approval', 'approved', 'uploading', 'uploaded', 'in_review', 'live'}
+# proofed = Checker passed every page; reviewed = Reviewer (a separate session) passed it;
+# awaiting_approval = in Drive and ready for Sadik to look over and upload to KDP himself.
+# approved / uploading / uploaded are kept only for older records: Sadik uploads by hand now.
+STAGES = ['idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'proofed', 'reviewed', 'saved', 'awaiting_approval',
+          'approved', 'rejected', 'uploading', 'uploaded', 'in_review', 'live']
+DONE = {'built', 'packaged', 'proofed', 'reviewed', 'saved', 'awaiting_approval', 'approved', 'uploading', 'uploaded',
+        'in_review', 'live'}
 CALENDAR = os.path.join(FACTORY, 'calendar.json')
 STRATEGY_LINE = os.path.join(FACTORY, 'strategy_today.json')  # one idea a day, no numbers (public repo)
 PUBLISH_DAYS = (0, 2, 4)  # Monday, Wednesday, Friday: one book every 2 days, weekend off
@@ -93,6 +97,8 @@ def set_stage(key, stage, by='factory', **extra):
     refresh_agents(T['books'], ran=by)                            # agents.json, read live by book.sireenai.com
     save(os.path.join(FACTORY, 'jarvis_feed.json'), summary())  # Ledger keeps the Jarvis feed current
     save(os.path.join(FACTORY, 'mo_feed.json'), mo_feed())        # and the feed Mo reads for WhatsApp nudges
+    stats()                                                        # daily counts for the dashboard
+    pipeline(argparse.Namespace(out=None))                         # the pipeline sheet's source
     return b
 
 
@@ -605,7 +611,7 @@ def site_fields(b):
             b['subtitle'] = sub
 
 
-AGENT_BUSY = {'idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'saved', 'approved', 'uploading', 'rejected'}
+AGENT_BUSY = {'idea', 'planned', 'pictures', 'checked', 'built', 'packaged', 'proofed', 'reviewed', 'saved', 'rejected'}
 
 
 def refresh_agents(books=None, ran=None):
@@ -624,7 +630,7 @@ def refresh_agents(books=None, ran=None):
         if ag['id'] == 'mo':
             wait = [b for b in books if b['stage'] == 'awaiting_approval']
             ag['status'] = 'needs_you' if wait else 'idle'
-            ag['doing'] = (f"Waiting for your yes on {wait[0]['title']}" + (f" and {len(wait) - 1} more" if len(wait) > 1 else '')) if wait \
+            ag['doing'] = (f"{wait[0]['title']} is ready for you to upload" + (f" and {len(wait) - 1} more" if len(wait) > 1 else '')) if wait \
                 else 'Watching the chain; nothing waits for you'
             ag['book'] = wait[0]['key'] if wait else ''
         elif blocked:
@@ -665,7 +671,8 @@ def jarvis(a):
     s = summary()
     out = a.out or os.path.join(FACTORY, 'jarvis_feed.json')
     save(out, s)
-    print('wrote', out)
+    stats()
+    print('wrote', out, 'and factory/stats.json')
 
 
 # ---------------------------------------------------------------- Calendar (3 books a week)
@@ -691,7 +698,7 @@ def calendar(a):
     nm = {n['id']: n for n in N['niches']}
     rows = []
     # 1. built, not uploaded; 2. planned or in progress
-    first = [b for b in T['books'] if b['stage'] in ('built', 'packaged', 'saved', 'awaiting_approval', 'approved')]
+    first = [b for b in T['books'] if b['stage'] in ('built', 'packaged', 'proofed', 'reviewed', 'saved', 'awaiting_approval', 'approved')]
     then = [b for b in T['books'] if b['stage'] in ('planned', 'pictures', 'checked', 'rejected')]
     queue = [(b['key'], b['title'], b['niche'], b.get('season', ''), b.get('live_by', ''), b['stage']) for b in first + then]
     used = {b['key'] for b in T['books']}
@@ -844,8 +851,9 @@ def files(a):
 
 
 def approve(a):
-    b = set_stage(a.key, 'approved', by='sadik')
-    print(f"{b['title']}: approved. Uploader next: start the KDP upload thread (factory/agents/4_uploader.md).")
+    """Sadik uploads by hand now (factory/KDP_UPLOAD.md). When he says he uploaded a book, mark it in review."""
+    b = set_stage(a.key, 'in_review', by='sadik', paperback='in_review')
+    print(f"{b['title']}: uploaded by Sadik, now in KDP review. Mark it live with: set {a.key} live --asin ASIN --url URL")
 
 
 def reject(a):
@@ -862,8 +870,127 @@ def mo_feed():
     last = load(STRATEGY_LINE) if os.path.exists(STRATEGY_LINE) else {}
     return {'updated': str(today()), 'waiting_for_your_yes': wait, 'strategy_day': last.get('date', ''),
             'strategy_today': last.get('line', ''),
-            'message_hint': 'If waiting_for_your_yes is not empty, WhatsApp Sadik once per book: title, the pdf_url to read '
-                            'on his phone, and that he can approve it in the book-ai-projects chat.'}
+            'message_hint': 'If waiting_for_your_yes is not empty, WhatsApp Sadik once per book: title, the drive_url of its '
+                            'folder, that it is ready for him to look over and upload to KDP, and the checklist '
+                            'factory/KDP_UPLOAD.md. He tells the book-ai-projects chat "uploaded <title>" when done.'}
+
+
+# ---------------------------------------------------------------- Pipeline sheet and daily counts
+
+PLAIN = {'idea': 'Idea', 'planned': 'Pages written', 'pictures': 'Drawing pictures', 'checked': 'Pictures pass machine check',
+         'built': 'Built', 'packaged': 'Built, waiting for Checker', 'proofed': 'Checker passed, waiting for Reviewer',
+         'reviewed': 'Reviewer passed, saving to Drive', 'saved': 'In Drive', 'awaiting_approval': 'Ready for you to upload',
+         'approved': 'Ready for you to upload', 'rejected': 'Sent back for redraw', 'uploading': 'Uploading',
+         'uploaded': 'Uploaded, in KDP review', 'in_review': 'Uploaded, in KDP review', 'live': 'Live on Amazon'}
+NEXT = {'idea': 'Scout and Writer start it 6 days before its date', 'planned': 'Artist draws it on the next 6 AM run',
+        'pictures': 'Artist finishes drawing', 'checked': 'Builder makes the PDFs and covers',
+        'built': 'Checker looks at every page', 'packaged': 'Checker looks at every page',
+        'proofed': 'Reviewer gives it a second look', 'reviewed': 'Saver puts it in Drive',
+        'saved': 'Mo tells you it is ready', 'awaiting_approval': 'You look it over and upload it on KDP',
+        'approved': 'You upload it on KDP', 'rejected': 'Artist redraws the pages on the next 6 AM run',
+        'uploading': 'You finish the upload', 'uploaded': 'Amazon reviews it (up to 72 hours)',
+        'in_review': 'Amazon reviews it (up to 72 hours)', 'live': 'Tally tracks sales daily'}
+FMT = {'not_uploaded': 'Not yet', 'skip': 'Not planned', 'in_review': 'In review', 'live': 'Live'}
+OLD_DIRS = {'dinosaurs': 'dino', 'things-that-go': 'veh'}
+
+
+def picture_count(key):
+    d = os.path.join(BOOKS, OLD_DIRS.get(key, key))
+    for sub in ('prep', 'raw'):
+        f = os.path.join(d, sub)
+        if os.path.isdir(f):
+            n = sum(1 for x in os.listdir(f) if x.lower().endswith(('.png', '.webp', '.jpg')) and 'cover' not in x.lower())
+            if n:
+                return min(n, 50)
+    return 0
+
+
+def pipeline_rows():
+    T, N = tracker(), niches()
+    nm = {n['id']: n for n in N['niches']}
+    tb = {b['key']: b for b in T['books']}
+    cal = load(CALENDAR)['books'] if os.path.exists(CALENDAR) else []
+    in_cal = {c['key'] for c in cal}
+    first = [b for b in T['books'] if b['key'] not in in_cal]
+    first.sort(key=lambda b: (b.get('history') or [{}])[0].get('date', ''))
+    order = [(b.get('publish_date', ''), b['key']) for b in first] + [(c['date'], c['key']) for c in cal]
+    art = next((a for a in load(os.path.join(FACTORY, 'agents.json'))['agents'] if a['id'] == 'artist'), {}) \
+        if os.path.exists(os.path.join(FACTORY, 'agents.json')) else {}
+    rows = []
+    for i, (date, key) in enumerate(order, 1):
+        b = tb.get(key) or next(c for c in cal if c['key'] == key)
+        st = b.get('stage', 'idea')
+        hist = {h['stage'] for h in b.get('history', [])}
+        d = dt.date.fromisoformat(date) if date else None
+        n = nm.get(b.get('niche', ''), {})
+        note = NEXT.get(st, '')
+        soon = d is not None and (d - today()).days <= 6
+        if art.get('blocked_by') and (st in ('planned', 'pictures', 'rejected') or (st == 'idea' and soon)):
+            note = 'Waiting for the Hugging Face token on GitHub'
+        if b.get('notes') and st not in ('live', 'in_review'):
+            note = b['notes']
+        if d and d < today() and st not in ('awaiting_approval', 'approved', 'uploaded', 'in_review', 'live'):
+            note = 'Behind its date. ' + note
+        rows.append({
+            'No': i, 'Publish date': date, 'Day': d.strftime('%a') if d else '', 'Book': b.get('title', key), 'Key': key,
+            'Series': n.get('name', b.get('niche', '')), 'Ages': b.get('ages') or n.get('ages', ''),
+            'Season': b.get('season', ''), 'Price': b.get('price', '$9.99'),
+            'Stage': PLAIN.get(st, st), 'Pictures (of 50)': picture_count(key) or ('' if st in ('live', 'in_review') else 0),
+            'Checker': 'Passed' if hist & {'proofed', 'reviewed', 'saved', 'awaiting_approval'} else
+                       ('Made before the checker' if st in ('live', 'in_review') else ''),
+            'Reviewer': 'Passed' if hist & {'reviewed', 'saved', 'awaiting_approval'} else
+                        ('Made before the reviewer' if st in ('live', 'in_review') else ''),
+            'Drive folder': b.get('drive_url', ''), 'Paperback': FMT.get(b.get('paperback', ''), b.get('paperback', '')),
+            'Kindle': FMT.get(b.get('kindle', ''), b.get('kindle', '')),
+            'ASIN': b.get('asin', ''), 'Amazon link': b.get('amazon_url', ''), 'Next step': note})
+    return rows
+
+
+def pipeline(a):
+    """factory/pipeline.csv: every book, live and planned, one row each, for the pipeline sheet."""
+    import csv
+    rows = pipeline_rows()
+    out = a.out or os.path.join(FACTORY, 'pipeline.csv')
+    with open(out, 'w', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+    print('wrote', out, len(rows), 'books')
+
+
+def stats(a=None):
+    """factory/stats.json: daily counts for the dashboard. Counts only; sales and money go to sireenai-hub."""
+    T, N = tracker(), niches()
+    books = T['books']
+    cal = load(CALENDAR)['books'] if os.path.exists(CALENDAR) else []
+    tb = {b['key']: b for b in books}
+    st = lambda k: tb.get(k, {}).get('stage') or next((c['stage'] for c in cal if c['key'] == k), 'idea')
+    keys = list(dict.fromkeys([b['key'] for b in books] + [c['key'] for c in cal]))
+    group = {'live': {'live'}, 'in_review': {'in_review', 'uploaded'},
+             'ready_to_upload': {'awaiting_approval', 'approved', 'saved'},
+             'in_progress': {'planned', 'pictures', 'checked', 'built', 'packaged', 'proofed', 'reviewed', 'rejected'},
+             'ideas': {'idea'}}
+    count = lambda ks, g: sum(1 for k in ks if st(k) in group[g])
+    series = []
+    for n in N['niches']:
+        ks = [k for k in keys if (tb.get(k) or next((c for c in cal if c['key'] == k), {})).get('niche') == n['id']]
+        series.append({'id': n['id'], 'name': n['name'], 'ages': n['ages'], 'total': len(ks)} | {g: count(ks, g) for g in group})
+    t = today()
+    wk = t - dt.timedelta(days=t.weekday())
+    this_week = [{'date': c['date'], 'title': c['title'], 'stage': PLAIN.get(st(c['key']), st(c['key']))}
+                 for c in cal if wk <= dt.date.fromisoformat(c['date']) < wk + dt.timedelta(days=7)]
+    behind = [c['title'] for c in cal if dt.date.fromisoformat(c['date']) < t
+              and st(c['key']) not in group['live'] | group['in_review'] | group['ready_to_upload']]
+    nxt = next((c for c in cal if dt.date.fromisoformat(c['date']) >= t), None)
+    S = {'updated': str(t), 'books_per_week': N.get('books_per_week', 3), 'total_planned': len(keys)}
+    S |= {g: count(keys, g) for g in group}
+    S |= {'series': series, 'due_this_week': this_week, 'behind': behind,
+          'next_due': {'date': nxt['date'], 'title': nxt['title']} if nxt else {},
+          'note': 'Counts only. Copies sold and money are in the private sireenai-hub book/public/data/sales.json.'}
+    save(os.path.join(FACTORY, 'stats.json'), S)
+    if a is not None:
+        print(json.dumps({k: S[k] for k in ('live', 'in_review', 'ready_to_upload', 'in_progress', 'ideas', 'behind')}))
+    return S
 
 
 # ---------------------------------------------------------------- Sales
@@ -925,6 +1052,7 @@ def main():
     x = sp.add_parser('due'); x.add_argument('--days', type=int, default=6); x.add_argument('--dry-run', action='store_true')
     x = sp.add_parser('files'); x.add_argument('key')
     x = sp.add_parser('approve'); x.add_argument('key')
+    x = sp.add_parser('uploaded', help='Sadik uploaded it to KDP: mark it in review'); x.add_argument('key')
     x = sp.add_parser('reject'); x.add_argument('key'); x.add_argument('--note', required=True)
     x = sp.add_parser('sales'); x.add_argument('key'); x.add_argument('--date')
     for k in ('bsr', 'reviews', 'units'): x.add_argument('--' + k, type=int)
@@ -942,6 +1070,8 @@ def main():
     x.add_argument('--paperback'); x.add_argument('--kindle'); x.add_argument('--asin'); x.add_argument('--url')
     x.add_argument('--drive-url'); x.add_argument('--pdf-url'); x.add_argument('--note'); x.add_argument('--by', default='sadik')
     x = sp.add_parser('jarvis'); x.add_argument('--out')
+    x = sp.add_parser('pipeline'); x.add_argument('--out')
+    sp.add_parser('stats')
     a = p.parse_args()
     if a.cmd == 'set':
         b = set_stage(a.key, a.stage, by=a.by, paperback=a.paperback, kindle=a.kindle, asin=a.asin, amazon_url=a.url,
@@ -950,7 +1080,7 @@ def main():
         return
     {'status': status, 'scout': scout, 'next': next_titles, 'prompts': prompts, 'images': images, 'qc': qc, 'recheck': recheck,
      'build': build, 'package': package, 'jarvis': jarvis, 'ready': ready_key, 'calendar': calendar, 'due': due,
-     'files': files, 'approve': approve, 'reject': reject, 'sales': sales, 'agent': agent_block}[a.cmd](a)
+     'files': files, 'approve': approve, 'uploaded': approve, 'pipeline': pipeline, 'stats': stats, 'reject': reject, 'sales': sales, 'agent': agent_block}[a.cmd](a)
 
 
 if __name__ == '__main__':

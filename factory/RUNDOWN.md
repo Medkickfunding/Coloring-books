@@ -22,12 +22,13 @@ The same text is in the Claude Doc "How we build the coloring books". This copy 
 ## The chain
 
 ```
-Scout -> Planner -> Writer -> Artist -> Inspector -> Builder -> Checker -> Saver -> Mo -> you say yes -> Uploader -> Tally
-research  picks     names,    50        machine      PDFs,      eye check  Drive     WhatsApp            KDP in your   sales,
-niche     the book  prompts   pictures  check        covers     every page folder    nudge               Chrome        reviews
+Scout -> Planner -> Writer -> Artist -> Inspector -> Builder -> Checker -> Reviewer -> Saver -> Mo -> You -> Tally
+research  picks     names,    50        machine      PDFs,      eye check  second     Drive     WhatsApp  look   sales,
+niche     the book  prompts   pictures  check        covers     every page opinion    folder    nudge     over,  numbers,
+                                                                                                          upload sheet
 ```
 
-The Artist, Inspector and Builder run on GitHub every morning Monday to Saturday at 6 AM New York. The Writer, Checker and Tally run as scheduled Claude routines that post in this chat. The Uploader runs only after you say "approve [book]".
+The Artist, Inspector and Builder run on GitHub every morning Monday to Saturday at 6 AM New York. The Writer, Checker, Reviewer and Tally run as scheduled Claude routines that post in this chat. The Reviewer runs in its own session at 3 PM, after the Checker at 1 PM, so it judges the book with fresh eyes. You upload to KDP yourself, using factory/KDP_UPLOAD.md.
 
 ## Step by step
 
@@ -39,10 +40,11 @@ The Artist, Inspector and Builder run on GitHub every morning Monday to Saturday
 6. Interior. The Builder cleans each picture, traces it into sharp lines, places it on an 8.5 x 11 in page with the name and page badge, and adds the 4 front pages. It makes two PDFs: WITH a blank page behind every picture (paperback) and with NO blank pages (ebook).
 7. Covers. One more Qwen picture for the cover art, then the cover builder adds the title, badges and back cover with sample pages, following skills/kids-coloring-cover-design. It saves the front and back as PNG and JPG and the full wrap PDF with the spine sized to the page count.
 8. Eye check. The Checker runs `factory.py recheck KEY` and looks at every page and both covers at full size against skills/coloring-page-checker (your corrections). Any failure goes back for a redraw.
-9. Drive. The Saver puts every file in Google Drive.
-10. Your yes. Mo WhatsApps you the no-blank-pages PDF. You look on your phone and say "approve [book]" or what to change.
-11. KDP. The Uploader fills KDP in your Chrome and stops at your steps.
-12. Tracking. The Ledger moves the book through its stages; Tally reports sales.
+9. Review. The Reviewer scores six things: lines complete, nothing misaligned, page order and blank backs, accuracy of subjects and words, whether it can sell next to the top 40, and print quality. A fail goes back for a redraw or a rebuild.
+10. Drive. The Saver puts every file in Google Drive.
+11. Nudge. Mo WhatsApps you that the book is ready to upload, with the Drive folder.
+12. KDP. You look it over and upload it yourself, about 15 minutes, following factory/KDP_UPLOAD.md. Then type "uploaded [book]".
+13. Tracking. The Ledger moves the book through its stages; Tally posts the daily numbers and refreshes the pipeline sheet.
 
 ## Why pictures cost $0
 
@@ -72,17 +74,13 @@ GitHub (public repo Medkickfunding/coloring-books): books/KEY/ holds book.json, 
 
 ## KDP upload
 
-After your yes the Uploader opens kdp.amazon.com in your Chrome and fills the paperback: title, subtitle, author, description, 7 keywords, 3 categories, ages, interior PDF, cover PDF, price $9.99. Then the Kindle ebook at $4.99 in KDP Select. It stops and tells you when you must step in:
-- signing in and the code from your authenticator app
-- the box that says you own the publishing rights
-- the Publish button
-- anything about tax or bank details
-
-Your Chrome needs Claude in Chrome turned on and allowed for kdp.amazon.com. Today that access was refused, so the first upload may need you to allow it.
+You do this by hand every 2 days. The one-page checklist is factory/KDP_UPLOAD.md (also a Claude Doc). Each book's Drive folder has the 3 files you need: the paperback interior, the full wrap cover and the listing text. Signing in, the rights box, the AI-content answer and the Publish button are all yours.
 
 ## Tracking
 
-- factory/tracker.json: every book and its stage (idea, planned, pictures, checked, built, packaged, saved, awaiting your yes, approved, uploaded, in review, live).
+- factory/tracker.json: every book and its stage (idea, planned, pictures, checked, built, packaged, proofed by the Checker, reviewed by the Reviewer, saved, ready for you to upload, in review, live).
+- Google Sheet "Book pipeline" in AI business > Books: every book with its date, stage, picture count, check results, Drive link and next step. Tally refreshes it each evening from factory/pipeline.csv.
+- factory/stats.json: the daily counts (live, in review, ready to upload, being made, behind, per series) that the dashboard reads.
 - book.sireenai.com shows the chain, the agents and each book's stage. It is password-locked because it shows money.
 - Sales, reviews and royalties go only to the private repo sireenai-hub, never to this public repo.
 - Each evening Tally posts sales, reviews and money plus one new idea, once you say yes to that routine.
@@ -92,7 +90,7 @@ Your Chrome needs Claude in Chrome turned on and allowed for kdp.amazon.com. Tod
 
 | Step | Skill |
 |---|---|
-| Research, plan, build, upload | skills/kdp-coloring-book-builder |
+| Research, plan, build | skills/kdp-coloring-book-builder |
 | Picture prompts and page layout | skills/kids-coloring-interior-style |
 | Covers | skills/kids-coloring-cover-design |
 | Every check | skills/coloring-page-checker |

@@ -1,0 +1,76 @@
+{
+  "updated": "2026-12-17",
+  "books_per_week": 3,
+  "total_planned": 41,
+  "live": 2,
+  "in_review": 0,
+  "ready_to_upload": 0,
+  "in_progress": 4,
+  "ideas": 35,
+  "series": [
+    {
+      "id": "toddler",
+      "name": "Toddler first coloring",
+      "ages": "2-4",
+      "total": 10,
+      "live": 2,
+      "in_review": 0,
+      "ready_to_upload": 0,
+      "in_progress": 0,
+      "ideas": 8
+    },
+    {
+      "id": "animals",
+      "name": "Cute animals",
+      "ages": "4-8",
+      "total": 11,
+      "live": 0,
+      "in_review": 0,
+      "ready_to_upload": 0,
+      "in_progress": 1,
+      "ideas": 10
+    },
+    {
+      "id": "dinos-trucks",
+      "name": "Dinosaurs, trucks and space",
+      "ages": "4-7",
+      "total": 10,
+      "live": 0,
+      "in_review": 0,
+      "ready_to_upload": 0,
+      "in_progress": 2,
+      "ideas": 8
+    },
+    {
+      "id": "magic",
+      "name": "Unicorns, mermaids and magic",
+      "ages": "4-8",
+      "total": 10,
+      "live": 0,
+      "in_review": 0,
+      "ready_to_upload": 0,
+      "in_progress": 1,
+      "ideas": 9
+    }
+  ],
+  "due_this_week": [
+    {
+      "date": "2026-12-16",
+      "title": "Dinosaurs",
+      "stage": "Built"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Things That Go",
+      "stage": "Built"
+    }
+  ],
+  "behind": [
+    "Dinosaurs"
+  ],
+  "next_due": {
+    "date": "2026-12-18",
+    "title": "Things That Go"
+  },
+  "note": "Counts only. Copies sold and money are in the private sireenai-hub book/public/data/sales.json."
+}

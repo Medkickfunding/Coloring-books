@@ -125,7 +125,7 @@ def listing(key):
     txt = [f"TITLE: {L['title']}", f"SUBTITLE: {L.get('subtitle', '')}", f"SERIES: {load_series()['series']}",
            'TRIM: 8.5 x 11 in, black & white interior, white paper, no bleed, glossy cover',
            f"PAGES: {4 + 2 * len(load_subjects(key))} (4 front pages + {len(load_subjects(key))} pictures, each with a blank back)",
-           f"PRICE: {L.get('price', '$9.99')}", '', 'KEYWORDS:', *L['keywords'], '', 'CATEGORIES:', *L['categories'],
+           f"PRICE: {L.get('price', '$9.99')}", f"READING AGE: {bk.get('ages', '').replace('-', ' to ')}", '', 'KEYWORDS:', *L['keywords'], '', 'CATEGORIES:', *L['categories'],
            '', 'DESCRIPTION:', L['description']]
     open(f'{d}/out/Listing_text.txt', 'w').write('\n'.join(txt) + '\n')
 
