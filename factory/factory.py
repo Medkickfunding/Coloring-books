@@ -296,7 +296,10 @@ def _client():
     if not tok:
         raise SystemExit('HF_TOKEN is not set. Add it as a GitHub secret named HF_TOKEN (see factory/README.md, step 1).')
     from gradio_client import Client
-    c = Client(SPACE, hf_token=tok)
+    try:
+        c = Client(SPACE, token=tok)  # gradio_client 1.x and later
+    except TypeError:
+        c = Client(SPACE, hf_token=tok)  # older gradio_client
     eps = c.view_api(return_format='dict', print_info=False)['named_endpoints']
     api = next((e for e in eps if 'generate' in e or 'infer' in e), next(iter(eps)))
     params = {p['parameter_name'] for p in eps[api]['parameters']}
