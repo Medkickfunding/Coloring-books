@@ -5,7 +5,7 @@ from deframe import deframe
 from dinolist import D
 from concurrent.futures import ProcessPoolExecutor
 os.makedirs('prep', exist_ok=True); os.makedirs('pages', exist_ok=True)
-FIXED = {'diplodocus', 'kentrosaurus', 'maiasaura', 'stegosaurus', 'mosasaurus', 'gallimimus', 'ichthyosaurus', 'utahraptor', 'babydino'}
+FIXED = {'diplodocus', 'kentrosaurus', 'maiasaura', 'stegosaurus', 'mosasaurus', 'gallimimus', 'ichthyosaurus', 'utahraptor', 'babydino'} & {f[:-4] for f in os.listdir('fixed') if f.endswith('.png')}
 NOFRAME = {'diplodocus', 'lambeosaurus', 'utahraptor', 'babydino', 'mosasaurus', 'ichthyosaurus', 'gallimimus', 'stegosaurus'}
 
 def one(i):

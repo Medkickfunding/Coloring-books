@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-18",
   "waiting_for_your_yes": [],
   "strategy_day": "",
   "strategy_today": "",
-  "message_hint": "If waiting_for_your_yes is not empty, WhatsApp Sadik once per book: title, the pdf_url to read on his phone, and that he can approve it in the book-ai-projects chat."
+  "message_hint": "If waiting_for_your_yes is not empty, WhatsApp Sadik once per book: title, the drive_url of its folder, that it is ready for him to look over and upload to KDP, and the checklist factory/KDP_UPLOAD.md. He tells the book-ai-projects chat \"uploaded <title>\" when done."
 }

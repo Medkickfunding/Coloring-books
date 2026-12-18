@@ -63,7 +63,7 @@
       "verb": "Writing pages for",
       "blocked_by": "",
       "status": "working",
-      "doing": "Writing pages for Ocean Animals and 1 more",
+      "doing": "Writing pages for Ocean Animals and 3 more",
       "book": "ocean-animals",
       "last_run": ""
     },
@@ -82,7 +82,7 @@
       "blocked_by": "Waiting for the Hugging Face token on GitHub",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "ocean-animals",
+      "book": "dinosaurs",
       "last_run": ""
     },
     {
@@ -113,9 +113,9 @@
       "schedule": "Mon to Sat 6 AM",
       "verb": "Building",
       "blocked_by": "",
-      "status": "working",
-      "doing": "Building Dinosaurs and 1 more",
-      "book": "dinosaurs",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
       "last_run": ""
     },
     {
@@ -132,7 +132,7 @@
       "status": "idle",
       "doing": "Nothing to do right now",
       "book": "",
-      "last_run": ""
+      "last_run": "2026-12-18T07:11:07Z"
     },
     {
       "id": "reviewer",
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-17T00:42:32Z"
+  "updated": "2026-12-18T07:11:07Z"
 }

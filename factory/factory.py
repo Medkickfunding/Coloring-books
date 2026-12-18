@@ -38,6 +38,7 @@ DRIVE_BOOKS = 'AI business > Books'  # one folder per book, named with the book'
 ICLOUD_BOOKS = 'iCloud Drive > Business AI > Books'  # copy of each book folder, done on Sadik's Mac (waits on Claude Duet Computer use)
 SPACE = os.environ.get('QWEN_SPACE', 'mcp-tools/Qwen-Image')
 STEPS = int(os.environ.get('QWEN_STEPS', '16'))
+LEGACY = {'dinosaurs', 'things-that-go'}  # older books: the run only redraws pages, legacy.py rebuilds them
 LEAD_WEEKS = 3          # start a seasonal book this many weeks before its live_by date
 
 # Picture rules come from skills/kids-coloring-interior-style and skills/coloring-page-checker.
@@ -369,7 +370,9 @@ def finish_images(key, ok, want):
     P = load(os.path.join(d, 'prompts.json'))
     have = all(os.path.exists(os.path.join(d, 'raw', f"{p['key']}.webp")) or os.path.exists(os.path.join(d, 'fixed', f"{p['key']}.png"))
                for p in P['pictures'])
-    if have:
+    if have and key in LEGACY:
+        set_stage(key, 'built', by='artist', notes='Redrawn pages are in. Rebuild with factory/redraw.py apply, then Checker')
+    elif have:
         set_stage(key, 'pictures', by='artist')
 
 
@@ -455,6 +458,9 @@ def recheck(a):
 
 
 def qc(a):
+    if a.key in LEGACY:
+        print(f'{a.key}: redrawn pages only; the Checker looks at them after factory/redraw.py apply rebuilds the book')
+        return
     d = os.path.join(BOOKS, a.key)
     sys_path_toolkit()
     from common import load_subjects
@@ -526,6 +532,9 @@ When it is done, tell me "uploaded {title}" and I'll mark it in the tracker.
 
 
 def package(a):
+    if a.key in LEGACY:
+        print(f'{a.key}: built by factory/redraw.py apply (it needs the private dedication), not here')
+        return
     sys_path_toolkit()
     from common import load_book, book_dir
     subprocess.run([sys.executable, os.path.join(TOOLKIT, 'build_book.py'), a.key, 'all'] if a.rebuild else

@@ -1,0 +1,74 @@
+{
+  "book": "things-that-go",
+  "space": "mcp-tools/Qwen-Image",
+  "negative": "border, frame, text, letters, numbers, shading, gray fill, black background, screentone, solid black fill, black wheels, silhouette, cropped, cut off, out of frame, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "aspect_ratio": "1:1",
+  "steps": 16,
+  "redraw": true,
+  "pictures": [
+    {
+      "key": "firetruck",
+      "name": "firetruck",
+      "prompt": "kids coloring book page, a fire truck with a ladder, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "hotairballoon",
+      "name": "hotairballoon",
+      "prompt": "kids coloring book page, a hot air balloon with wide stripes left white, basket underneath, a few clouds, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "monstertruck",
+      "name": "monstertruck",
+      "prompt": "kids coloring book page, a monster truck with giant tires on a small hill, hill and tires left white, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "motorcycle",
+      "name": "motorcycle",
+      "prompt": "kids coloring book page, a motorcycle, both tires left white with simple spokes, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "trolley",
+      "name": "trolley",
+      "prompt": "kids coloring book page, a trolley car on rails, two small round trees drawn as outlines only, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "subway",
+      "name": "subway",
+      "prompt": "kids coloring book page, a subway train coming out of a tunnel, windows and tunnel left white, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "train",
+      "name": "train",
+      "prompt": "kids coloring book page, a train engine with a puff of smoke, plain sky with nothing written in it, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "taxi",
+      "name": "taxi",
+      "prompt": "kids coloring book page, one taxi car parked on a street, one small building behind it, the whole car inside the picture, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "towtruck",
+      "name": "towtruck",
+      "prompt": "kids coloring book page, a tow truck pulling a small car, bold dark outlines, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "combine",
+      "name": "combine",
+      "prompt": "kids coloring book page, a combine harvester in a field, the whole machine inside the picture, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "ambulance",
+      "name": "ambulance",
+      "prompt": "kids coloring book page, an ambulance, the whole vehicle inside the picture, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    },
+    {
+      "key": "canoe",
+      "name": "canoe",
+      "prompt": "kids coloring book page, a canoe on a small pond, the water drawn as a closed round pond shape with white space around it, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole vehicle inside the picture with wide white space on every side"
+    }
+  ],
+  "cover_art": {
+    "file": "not_needed.png",
+    "prompt": "none"
+  }
+}

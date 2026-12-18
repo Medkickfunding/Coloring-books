@@ -1,0 +1,124 @@
+{
+  "book": "dinosaurs",
+  "space": "mcp-tools/Qwen-Image",
+  "negative": "border, frame, text, letters, numbers, shading, gray fill, black background, screentone, solid black fill, black wheels, silhouette, cropped, cut off, out of frame, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "aspect_ratio": "1:1",
+  "steps": 16,
+  "redraw": true,
+  "pictures": [
+    {
+      "key": "baryonyx",
+      "name": "baryonyx",
+      "prompt": "kids coloring book page, a friendly baryonyx dinosaur with a long snout standing by a river, legs left white, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "pachyrhinosaurus",
+      "name": "pachyrhinosaurus",
+      "prompt": "kids coloring book page, a friendly pachyrhinosaurus dinosaur with a bumpy nose and frill, two small leafy trees drawn as outlines only, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "argentinosaurus",
+      "name": "argentinosaurus",
+      "prompt": "kids coloring book page, a huge friendly long-necked argentinosaurus dinosaur, legs and tree trunk left white, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "triceratops",
+      "name": "triceratops",
+      "prompt": "kids coloring book page, a friendly triceratops dinosaur with three horns and a frill, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "edmontosaurus",
+      "name": "edmontosaurus",
+      "prompt": "kids coloring book page, a friendly duck-billed edmontosaurus dinosaur walking on grass, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "gallimimus",
+      "name": "gallimimus",
+      "prompt": "kids coloring book page, a friendly gallimimus dinosaur running like an ostrich, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "psittacosaurus",
+      "name": "psittacosaurus",
+      "prompt": "kids coloring book page, a small friendly psittacosaurus dinosaur with a parrot beak, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "coelophysis",
+      "name": "coelophysis",
+      "prompt": "kids coloring book page, a slim friendly coelophysis dinosaur running, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "pachycephalosaurus",
+      "name": "pachycephalosaurus",
+      "prompt": "kids coloring book page, a friendly pachycephalosaurus dinosaur with a round dome head, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "saurolophus",
+      "name": "saurolophus",
+      "prompt": "kids coloring book page, a friendly saurolophus dinosaur with a pointed crest on its head, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "amargasaurus",
+      "name": "amargasaurus",
+      "prompt": "kids coloring book page, a friendly amargasaurus dinosaur with two rows of spines along its neck, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "corythosaurus",
+      "name": "corythosaurus",
+      "prompt": "kids coloring book page, a friendly corythosaurus dinosaur with a round helmet crest, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "dilophosaurus",
+      "name": "dilophosaurus",
+      "prompt": "kids coloring book page, a friendly dilophosaurus dinosaur with two crests on its head, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "parasaurolophus",
+      "name": "parasaurolophus",
+      "prompt": "kids coloring book page, a friendly parasaurolophus dinosaur with a long tube crest, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "styracosaurus",
+      "name": "styracosaurus",
+      "prompt": "kids coloring book page, a friendly styracosaurus dinosaur with long spikes around its frill, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "therizinosaurus",
+      "name": "therizinosaurus",
+      "prompt": "kids coloring book page, a friendly therizinosaurus dinosaur with long claws, standing upright, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "archaeopteryx",
+      "name": "archaeopteryx",
+      "prompt": "kids coloring book page, a friendly archaeopteryx with feathered wings folded, perched on a short branch, both wings fully inside the picture, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "maiasaura",
+      "name": "maiasaura",
+      "prompt": "kids coloring book page, a friendly maiasaura mother dinosaur beside a nest of eggs, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "ichthyosaurus",
+      "name": "ichthyosaurus",
+      "prompt": "kids coloring book page, a prehistoric ichthyosaurus sea reptile with a long narrow toothy snout, a big round eye, four flippers and a tall tail fin, swimming among bubbles, clearly a reptile and not a dolphin, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "compsognathus",
+      "name": "compsognathus",
+      "prompt": "kids coloring book page, a small friendly compsognathus dinosaur the size of a chicken, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "lambeosaurus",
+      "name": "lambeosaurus",
+      "prompt": "kids coloring book page, a friendly lambeosaurus dinosaur with a hatchet-shaped crest, belly and legs left white, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    },
+    {
+      "key": "stegosaurus",
+      "name": "stegosaurus",
+      "prompt": "kids coloring book page, a friendly stegosaurus with plates on its back and tail spikes, belly and legs left white, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up"
+    }
+  ],
+  "cover_art": {
+    "file": "not_needed.png",
+    "prompt": "none"
+  }
+}

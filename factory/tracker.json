@@ -73,19 +73,24 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "built",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "About 25 pages need redrawing first (list in the Dec 14 recheck)",
+      "notes": "22 pages to redraw (Dec 14 recheck); next factory run draws them",
       "history": [
         {
           "date": "2026-11-30",
           "stage": "built",
           "by": "factory"
+        },
+        {
+          "date": "2026-12-18",
+          "stage": "rejected",
+          "by": "checker"
         }
       ],
       "publish_date": "2026-12-16",
@@ -97,19 +102,24 @@
       "title": "Things That Go",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "built",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "About 13 pages need redrawing first (list in the Dec 14 recheck)",
+      "notes": "12 pages to redraw (Dec 14 recheck); next factory run draws them",
       "history": [
         {
           "date": "2026-11-30",
           "stage": "built",
           "by": "factory"
+        },
+        {
+          "date": "2026-12-18",
+          "stage": "rejected",
+          "by": "checker"
         }
       ],
       "publish_date": "2026-12-18",
