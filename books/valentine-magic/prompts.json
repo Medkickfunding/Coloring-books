@@ -1,259 +1,259 @@
 {
   "book": "valentine-magic",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "border, frame, text, letters, numbers, shading, gray fill, black background, screentone, solid black fill, black wheels, silhouette, cropped, cut off, out of frame, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "negative": "gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "pictures": [
     {
       "key": "heartunicorn",
       "name": "Heart Horn Unicorn",
-      "prompt": "kids coloring book page, a cute Heart Horn Unicorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Heart Horn Unicorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "cupidunicorn",
       "name": "Cupid Unicorn",
-      "prompt": "kids coloring book page, a cute Cupid Unicorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Cupid Unicorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mermaid",
       "name": "Valentine Mermaid",
-      "prompt": "kids coloring book page, a cute Valentine Mermaid, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Valentine Mermaid, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "fairy",
       "name": "Love Fairy",
-      "prompt": "kids coloring book page, a cute Love Fairy, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Love Fairy, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "babyunicorn",
       "name": "Baby Unicorn with a Balloon",
-      "prompt": "kids coloring book page, a cute Baby Unicorn with a Balloon, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Baby Unicorn with a Balloon, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "caticorn",
       "name": "Caticorn with a Rose",
-      "prompt": "kids coloring book page, a cute Caticorn with a Rose, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Caticorn with a Rose, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "dragon",
       "name": "Friendly Dragon",
-      "prompt": "kids coloring book page, a cute Friendly Dragon, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Friendly Dragon, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "pegasus",
       "name": "Pegasus Mail Carrier",
-      "prompt": "kids coloring book page, a cute Pegasus Mail Carrier, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Pegasus Mail Carrier, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "castle",
       "name": "Candy Heart Castle",
-      "prompt": "kids coloring book page, a cute Candy Heart Castle, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Candy Heart Castle, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "princess",
       "name": "Unicorn Princess",
-      "prompt": "kids coloring book page, a cute Unicorn Princess, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Princess, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "narwhal",
       "name": "Narwhal Sweetheart",
-      "prompt": "kids coloring book page, a cute Narwhal Sweetheart, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Narwhal Sweetheart, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "llamacorn",
       "name": "Llamacorn with a Bow",
-      "prompt": "kids coloring book page, a cute Llamacorn with a Bow, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Llamacorn with a Bow, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "cupcake",
       "name": "Cupcake Unicorn",
-      "prompt": "kids coloring book page, a cute Cupcake Unicorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Cupcake Unicorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "teaparty",
       "name": "Unicorn Tea Party",
-      "prompt": "kids coloring book page, a cute Unicorn Tea Party, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Tea Party, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "rainbow",
       "name": "Rainbow Heart Unicorn",
-      "prompt": "kids coloring book page, a cute Rainbow Heart Unicorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Rainbow Heart Unicorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "sleepy",
       "name": "Sleepy Unicorn",
-      "prompt": "kids coloring book page, a cute Sleepy Unicorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Sleepy Unicorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mermaidpair",
       "name": "Mermaid Best Friends",
-      "prompt": "kids coloring book page, a cute Mermaid Best Friends, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Mermaid Best Friends, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "fairyhouse",
       "name": "Fairy Mushroom House",
-      "prompt": "kids coloring book page, a cute Fairy Mushroom House, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Fairy Mushroom House, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "owlwizard",
       "name": "Wizard Owl",
-      "prompt": "kids coloring book page, a cute Wizard Owl, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Wizard Owl, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "gnome",
       "name": "Garden Gnome with a Heart",
-      "prompt": "kids coloring book page, a cute Garden Gnome with a Heart, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Garden Gnome with a Heart, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornwagon",
       "name": "Unicorn Pulling a Wagon",
-      "prompt": "kids coloring book page, a cute Unicorn Pulling a Wagon, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Pulling a Wagon, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "heartballoon",
       "name": "Unicorn Hot Air Balloon",
-      "prompt": "kids coloring book page, a cute Unicorn Hot Air Balloon, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Hot Air Balloon, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "seahorse",
       "name": "Magic Seahorse",
-      "prompt": "kids coloring book page, a cute Magic Seahorse, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Magic Seahorse, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "dragonbaby",
       "name": "Baby Dragon in a Heart Egg",
-      "prompt": "kids coloring book page, a cute Baby Dragon in a Heart Egg, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Baby Dragon in a Heart Egg, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "kittenfairy",
       "name": "Kitten Fairy",
-      "prompt": "kids coloring book page, a cute Kitten Fairy, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Kitten Fairy, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornbaker",
       "name": "Unicorn Baker",
-      "prompt": "kids coloring book page, a cute Unicorn Baker, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Baker, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornletter",
       "name": "Unicorn Writing a Card",
-      "prompt": "kids coloring book page, a cute Unicorn Writing a Card, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Writing a Card, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "crowncat",
       "name": "Cat Queen",
-      "prompt": "kids coloring book page, a cute Cat Queen, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Cat Queen, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "fairyswing",
       "name": "Fairy on a Heart Swing",
-      "prompt": "kids coloring book page, a cute Fairy on a Heart Swing, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Fairy on a Heart Swing, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mermaidshell",
       "name": "Mermaid with a Heart Shell",
-      "prompt": "kids coloring book page, a cute Mermaid with a Heart Shell, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Mermaid with a Heart Shell, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornbike",
       "name": "Unicorn on a Bike",
-      "prompt": "kids coloring book page, a cute Unicorn on a Bike, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn on a Bike, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "bunnycorn",
       "name": "Bunnycorn",
-      "prompt": "kids coloring book page, a cute Bunnycorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Bunnycorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornflowers",
       "name": "Unicorn with Flowers",
-      "prompt": "kids coloring book page, a cute Unicorn with Flowers, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn with Flowers, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "dragoncastle",
       "name": "Dragon Guarding Candy",
-      "prompt": "kids coloring book page, a cute Dragon Guarding Candy, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Dragon Guarding Candy, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "fairyqueen",
       "name": "Fairy Queen",
-      "prompt": "kids coloring book page, a cute Fairy Queen, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Fairy Queen, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "puppycorn",
       "name": "Puppycorn",
-      "prompt": "kids coloring book page, a cute Puppycorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Puppycorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicorndance",
       "name": "Dancing Unicorn",
-      "prompt": "kids coloring book page, a cute Dancing Unicorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Dancing Unicorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mermaidcastle",
       "name": "Mermaid Castle",
-      "prompt": "kids coloring book page, a cute Mermaid Castle, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Mermaid Castle, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornstar",
       "name": "Unicorn on a Star",
-      "prompt": "kids coloring book page, a cute Unicorn on a Star, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn on a Star, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "cloudcastle",
       "name": "Cloud Castle",
-      "prompt": "kids coloring book page, a cute Cloud Castle, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Cloud Castle, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornmusic",
       "name": "Unicorn Band",
-      "prompt": "kids coloring book page, a cute Unicorn Band, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Band, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "fairyteacup",
       "name": "Fairy in a Teacup",
-      "prompt": "kids coloring book page, a cute Fairy in a Teacup, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Fairy in a Teacup, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornbubble",
       "name": "Unicorn Blowing Bubbles",
-      "prompt": "kids coloring book page, a cute Unicorn Blowing Bubbles, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Blowing Bubbles, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "owlfairy",
       "name": "Owl with Fairy Wings",
-      "prompt": "kids coloring book page, a cute Owl with Fairy Wings, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Owl with Fairy Wings, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornreading",
       "name": "Bookworm Unicorn",
-      "prompt": "kids coloring book page, a cute Bookworm Unicorn, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Bookworm Unicorn, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "mermaidpet",
       "name": "Mermaid and Her Fish",
-      "prompt": "kids coloring book page, a cute Mermaid and Her Fish, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Mermaid and Her Fish, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornpainting",
       "name": "Unicorn Painting Hearts",
-      "prompt": "kids coloring book page, a cute Unicorn Painting Hearts, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Painting Hearts, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "unicornsnow",
       "name": "Unicorn Building a Snowman",
-      "prompt": "kids coloring book page, a cute Unicorn Building a Snowman, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Unicorn Building a Snowman, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "dragonhug",
       "name": "Dragon Hug",
-      "prompt": "kids coloring book page, a cute Dragon Hug, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Dragon Hug, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     },
     {
       "key": "heartgarden",
       "name": "Magic Heart Garden",
-      "prompt": "kids coloring book page, a cute Magic Heart Garden, little hearts and stars around, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, wheels and legs left white, pure white background, no shading, no gray, no text, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Black and white line art for a children's coloring book: a cute Magic Heart Garden, little hearts and stars around. Simple flat kawaii cartoon, clean bold black outlines only, every shape left pure white inside, plain pure white background, the whole subject centered with a wide white margin on every side, flat vector line drawing, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
     }
   ],
   "cover_art": {

@@ -82,7 +82,7 @@
       "blocked_by": "Waiting for the Hugging Face token on GitHub",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "things-that-go",
+      "book": "dinosaurs",
       "last_run": "2026-12-18T16:43:59Z"
     },
     {
@@ -113,9 +113,9 @@
       "schedule": "Mon to Sat 6 AM",
       "verb": "Building",
       "blocked_by": "",
-      "status": "working",
-      "doing": "Building Dinosaurs",
-      "book": "dinosaurs",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
       "last_run": ""
     },
     {
@@ -132,7 +132,7 @@
       "status": "idle",
       "doing": "Nothing to do right now",
       "book": "",
-      "last_run": "2026-12-18T07:11:07Z"
+      "last_run": "2026-12-18T23:58:16Z"
     },
     {
       "id": "reviewer",
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-18T16:43:59Z"
+  "updated": "2026-12-18T23:58:16Z"
 }

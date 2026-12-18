@@ -77,7 +77,7 @@ def prompts(key):
 def apply(key):
     subjects, old = LISTS[key]
     if key == 'dinosaurs' and not os.path.exists(os.path.join(REPO, old, 'dedication_name.txt')):
-        raise SystemExit('books/dino/dedication_name.txt is missing. Dinosaurs needs it for the dedication page; not building.')
+        print('No books/dino/dedication_name.txt: the gift page gets a blank line to write a name on.')
     new = os.path.join(F.BOOKS, key, 'raw')
     done = []
     for k in subjects:

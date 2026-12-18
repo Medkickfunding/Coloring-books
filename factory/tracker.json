@@ -73,14 +73,14 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "built",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "Redrawn pages are in. Rebuild with factory/redraw.py apply, then Checker",
+      "notes": "Dec 18 run drew wheels, frames and gray backgrounds; prompt fixed, all 22 pages redraw on the next run",
       "history": [
         {
           "date": "2026-11-30",
@@ -96,6 +96,11 @@
           "date": "2026-12-18",
           "stage": "built",
           "by": "artist"
+        },
+        {
+          "date": "2026-12-18",
+          "stage": "rejected",
+          "by": "checker"
         }
       ],
       "publish_date": "2026-12-16",

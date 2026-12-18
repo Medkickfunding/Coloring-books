@@ -1,6 +1,6 @@
 import os
 # The dedication name is kept out of the public repo. Put it in dedication_name.txt (git-ignored).
-GIFT_NAME = open(os.path.join(os.path.dirname(__file__), 'dedication_name.txt')).read().strip() if os.path.exists(os.path.join(os.path.dirname(__file__), 'dedication_name.txt')) else 'Your Name Here'
+GIFT_NAME = open(os.path.join(os.path.dirname(__file__), 'dedication_name.txt')).read().strip() if os.path.exists(os.path.join(os.path.dirname(__file__), 'dedication_name.txt')) else ''
 import html, math, cairosvg
 from fontTools.ttLib import TTFont
 import sys; sys.path.insert(0,'/home/claude/book')
@@ -104,7 +104,11 @@ HEART = ('<path transform="translate(306,372) scale(1.3)" d="M0,8 C-14,-4 -10,-1
          'fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>')
 body += HEART
 body += f'<text x="306" y="420" text-anchor="middle" {A} font-size="18">This book is lovingly gifted to</text>'
-body += f'<text x="306" y="462" text-anchor="middle" font-family="Fredoka" font-size="27" letter-spacing="1">{GIFT_NAME}</text>'
+if GIFT_NAME:
+    body += f'<text x="306" y="462" text-anchor="middle" font-family="Fredoka" font-size="27" letter-spacing="1">{html.escape(GIFT_NAME)}</text>'
+else:
+    # No private name file: leave a line for whoever gives the book to write a name on.
+    body += '<line x1="186" y1="466" x2="426" y2="466" stroke="#000" stroke-width="1.6"/>'
 body += f'<text x="306" y="498" text-anchor="middle" {A} font-size="16">With love, always.</text>'
 lines = [('Dinosaurs Coloring Book with Fun Facts', 11, 'bold'),
          ('Copyright © All rights reserved.', 10, 'normal'),

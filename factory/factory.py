@@ -42,11 +42,15 @@ LEGACY = {'dinosaurs', 'things-that-go'}  # older books: the run only redraws pa
 LEAD_WEEKS = 3          # start a seasonal book this many weeks before its live_by date
 
 # Picture rules come from skills/kids-coloring-interior-style and skills/coloring-page-checker.
-STYLE = ('kids coloring book page, {what}, flat 2D kawaii cartoon, bold thick black outlines, big simple closed shapes, '
-         'whole subject fully inside the picture with white space on every side, two matching eyes, correct number of legs, '
-         'wheels and legs left white, pure white background, no shading, no gray, no text{extra}')
-NEG = ('border, frame, text, letters, numbers, shading, gray fill, black background, screentone, solid black fill, '
-       'black wheels, silhouette, cropped, cut off, out of frame, extra limbs, missing legs, extra eyes, uneven eyes, '
+STYLE = ("Black and white line art for a children's coloring book: {what}. Simple flat kawaii cartoon, "
+         "clean bold black outlines only, every shape left pure white inside, plain pure white background, "
+         "the whole subject centered with a wide white margin on every side, flat vector line drawing{extra}")
+# Dec 18: the old style text ("kids coloring book page ... wheels and legs left white") made Qwen draw wheels on
+# dinosaurs, paper sheets, book mockups and sticker outlines. "wheels" is added to the negative for any picture
+# whose prompt does not ask for wheels (see images()).
+NEG = ('gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, '
+       'sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, '
+       'numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, '
        'broken lines, scary face')
 COVER = ('{what}, cute kawaii cartoon characters, flat 2D vector style, bright cheerful colors, bold dark outlines, '
          'group of characters, plain pure white background, no text, no letters')
@@ -344,6 +348,8 @@ def images(a):
     ok = fail = 0
     for p, f in todo:
         neg = NEG if 'cover_art' not in f else 'text, letters, watermark, black background, photo'
+        if 'cover_art' not in f and not any(w in p.lower() for w in ('wheel', 'truck', 'car ', 'bus', 'train', 'bike', 'tractor')):
+            neg += ', wheels, vehicle, toy on wheels'
         kw = {'prompt': p}
         for k, v in (('negative_prompt', neg), ('aspect_ratio', '1:1'), ('num_inference_steps', STEPS),
                      ('randomize_seed', True), ('guidance_scale', 4)):
@@ -352,8 +358,13 @@ def images(a):
         for attempt in range(3):
             try:
                 _save_result(c.predict(api_name=api, **kw), f)
+                probs = [] if 'cover_art' in f else qc_one(f)
+                if probs and attempt < 2:
+                    # Machine check failed (gray patches, black fills, frames): draw it again, up to 3 tries.
+                    print(f'  try {attempt + 1} for {os.path.basename(f)} flagged: {", ".join(probs)}; drawing again', flush=True)
+                    continue
                 ok += 1
-                print('made', os.path.relpath(f, REPO), flush=True)
+                print('made', os.path.relpath(f, REPO), ('(still flagged: ' + ', '.join(probs) + ')') if probs else '', flush=True)
                 break
             except Exception as e:
                 msg = str(e)

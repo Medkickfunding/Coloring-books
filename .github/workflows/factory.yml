@@ -95,10 +95,21 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -y -q poppler-utils qpdf
           bash series/setup.sh
           pip install -q gradio_client
+          sudo mkdir -p /home/claude && sudo ln -sfn "$GITHUB_WORKSPACE/book" /home/claude/book
 
       - name: Make pictures (Artist)
         if: steps.pick.outputs.go == 'yes'
         run: python3 factory/factory.py images ${{ steps.pick.outputs.key }} --live
+
+      - name: Rebuild an older book once its redrawn pages are in
+        if: steps.pick.outputs.go == 'yes' && inputs.pictures_only != 'yes' && (steps.pick.outputs.key == 'dinosaurs' || steps.pick.outputs.key == 'things-that-go')
+        run: |
+          if python3 -c "import json,sys; T=json.load(open('factory/tracker.json')); sys.exit(0 if any(b['key']=='${{ steps.pick.outputs.key }}' and b['stage']=='built' for b in T['books']) else 1)"; then
+            python3 factory/redraw.py apply ${{ steps.pick.outputs.key }}
+            python3 factory/factory.py set ${{ steps.pick.outputs.key }} packaged --by builder
+          else
+            echo "Some redrawn pages are still missing; the next run finishes them."
+          fi
 
       - name: Check pictures (Inspector)
         if: steps.pick.outputs.go == 'yes' && inputs.pictures_only != 'yes'
@@ -113,7 +124,7 @@ jobs:
         run: |
           git config user.name "book-factory"
           git config user.email "book-factory@users.noreply.github.com"
-          git add books/${{ steps.pick.outputs.key }} factory/tracker.json factory/jarvis_feed.json factory/agents.json factory/mo_feed.json series/series.json series/shelf || true
+          git add books/${{ steps.pick.outputs.key }} books/dino books/veh factory/tracker.json factory/jarvis_feed.json factory/agents.json factory/mo_feed.json series/series.json series/shelf || true
           git commit -m "Factory run: ${{ steps.pick.outputs.key }}" || echo "Nothing new to save"
           git push || echo "Push skipped"
 
