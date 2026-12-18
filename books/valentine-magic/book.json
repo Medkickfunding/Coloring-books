@@ -1,0 +1,122 @@
+{
+  "key": "valentine-magic",
+  "title": "Valentine Sweethearts",
+  "ages": "4-8",
+  "pictures": 50,
+  "label_only": false,
+  "prompt_subject": "a cute {name}, little hearts and stars around",
+  "noframe": [],
+  "front": {
+    "title_lines": [
+      "VALENTINE SWEETHEARTS",
+      "COLORING BOOK"
+    ],
+    "subtitle_line": "Coloring Book with Silly Lines",
+    "stack": [
+      "UNICORNS, MERMAIDS,",
+      "FAIRIES, DRAGONS",
+      "AND MORE WITH",
+      "A SILLY LINE!"
+    ],
+    "title_samples": [
+      "heartunicorn",
+      "mermaid",
+      "fairy"
+    ],
+    "dedication": null,
+    "intro": [
+      [
+        "Sparkle sparkle! Happy Valentine's Day!",
+        "This book is full of 50 magical sweethearts."
+      ],
+      [
+        "Every page has a silly line.",
+        "Read it out loud in a funny voice."
+      ],
+      [
+        "Try asking:",
+        "Which magic friend would you send a card to?"
+      ],
+      [
+        "Using markers? Every picture has a blank back,",
+        "so colors that bleed through will not spoil the next one."
+      ],
+      [
+        "When a page is done, ask:",
+        "What color is your magic heart?"
+      ]
+    ]
+  },
+  "cover": {
+    "style": "flat",
+    "bg": "#C77DFF",
+    "art": "front_art.png",
+    "back_art": null,
+    "title": "VALENTINE SWEETHEARTS",
+    "subtitle": "50 Magical Valentines to Color",
+    "pill": "50 PICTURES",
+    "pillw": 860,
+    "badge": [
+      "A silly",
+      "line on",
+      "every",
+      "page!"
+    ],
+    "c_top": [
+      255,
+      236,
+      140
+    ],
+    "c_bot": [
+      255,
+      150,
+      40
+    ],
+    "headline": "Magic and hearts!",
+    "head_fill": "#FFE066",
+    "blurb": [
+      "Unicorns, mermaids, fairies and friendly",
+      "dragons, all ready for Valentine's Day.",
+      "Every page has bold lines, big shapes and",
+      "a silly line to read out loud.",
+      "Every picture has a blank back. No bleed-through!"
+    ],
+    "features": [
+      "Ages 4-8",
+      "50 Pictures",
+      "Silly Lines"
+    ],
+    "sample_pages": [
+      "cupidunicorn",
+      "castle",
+      "dragon"
+    ],
+    "shelf": [
+      "unicorns",
+      "dinosaurs",
+      "ocean-animals"
+    ],
+    "art_prompt": "a happy unicorn with a heart-shaped horn, a mermaid and a little fairy holding big hearts"
+  },
+  "listing": {
+    "title": "Valentine's Day Coloring Book for Girls and Boys Ages 4-8: 50 Unicorns, Mermaids, Fairies and Dragons, Big Simple Pages with Blank Backs",
+    "subtitle": "",
+    "price": "$9.99",
+    "keywords": [
+      "valentines coloring book for girls ages 4-8",
+      "unicorn valentine coloring book",
+      "mermaid fairy coloring pages",
+      "valentine gifts for kids",
+      "valentine basket stuffer",
+      "magical coloring book for kids",
+      "valentines day activity book"
+    ],
+    "categories": [
+      "Children's Books > Activities, Crafts & Games > Coloring Books",
+      "Children's Books > Holidays & Celebrations > Valentine's Day",
+      "Children's Books > Fairy Tales, Folk Tales & Myths"
+    ],
+    "description": "Magic, hearts and giggles!\n\nMeet 50 magical sweethearts: a unicorn with a heart-shaped horn, a Cupid unicorn, a mermaid writing cards on seashells, a friendly dragon blowing heart bubbles and a candy heart castle. Every page has a silly line to read out loud together.\n\nBold lines and big shapes make it easy for kids ages 4 to 8 to color on their own.\n\nInside you will find:\n50 magical Valentine pictures, one per page\nA silly line on every page\nEvery picture on its own page with a blank back, so markers will not bleed onto the next picture\nA \"This Book Belongs To\" page\nLarge 8.5 x 11 inch pages\n\nPart of the Little Artist Coloring Club series. A sweet Valentine's gift for ages 4, 5, 6, 7 and 8."
+  },
+  "amazon_url": ""
+}

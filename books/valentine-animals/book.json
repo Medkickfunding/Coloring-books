@@ -1,0 +1,122 @@
+{
+  "key": "valentine-animals",
+  "title": "Love Bugs Valentine",
+  "ages": "4-8",
+  "pictures": 50,
+  "label_only": false,
+  "prompt_subject": "a cute {name}, little hearts around",
+  "noframe": [],
+  "front": {
+    "title_lines": [
+      "LOVE BUGS VALENTINE",
+      "COLORING BOOK"
+    ],
+    "subtitle_line": "Coloring Book with Fun Facts",
+    "stack": [
+      "PUPPIES, KITTENS,",
+      "OTTERS, OWLS",
+      "AND MORE WITH",
+      "A FUN FACT!"
+    ],
+    "title_samples": [
+      "puppy",
+      "otter",
+      "ladybug"
+    ],
+    "dedication": null,
+    "intro": [
+      [
+        "Happy Valentine's Day!",
+        "This book is full of 50 sweet animal friends."
+      ],
+      [
+        "Every page has a fun fact.",
+        "Read it together before you color."
+      ],
+      [
+        "Try asking:",
+        "Who would you give this valentine to?"
+      ],
+      [
+        "Using markers? Every picture has a blank back,",
+        "so colors that bleed through will not spoil the next one."
+      ],
+      [
+        "When a page is done, ask:",
+        "Which animal gives the best hugs?"
+      ]
+    ]
+  },
+  "cover": {
+    "style": "flat",
+    "bg": "#F25C8A",
+    "art": "front_art.png",
+    "back_art": null,
+    "title": "LOVE BUGS VALENTINE",
+    "subtitle": "50 Sweet Animals to Color",
+    "pill": "50 PICTURES",
+    "pillw": 860,
+    "badge": [
+      "A fun",
+      "fact on",
+      "every",
+      "page!"
+    ],
+    "c_top": [
+      255,
+      236,
+      140
+    ],
+    "c_bot": [
+      255,
+      150,
+      40
+    ],
+    "headline": "Color with love!",
+    "head_fill": "#FFE066",
+    "blurb": [
+      "Meet 50 sweet animal friends with hearts,",
+      "balloons, roses and cards.",
+      "Every page has bold lines, big shapes and",
+      "a true fun fact to read together.",
+      "Every picture has a blank back. No bleed-through!"
+    ],
+    "features": [
+      "Ages 4-8",
+      "50 Pictures",
+      "Fun Facts"
+    ],
+    "sample_pages": [
+      "bunny",
+      "owl",
+      "penguin"
+    ],
+    "shelf": [
+      "dinosaurs",
+      "ocean-animals",
+      "baby-animals"
+    ],
+    "art_prompt": "a happy group of cute animals holding hearts: a puppy, a kitten, a bunny, an owl and a ladybug"
+  },
+  "listing": {
+    "title": "Valentine's Day Coloring Book for Kids Ages 4-8: 50 Cute Love Bug Animals with Fun Facts, Big Simple Pages with Blank Backs",
+    "subtitle": "",
+    "price": "$9.99",
+    "keywords": [
+      "valentines day coloring book for kids ages 4-8",
+      "valentine gifts for kids",
+      "cute animals coloring book hearts",
+      "valentine basket stuffer for boys and girls",
+      "love bugs coloring pages",
+      "valentine activity book preschool",
+      "valentines classroom gift"
+    ],
+    "categories": [
+      "Children's Books > Activities, Crafts & Games > Coloring Books",
+      "Children's Books > Holidays & Celebrations > Valentine's Day",
+      "Children's Books > Animals"
+    ],
+    "description": "Color, learn and share the love!\n\nMeet 50 cute animal friends ready for Valentine's Day: a puppy with a heart, otters holding hands, a bee that says Bee Mine and a whale with a heart spout. Every page has the animal's name and one true fun fact to read together, like \"An octopus has three hearts.\"\n\nBold lines and big shapes make it easy for kids ages 4 to 8 to color on their own.\n\nInside you will find:\n50 Valentine animals to color, one per page\nA fun fact on every page\nEvery picture on its own page with a blank back, so markers will not bleed onto the next picture\nA \"This Book Belongs To\" page\nLarge 8.5 x 11 inch pages\n\nPart of the Little Artist Coloring Club series. A sweet Valentine's basket gift for ages 4, 5, 6, 7 and 8."
+  },
+  "amazon_url": ""
+}

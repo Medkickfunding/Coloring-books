@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "books_per_week": 3,
   "publish_per_week": 2,
   "total_planned": 41,
@@ -7,8 +7,8 @@
   "live": 2,
   "in_review": 0,
   "ready_to_upload": 0,
-  "in_progress": 4,
-  "ideas": 35,
+  "in_progress": 6,
+  "ideas": 33,
   "series": [
     {
       "id": "toddler",
@@ -29,8 +29,8 @@
       "live": 0,
       "in_review": 0,
       "ready_to_upload": 0,
-      "in_progress": 1,
-      "ideas": 10
+      "in_progress": 2,
+      "ideas": 9
     },
     {
       "id": "dinos-trucks",
@@ -51,8 +51,8 @@
       "live": 0,
       "in_review": 0,
       "ready_to_upload": 0,
-      "in_progress": 1,
-      "ideas": 9
+      "in_progress": 2,
+      "ideas": 8
     }
   ],
   "due_this_week": [
