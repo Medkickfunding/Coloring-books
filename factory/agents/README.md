@@ -1,5 +1,21 @@
 # The book chain: 3 books a week
 
+## Start of every routine run (fresh session)
+1. Attach the repo (add_repo Medkickfunding/Coloring-books with push), clone it, work on main, `git pull` first.
+2. `bash series/setup.sh` (fonts and Python packages). Then `sudo mkdir -p /home/claude && sudo ln -sfn "$PWD/book" /home/claude/book`
+   (use plain mkdir/ln if there is no sudo). `pdftoppm` is enough to look at pages. If `qpdf` is missing, do not rebuild
+   a book here: send it back with `set KEY rejected --note ...` and the GitHub run rebuilds it.
+3. A book's files come from the GitHub run, not the repo (PDFs are not committed). Find the newest artifact named
+   `kdp-package-KEY`: `gh api "repos/Medkickfunding/Coloring-books/actions/artifacts?name=kdp-package-KEY&per_page=1"`,
+   download it with `gh api repos/Medkickfunding/Coloring-books/actions/artifacts/ID/zip > /tmp/KEY.zip`, and unzip it
+   into `books/KEY/` (it holds `out/` and `qc.json`; `out/` is git-ignored). Then `factory.py files KEY` finds the files.
+   GitHub keeps these 30 days. If there is none for a book at stage `packaged`, post one line and stop for that book.
+4. Never start GitHub runs (Run workflow is Sadik's button). Never put sales or money in this repo.
+
+Routine times (New York): planner Sun/Tue/Thu 3:51 PM, checker Mon-Sat 12:47 PM, reviewer Mon-Sat 2:49 PM.
+The GitHub factory run is scheduled for 6 AM but GitHub often starts it hours late; a book it finishes after the
+checker's time waits for the next day's checker.
+
 One book reaches Sadik for approval every Monday, Wednesday and Friday. Weekends are off.
 `factory/CALENDAR.md` lists which book is due on which day for the next 13 weeks.
 Mo sits on top: when a book is in Drive and ready, Mo WhatsApps him the folder link. Sadik looks it over and uploads

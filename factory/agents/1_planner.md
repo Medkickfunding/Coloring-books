@@ -1,6 +1,6 @@
 # Book planner routine (Scout, Planner, Writer)
 
-Schedule: Sunday, Tuesday and Thursday, 4 PM New York. Posts in the book-ai-projects chat, never by email.
+Schedule: Sunday, Tuesday and Thursday, 3:51 PM New York. Posts in the book-ai-projects chat, never by email.
 
 ---
 

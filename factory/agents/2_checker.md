@@ -1,6 +1,6 @@
 # Book checker routine (Checker)
 
-Schedule: every day Monday to Saturday, 1 PM New York (the GitHub run starts at 6 AM). Posts in the book-ai-projects chat.
+Schedule: every day Monday to Saturday, 12:47 PM New York (the GitHub run starts at 6 AM). Posts in the book-ai-projects chat.
 
 ---
 
@@ -9,8 +9,7 @@ Read factory/agents/README.md first.
 
 1. Find books ready to check: tracker stage `packaged`. Read the latest GitHub "Book factory" runs with
    `gh api repos/Medkickfunding/Coloring-books/actions/runs?per_page=5` and download each book's
-   `kdp-package-KEY` artifact (`gh api repos/Medkickfunding/Coloring-books/actions/artifacts/ID/zip > pkg.zip`).
-   Unzip it into a new empty folder.
+   `kdp-package-KEY` artifact and unzip it into books/KEY/ as README.md "Start of every routine run" step 3 says.
 2. Checker: load skills/coloring-page-checker/SKILL.md and follow it. Run `python3 factory/factory.py recheck KEY`,
    then open every page in books/KEY/prep/ at full size, one at a time, and both covers (Front_Cover.png,
    Back_Cover.png, Cover_Preview.png). Contact sheets in out/check/sheet_*.jpg are only a first look.

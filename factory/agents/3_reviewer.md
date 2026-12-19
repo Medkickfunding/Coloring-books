@@ -1,6 +1,6 @@
 # Book reviewer routine (Reviewer, then Saver)
 
-Schedule: every day Monday to Saturday, 3 PM New York, two hours after the Checker. Posts in the book-ai-projects chat.
+Schedule: every day Monday to Saturday, 2:49 PM New York, two hours after the Checker. Posts in the book-ai-projects chat.
 It must run as its own session, so it looks at the book with fresh eyes and never sees how it was built.
 
 ---
@@ -10,7 +10,7 @@ Read factory/agents/README.md, skills/coloring-page-checker/SKILL.md, skills/kid
 and skills/kids-coloring-cover-design/SKILL.md first.
 
 1. Find books ready for review: tracker stage `proofed`. Download each book's latest `kdp-package-KEY` artifact
-   from the GitHub "Book factory" runs into a new empty folder and unzip it.
+   and unzip it into books/KEY/ as README.md "Start of every routine run" step 3 says.
    Dinosaurs and Things That Go are older books: their pages are in the PDFs only (no books/KEY/prep), so review
    those page by page in the PDFs.
 2. Reviewer. Open the two finished PDFs (WITH blank pages and NO blank pages) and the full-wrap cover at full size,
@@ -34,7 +34,9 @@ and skills/kids-coloring-cover-design/SKILL.md first.
 4. Saver, only when every line passes:
    a. `python3 factory/factory.py set KEY reviewed --by reviewer`.
    b. In Google Drive (Sadik's personal account) make a folder named the book's title inside
-      AI business > Books (folder id 1kOpZV0Jxt1lTD_f5mJYfiIGGIELqaFd3), unless it already exists.
+      AI business > Books (folder id 1kOpZV0Jxt1lTD_f5mJYfiIGGIELqaFd3), unless it already exists (Dinosaurs and Things
+      That Go already have folders: replace the files with the same names there, with new content, instead of adding
+      second copies; leave Listing text and anything else Sadik put there).
    c. `python3 factory/factory.py files KEY` lists each file and its Drive name. Upload every file that exists,
       plus the page sheets and the review sheet below, with the Drive tool (no conversion to Google types).
    d. `python3 factory/factory.py set KEY saved --by saver --drive-url <folder link>`, then
