@@ -1,3 +1,4 @@
+import os
 import io, html, cv2, numpy as np, cairosvg, subprocess
 BLEND = 0.45
 from PIL import Image, ImageFilter, ImageDraw
@@ -6,7 +7,7 @@ from fontTools.ttLib import TTFont
 
 W, H = 2550, 3300
 PUR = '#4b064d'
-F = TTFont('/root/.fonts/Fredoka-Bold.ttf'); UPM = F['head'].unitsPerEm
+F = TTFont(os.path.expanduser('~/.fonts/')+'Fredoka-Bold.ttf'); UPM = F['head'].unitsPerEm
 CM = F.getBestCmap(); HM = F['hmtx']; CAP = F['OS/2'].sCapHeight
 
 

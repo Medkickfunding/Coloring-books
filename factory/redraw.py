@@ -14,7 +14,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, 'factory'))
 import factory as F
 
-WHOLE = 'the whole body from head to tail and all feet visible, small enough to leave wide white space on every side, not a close-up'
+WHOLE = 'the whole body from head to tail and all feet visible, not a close-up'
 DINO = {
     'baryonyx': 'a friendly baryonyx dinosaur with a long snout standing by a river, legs left white',
     'pachyrhinosaurus': 'a friendly pachyrhinosaurus dinosaur with a bumpy nose and frill, two small leafy trees drawn as outlines only',
@@ -61,7 +61,7 @@ def prompts(key):
     d = os.path.join(F.BOOKS, key)
     pics = []
     for k, what in subjects.items():
-        extra = ', ' + WHOLE if key == 'dinosaurs' else ', the whole vehicle inside the picture with wide white space on every side'
+        extra = ', ' + WHOLE if key == 'dinosaurs' else ', the whole vehicle visible, wheels drawn as white circles with black outlines'
         pics.append({'key': k, 'name': k, 'prompt': F.STYLE.format(what=what, extra=extra)})
     # The run always adds the cover art job; point it at a file that already exists so nothing is drawn for it.
     os.makedirs(os.path.join(d, 'cover_art'), exist_ok=True)

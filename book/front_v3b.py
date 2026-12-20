@@ -1,7 +1,8 @@
+import os
 import cairosvg, io, html
 from PIL import Image, ImageFilter
 from fontTools.ttLib import TTFont
-F=TTFont('/root/.fonts/Fredoka-Bold.ttf'); UPM=F['head'].unitsPerEm; CM=F.getBestCmap(); HM=F['hmtx']
+F=TTFont(os.path.expanduser('~/.fonts/')+'Fredoka-Bold.ttf'); UPM=F['head'].unitsPerEm; CM=F.getBestCmap(); HM=F['hmtx']
 CAP=F['OS/2'].sCapHeight
 def adv(t,ls=0): return sum(HM[CM[ord(c)]][0] for c in t)/UPM + ls*(len(t)-1)
 W,H=2550,3300

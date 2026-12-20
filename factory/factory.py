@@ -42,9 +42,10 @@ LEGACY = {'dinosaurs', 'things-that-go'}  # older books: the run only redraws pa
 LEAD_WEEKS = 3          # start a seasonal book this many weeks before its live_by date
 
 # Picture rules come from skills/kids-coloring-interior-style and skills/coloring-page-checker.
-STYLE = ("Black and white line art for a children's coloring book: {what}. Simple flat kawaii cartoon, "
-         "clean bold black outlines only, every shape left pure white inside, plain pure white background, "
-         "the whole subject centered with a wide white margin on every side, flat vector line drawing{extra}")
+STYLE = ("A cute friendly cartoon {what}, drawn as simple black outline clip art: thick clean black lines, flat 2D, "
+         "no color, no shading, every shape left white inside, isolated on a plain white background, full body visible{extra}")
+# Dec 19: "children's coloring book ... wide white margin" made Qwen draw frames and patterned borders around most
+# pictures, so the style no longer says coloring, page or margin, and isolate() cleans up what still comes back.
 # Dec 18: the old style text ("kids coloring book page ... wheels and legs left white") made Qwen draw wheels on
 # dinosaurs, paper sheets, book mockups and sticker outlines. "wheels" is added to the negative for any picture
 # whose prompt does not ask for wheels (see images()).
@@ -358,7 +359,7 @@ def images(a):
         for attempt in range(3):
             try:
                 _save_result(c.predict(api_name=api, **kw), f)
-                probs = [] if 'cover_art' in f else qc_one(f)
+                probs = [] if 'cover_art' in f else clean_and_check(f)
                 if probs and attempt < 2:
                     # Machine check failed (gray patches, black fills, frames): draw it again, up to 3 tries.
                     print(f'  try {attempt + 1} for {os.path.basename(f)} flagged: {", ".join(probs)}; drawing again', flush=True)
@@ -391,6 +392,78 @@ def finish_images(key, ok, want):
 
 
 # ---------------------------------------------------------------- Inspector
+
+def isolate(src, dst=None, size=1024):
+    import numpy as np, cv2
+    """Keep the main drawing, drop frames, patterned borders and edge clutter. Returns (ok, note)."""
+    g = cv2.imread(src, cv2.IMREAD_GRAYSCALE)
+    g = cv2.resize(g, (size, size), interpolation=cv2.INTER_AREA)
+    ink = (g < 140).astype(np.uint8)
+    H, W = ink.shape
+    # merge strokes of one figure; small gaps only
+    m = cv2.dilate(ink, np.ones((5, 5), np.uint8))
+    n, lab, st, cen = cv2.connectedComponentsWithStats(m, 8)
+    e = int(0.02 * W)
+    keep = []
+    for i in range(1, n):
+        x, y, w, h, a = st[i]
+        if a < 40:
+            continue
+        touches = x <= e or y <= e or x + w >= W - e or y + h >= H - e
+        frame_like = w > 0.70 * W and h > 0.70 * H
+        if touches or frame_like:
+            continue
+        keep.append(i)
+    if not keep:
+        return False, 'nothing left after removing frames'
+    big = max(keep, key=lambda i: st[i][4])
+    bx, by, bw, bh = st[big][:4]
+    # keep parts near the main figure (eggs, ground, leaves), drop far specks
+    pad = int(0.12 * W)
+    sel = [i for i in keep if st[i][0] < bx + bw + pad and st[i][0] + st[i][2] > bx - pad and
+           st[i][1] < by + bh + pad and st[i][1] + st[i][3] > by - pad]
+    def inside(i):
+        x, y, w, h = st[i][:4]
+        return x >= bx and y >= by and x + w <= bx + bw and y + h <= by + bh
+    # parts inside the main figure (eyes, spots) stay; outside it only real objects (eggs, trees), no specks
+    sel = [i for i in sel if inside(i) or st[i][4] >= 0.03 * st[big][4]]
+    mask = np.isin(lab, sel) & (ink > 0)
+    if st[big][4] < 0.35 * sum(st[i][4] for i in sel) and len(sel) > 12:
+        return False, 'drawing broken into many pieces'
+    out = np.full_like(g, 255)
+    out[mask] = g[mask]
+    ys, xs = np.where(mask)
+    x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
+    fw, fh = x1 - x0, y1 - y0
+    if max(fw, fh) < 0.35 * W:
+        note = 'drawing is small after cleanup'
+    else:
+        note = ''
+    # re-center with a white margin
+    s = int(max(fw, fh) * 1.15)
+    canvas = np.full((s, s), 255, np.uint8)
+    ox, oy = (s - fw) // 2, (s - fh) // 2
+    canvas[oy:oy + fh + 1, ox:ox + fw + 1] = out[y0:y1 + 1, x0:x1 + 1]
+    canvas = cv2.resize(canvas, (size, size), interpolation=cv2.INTER_CUBIC)
+    if dst:
+        cv2.imwrite(dst, canvas)
+    return True, note
+
+
+def clean_and_check(f):
+    """Cut away frames, borders and specks (isolate), keep the cleaned picture if it passes, return problems."""
+    import cv2
+    tmp = f + '.clean.png'
+    ok, note = isolate(f, tmp)
+    probs = qc_one(tmp) if ok else []
+    if ok and not note and not probs:
+        cv2.imwrite(f, cv2.imread(tmp, cv2.IMREAD_GRAYSCALE), [cv2.IMWRITE_WEBP_QUALITY, 95])
+        os.remove(tmp)
+        return []
+    if os.path.exists(tmp):
+        os.remove(tmp)
+    return [note] if note else (probs or qc_one(f))
+
 
 def qc_one(path, final=False):
     """Checks a machine can do. Returns a list of problems.

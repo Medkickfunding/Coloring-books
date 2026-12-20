@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "books_per_week": 3,
   "publish_per_week": 2,
   "total_planned": 41,
@@ -68,11 +68,12 @@
     }
   ],
   "behind": [
-    "Dinosaurs"
+    "Dinosaurs",
+    "Things That Go"
   ],
   "next_due": {
-    "date": "2026-12-18",
-    "title": "Things That Go"
+    "date": "2026-12-21",
+    "title": "Ocean Animals"
   },
   "note": "Counts only. Copies sold and money are in the private sireenai-hub book/public/data/sales.json."
 }
