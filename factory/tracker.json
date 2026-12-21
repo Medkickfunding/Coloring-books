@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "stages": [
     "idea",
     "planned",
@@ -73,14 +73,14 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "rejected",
+      "stage": "built",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "Dec 19 run: 13 pages kept after frame cleanup, 9 redraw next run (frames, broken drawings)",
+      "notes": "Redrawn pages are in. Rebuild with factory/redraw.py apply, then Checker",
       "history": [
         {
           "date": "2026-11-30",
@@ -111,6 +111,11 @@
           "date": "2026-12-20",
           "stage": "rejected",
           "by": "checker"
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "built",
+          "by": "artist"
         }
       ],
       "publish_date": "2026-12-16",
