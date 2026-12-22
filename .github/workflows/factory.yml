@@ -1,6 +1,6 @@
 # Book factory: makes the pictures for one book, checks them, builds the
 # interior, cover and listing, and saves the KDP upload package.
-# It runs every morning Monday to Saturday (3 books a week, Mon/Wed/Fri dates; a day's leftover
+# It runs every morning Monday to Saturday and makes up to 2 books a run (one, then the next one that is ready).
 # pictures finish the next morning), or when someone presses "Run workflow".
 # Mode "legacy" rebuilds Dinosaurs and Things That Go from their saved pictures (no token needed).
 # Until the HF_TOKEN secret is added (see factory/README.md) every run just stops
@@ -119,11 +119,32 @@ jobs:
         if: steps.pick.outputs.go == 'yes' && inputs.pictures_only != 'yes'
         run: python3 factory/factory.py package ${{ steps.pick.outputs.key }} --rebuild
 
+      - name: Make a second book if another is ready (Artist, Inspector, Builder)
+        id: second
+        if: steps.pick.outputs.go == 'yes' && inputs.key == '' && inputs.pictures_only != 'yes'
+        continue-on-error: true
+        run: |
+          KEY2=$(python3 factory/factory.py ready) || { echo "No second book is ready."; exit 0; }
+          if [ "$KEY2" = "${{ steps.pick.outputs.key }}" ]; then echo "The first book is not finished yet."; exit 0; fi
+          echo "key=$KEY2" >> "$GITHUB_OUTPUT"
+          echo "Second book: $KEY2"
+          python3 factory/factory.py images "$KEY2" --live
+          if [ "$KEY2" = dinosaurs ] || [ "$KEY2" = things-that-go ]; then
+            if python3 -c "import json,sys; T=json.load(open('factory/tracker.json')); sys.exit(0 if any(b['key']=='$KEY2' and b['stage']=='built' for b in T['books']) else 1)"; then
+              python3 factory/redraw.py apply "$KEY2"
+              python3 factory/factory.py set "$KEY2" packaged --by builder
+            fi
+          else
+            python3 factory/factory.py qc "$KEY2"
+            python3 factory/factory.py package "$KEY2" --rebuild
+          fi
+
       - name: Save pictures and tracker back to the repo
         if: always() && steps.pick.outputs.go == 'yes'
         run: |
           git config user.name "book-factory"
           git config user.email "book-factory@users.noreply.github.com"
+          if [ -n "${{ steps.second.outputs.key }}" ]; then git add "books/${{ steps.second.outputs.key }}" || true; fi
           git add books/${{ steps.pick.outputs.key }} books/dino books/veh factory/tracker.json factory/jarvis_feed.json factory/agents.json factory/mo_feed.json series/series.json series/shelf || true
           git commit -m "Factory run: ${{ steps.pick.outputs.key }}" || echo "Nothing new to save"
           git push || echo "Push skipped"
@@ -136,5 +157,16 @@ jobs:
           path: |
             books/${{ steps.pick.outputs.key }}/out/
             books/${{ steps.pick.outputs.key }}/qc.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Keep the second book's upload package
+        if: always() && steps.second.outputs.key != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: kdp-package-${{ steps.second.outputs.key }}
+          path: |
+            books/${{ steps.second.outputs.key }}/out/
+            books/${{ steps.second.outputs.key }}/qc.json
           if-no-files-found: warn
           retention-days: 30
