@@ -149,16 +149,16 @@ def shelf(bg, this_key, picks=None, top=1990):
     if not others:
         return
     qr = s.get('qr_url', '').strip()
-    cx_fan = 900 if qr else 1060         # keep clear of the barcode box (bottom right)
+    cx_fan = 900 if qr else 1010         # keep clear of the barcode box (bottom right)
     head_cx = cx_fan
     hs = min(76, 1500 / adv(s.get('shelf_heading', ''), 0.01))
     H1 = render(text(s.get('shelf_heading', 'More books in the series'), head_cx, top, hs, '#ffffff',
                      [(PUR, 0.16 * hs)], 0.02))
     bg.alpha_composite(_glow(H1.split()[3], 22, 0.8)); bg.alpha_composite(H1)
-    cw, ch = 470, 608
+    cw, ch = 540, 699
     n = len(others)
-    rots = {1: [0], 2: [-6, 6], 3: [-9, 0, 9]}[n]
-    dx = {1: [0], 2: [-260, 260], 3: [-400, 0, 400]}[n]
+    rots = {1: [0], 2: [8, -8], 3: [11, 0, -11]}[n]     # outward fan
+    dx = {1: [0], 2: [-300, 300], 3: [-470, 0, 470]}[n]
     dy = {1: [0], 2: [30, 30], 3: [50, 0, 50]}[n]
     order = [0, 2, 1] if n == 3 else list(range(n))     # middle card on top
     cards = {}
@@ -194,31 +194,33 @@ def back(book, page_pdfs, out, art_dir):
         bg = Image.new('RGBA', (W, H), tuple(col) + (255,))
     hs = min(150, 2200 / adv(c['headline'], 0.01))
     head = text(c['headline'], W / 2, 290, hs, c.get('head_fill', '#FFE066'), [(PUR, 0.2 * hs), ('#ffffff', 0.1 * hs)], 0.01)
-    n = len(c['blurb']); bw_ = max(adv(l, 0) for l in c['blurb']) * 56 * 1.08 + 160
-    y = 470
-    body = (f'<rect x="{W/2 - bw_/2:.0f}" y="{y - 80}" width="{bw_:.0f}" height="{n * 78 + 56}" rx="44" '
-            f'fill="{NAVY}" fill-opacity="0.9" stroke="#fff" stroke-width="8"/>')
+    # blurb: purple text with a thick white outline and soft glow, no box behind it
+    bs, y = 58, 440
+    body = ''
     for ln in c['blurb']:
-        body += (f'<text x="{W/2}" y="{y}" text-anchor="middle" font-family="Andika" font-weight="bold" '
-                 f'font-size="56" fill="#fff">{html.escape(ln)}</text>')
-        y += 78
-    pills = ''.join(pill(cx, 1700, 640, 130, lab, 60, fill=f, dash=d)
-                    for cx, lab, f, d in zip((520, 1275, 2030), c['features'],
+        body += text(ln, W / 2, y, bs, PUR, [('#ffffff', 0.26 * bs)], 0.0)
+        y += 80
+    B = render(body)
+    bg.alpha_composite(_glow(B.split()[3], 18, 0.9)); bg.alpha_composite(B)
+    # feature pills along the bottom, left of the barcode box
+    pills = ''.join(pill(cx, 2780, 520, 120, lab, 54, fill=f, dash=d)
+                    for cx, lab, f, d in zip((390, 950, 1510), c['features'],
                                              ('#FFC2DA', '#BDE7FF', '#FFE066'), ('#E05A92', '#3A9BD9', '#E0A800')))
     barcode = '<rect x="1830" y="2825" width="690" height="440" rx="24" fill="#fff"/>'
     copy = (f'<rect x="120" y="3120" width="760" height="78" rx="39" fill="#ffffff"/>'
             f'<text x="500" y="3172" text-anchor="middle" font-family="Andika" font-weight="bold" font-size="38" fill="{PUR}">'
             f'Copyright © All rights reserved.</text>')
-    O = render(head + body + pills + barcode + copy)
+    O = render(head + pills + barcode + copy)
     bg.alpha_composite(shadow_from(O.split()[3], 6, 14, 14, 0.3)); bg.alpha_composite(O)
-    tw = 440
-    for i, (p, rot) in enumerate(zip(page_pdfs[:3], (-5, 0, 5))):
+    # sample pages, bigger, fanned outward
+    tw = 560
+    for i, (p, rot) in enumerate(zip(page_pdfs[:3], (6, 0, -6))):
         card = page_thumb(p, tw).rotate(rot, expand=True, resample=Image.BICUBIC)
-        sh = Image.new('RGBA', card.size, (40, 0, 60, 0))
-        sh.putalpha(card.split()[3].filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * .35)))
-        x = int(W / 2 + (i - 1) * 650 - card.width / 2); yy = 1235 - card.height // 2 + (25 if i != 1 else 0)
-        bg.alpha_composite(sh, (x + 12, yy + 20)); bg.alpha_composite(card, (x, yy))
-    shelf(bg, book['key'], c.get('shelf'))
+        a = Image.new('L', (W, H), 0)
+        x = int(W / 2 + (i - 1) * 740 - card.width / 2); yy = 1215 - card.height // 2 + (30 if i != 1 else 0)
+        a.paste(card.split()[3], (x, yy))
+        bg.alpha_composite(shadow_from(a, 8, 18, 16, 0.35)); bg.alpha_composite(card, (x, yy))
+    shelf(bg, book['key'], c.get('shelf'), top=1700)
     bg.convert('RGB').save(out)
 
 
