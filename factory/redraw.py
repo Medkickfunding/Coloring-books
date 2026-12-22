@@ -89,6 +89,8 @@ def apply(key):
         if os.path.exists(fx):
             os.remove(fx)
         done.append(k)
+    with open(os.path.join(REPO, old, 'raw', 'cleaned.txt'), 'w') as fh:
+        fh.write('\n'.join(sorted(subjects)) + '\n')
     print(f'{key}: {len(done)} new pages put in {old}/raw')
     import legacy
     legacy.run(key)

@@ -2,6 +2,8 @@ import sys, os, cv2
 sys.path.insert(0, '/home/claude/book')
 import build_page as b
 from deframe import deframe
+# Pages the factory redrew are already cleaned (factory.isolate); the old frame cutters would cut into them.
+CLEAN = set(open('raw/cleaned.txt').read().split()) if os.path.exists('raw/cleaned.txt') else set()
 from dinolist import D
 from concurrent.futures import ProcessPoolExecutor
 os.makedirs('prep', exist_ok=True); os.makedirs('pages', exist_ok=True)
@@ -13,8 +15,9 @@ def one(i):
     t = f'prep/{k}.png'
     src = f'fixed/{k}.png' if k in FIXED else f'raw/{k}.webp'
     cv2.imwrite(t, cv2.imread(src))
-    deframe(t, t, frac=0.35, pad=34)
-    b.build(t, n, f, f'pages/p{i+1:02d}.pdf', page_no=5 + 2 * i, frame=(k not in NOFRAME))
+    if k not in CLEAN:
+        deframe(t, t, frac=0.35, pad=34)
+    b.build(t, n, f, f'pages/p{i+1:02d}.pdf', page_no=5 + 2 * i, frame=(k not in NOFRAME and k not in CLEAN))
     return k
 
 if __name__ == '__main__':

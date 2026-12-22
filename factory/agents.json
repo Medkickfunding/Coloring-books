@@ -129,10 +129,10 @@
       "schedule": "Mon to Sat 1 PM",
       "verb": "Checking every page of",
       "blocked_by": "",
-      "status": "working",
-      "doing": "Checking every page of Dinosaurs",
-      "book": "dinosaurs",
-      "last_run": "2026-12-20T01:11:15Z"
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": "2026-12-22T17:52:32Z"
     },
     {
       "id": "reviewer",
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-22T17:52:38Z"
+  "updated": "2026-12-22T17:52:32Z"
 }

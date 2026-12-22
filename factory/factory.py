@@ -401,7 +401,7 @@ def isolate(src, dst=None, size=1024):
     ink = (g < 140).astype(np.uint8)
     H, W = ink.shape
     # merge strokes of one figure; small gaps only
-    m = cv2.dilate(ink, np.ones((5, 5), np.uint8))
+    m = cv2.dilate(ink, np.ones((9, 9), np.uint8))
     n, lab, st, cen = cv2.connectedComponentsWithStats(m, 8)
     e = int(0.02 * W)
     keep = []
@@ -410,7 +410,11 @@ def isolate(src, dst=None, size=1024):
         if a < 40:
             continue
         touches = x <= e or y <= e or x + w >= W - e or y + h >= H - e
-        frame_like = w > 0.70 * W and h > 0.70 * H
+        frame_like = False
+        if w > 0.70 * W and h > 0.70 * H:
+            # a frame keeps its ink at the edges of its box; a big drawing has ink in the middle too
+            inner = (lab[y + h // 5:y + h - h // 5, x + w // 5:x + w - w // 5] == i).sum()
+            frame_like = inner < 0.05 * a
         if touches or frame_like:
             continue
         keep.append(i)
@@ -418,6 +422,8 @@ def isolate(src, dst=None, size=1024):
         return False, 'nothing left after removing frames'
     big = max(keep, key=lambda i: st[i][4])
     bx, by, bw, bh = st[big][:4]
+    if max(bw, bh) < 0.40 * W:
+        return False, 'main drawing too small or broken into pieces'
     # keep parts near the main figure (eggs, ground, leaves), drop far specks
     pad = int(0.12 * W)
     sel = [i for i in keep if st[i][0] < bx + bw + pad and st[i][0] + st[i][2] > bx - pad and

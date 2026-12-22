@@ -8,12 +8,6 @@
   "done": 3,
   "waiting_for_upload": [
     {
-      "key": "dinosaurs",
-      "title": "Dinosaurs"
-    }
-  ],
-  "in_progress": [
-    {
       "key": "ocean-animals",
       "title": "Ocean Animals",
       "stage": "planned",
@@ -122,7 +116,7 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "packaged",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -293,9 +287,9 @@
       "schedule": "Mon to Sat 6 AM",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "things-that-go",
-      "last_run": "2026-12-22T17:51:08Z",
-      "current_job": "Things That Go (rejected) and 4 more",
+      "book": "dinosaurs",
+      "last_run": "2026-12-21T20:11:06Z",
+      "current_job": "Dinosaurs (rejected) and 5 more",
       "boss": false
     },
     {
@@ -330,11 +324,11 @@
       "role": "Looks at every page and both covers at full size against Sadik's cleanup rules and sends back anything wonky.",
       "runs": "Book checker routine, daily 1 PM",
       "schedule": "Mon to Sat 1 PM",
-      "status": "working",
-      "doing": "Checking every page of Dinosaurs",
-      "book": "dinosaurs",
-      "last_run": "2026-12-20T01:11:15Z",
-      "current_job": "Dinosaurs (packaged)",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": "2026-12-22T17:52:32Z",
+      "current_job": "idle",
       "boss": false
     },
     {
