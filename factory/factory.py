@@ -446,7 +446,7 @@ def isolate(src, dst=None, size=1024):
     else:
         note = ''
     # re-center with a white margin
-    s = int(max(fw, fh) * 1.15)
+    s = int(max(fw, fh) * 1.3)  # drawing fills about 77%: the page builders treat anything over 85% as a frame
     canvas = np.full((s, s), 255, np.uint8)
     ox, oy = (s - fw) // 2, (s - fh) // 2
     canvas[oy:oy + fh + 1, ox:ox + fw + 1] = out[y0:y1 + 1, x0:x1 + 1]
@@ -465,6 +465,13 @@ def clean_and_check(f):
     if ok and not note and not probs:
         cv2.imwrite(f, cv2.imread(tmp, cv2.IMREAD_GRAYSCALE), [cv2.IMWRITE_WEBP_QUALITY, 95])
         os.remove(tmp)
+        # tell the page builders this picture is already cleaned, so their frame cutters leave it alone
+        lst = os.path.join(os.path.dirname(f), 'cleaned.txt')
+        have = set(open(lst).read().split()) if os.path.exists(lst) else set()
+        key = os.path.basename(f).rsplit('.', 1)[0]
+        if key not in have:
+            with open(lst, 'a') as fh:
+                fh.write(key + '\n')
         return []
     if os.path.exists(tmp):
         os.remove(tmp)

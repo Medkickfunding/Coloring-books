@@ -33,7 +33,9 @@ def _one(args):
     d, i, k, name, fact, frame, label_only = args
     t = f'{d}/prep/{k}.png'
     cv2.imwrite(t, cv2.imread(src_for(d, k)))
-    deframe(t, t, frac=0.6, pad=34)
+    lst = f'{d}/raw/cleaned.txt'  # pictures the factory already cleaned (factory.isolate): skip the frame cutter
+    if not (os.path.exists(lst) and k in open(lst).read().split() and 'fixed' not in src_for(d, k)):
+        deframe(t, t, frac=0.6, pad=34)
     b.build(t, name, '' if label_only else fact, f'{d}/pages/p{i+1:02d}.pdf', page_no=5 + 2 * i, frame=frame)
     return k
 
