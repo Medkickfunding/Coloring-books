@@ -73,14 +73,14 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "pictures",
+      "stage": "packaged",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "All 22 pages in; rebuild failed on a font path, fixed. Next run builds the book",
+      "notes": "Redrawn pages are in. Rebuild with factory/redraw.py apply, then Checker",
       "history": [
         {
           "date": "2026-11-30",
@@ -120,6 +120,16 @@
         {
           "date": "2026-12-22",
           "stage": "pictures",
+          "by": "builder"
+        },
+        {
+          "date": "2026-12-22",
+          "stage": "built",
+          "by": "artist"
+        },
+        {
+          "date": "2026-12-22",
+          "stage": "packaged",
           "by": "builder"
         }
       ],
