@@ -36,7 +36,7 @@ def page(svg_body, out):
 import build_page as b
 
 W, H = 612, 792
-AF = TTFont('/root/.fonts/Anton-Regular.ttf')
+AF = TTFont(os.path.expanduser('~/.fonts/')+'Anton-Regular.ttf')
 UPM, CAP = AF['head'].unitsPerEm, AF['OS/2'].sCapHeight
 CMAP, HMTX = AF.getBestCmap(), AF['hmtx']
 A = 'font-family="Andika"'

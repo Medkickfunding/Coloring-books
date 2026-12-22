@@ -1,18 +1,19 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "goal": 48,
   "books_per_week": 3,
   "live": 2,
   "in_review": 0,
   "uploaded": 0,
-  "done": 3,
-  "waiting_for_upload": [
+  "done": 2,
+  "waiting_for_upload": [],
+  "in_progress": [
     {
       "key": "dinosaurs",
-      "title": "Dinosaurs"
-    }
-  ],
-  "in_progress": [
+      "title": "Dinosaurs",
+      "stage": "pictures",
+      "week": ""
+    },
     {
       "key": "ocean-animals",
       "title": "Ocean Animals",
@@ -38,8 +39,8 @@
       "week": "2026-12-21"
     }
   ],
-  "weeks_left": 15,
-  "finish_by": "2027-04-05",
+  "weeks_left": 16,
+  "finish_by": "2027-04-13",
   "niches": [
     {
       "id": "toddler",
@@ -122,7 +123,7 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "built",
+      "stage": "pictures",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -293,9 +294,9 @@
       "schedule": "Mon to Sat 6 AM",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "things-that-go",
+      "book": "dinosaurs",
       "last_run": "2026-12-21T20:11:06Z",
-      "current_job": "Things That Go (rejected) and 4 more",
+      "current_job": "Dinosaurs (pictures) and 5 more",
       "boss": false
     },
     {
@@ -304,11 +305,11 @@
       "role": "Machine check of every picture: empty, too dark, gray shading, frames.",
       "runs": "GitHub, right after Artist",
       "schedule": "Mon to Sat 6 AM",
-      "status": "idle",
-      "doing": "Nothing to do right now",
-      "book": "",
+      "status": "working",
+      "doing": "Checking pictures for Dinosaurs",
+      "book": "dinosaurs",
       "last_run": "",
-      "current_job": "idle",
+      "current_job": "Dinosaurs (pictures)",
       "boss": false
     },
     {
@@ -317,11 +318,11 @@
       "role": "Front and back cover, interior with blank pages, interior without blank pages, page sheets, listing.",
       "runs": "GitHub, right after Inspector",
       "schedule": "Mon to Sat 6 AM",
-      "status": "working",
-      "doing": "Building Dinosaurs",
-      "book": "dinosaurs",
-      "last_run": "",
-      "current_job": "Dinosaurs (built)",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": "2026-12-22T17:49:45Z",
+      "current_job": "idle",
       "boss": false
     },
     {

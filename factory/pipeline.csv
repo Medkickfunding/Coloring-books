@@ -1,9 +1,9 @@
 No,Publish date,Day,Plan,Book,Key,Series,Ages,Season,Price,Stage,Pictures (of 50),Checker,Reviewer,Drive folder,Paperback,Kindle,ASIN,Amazon link,Next step
 1,,,,Baby Animals,baby-animals,Toddler first coloring,3-5,,$9.99,Live on Amazon,,Made before the checker,Made before the reviewer,,Live,In review,B0HTTR69YD,https://www.amazon.com/dp/B0HTTR69YD,Tally tracks sales daily
 2,,,,Color & Say!,color-and-say,Toddler first coloring,2-5,,$9.99,Live on Amazon,,Made before the checker,Made before the reviewer,,Live,Live,B0HV12919L,https://www.amazon.com/dp/B0HV12919L,Tally tracks sales daily
-3,2026-12-16,Wed,Publish,Dinosaurs,dinosaurs,"Dinosaurs, trucks and space",4-7,,$9.99,Sent back for redraw,50,,,,Not yet,Not planned,,,"Behind its date. Dec 19 run: 13 pages kept after frame cleanup, 9 redraw next run (frames, broken drawings)"
+3,2026-12-16,Wed,Publish,Dinosaurs,dinosaurs,"Dinosaurs, trucks and space",4-7,,$9.99,Drawing pictures,50,,,,Not yet,Not planned,,,"Behind its date. All 22 pages in; rebuild failed on a font path, fixed. Next run builds the book"
 4,2026-12-18,Fri,Publish,Things That Go,things-that-go,"Dinosaurs, trucks and space",4-7,,$9.99,Sent back for redraw,50,,,,Not yet,Not planned,,,Behind its date. 12 pages to redraw (Dec 14 recheck); next factory run draws them
-5,2026-12-21,Mon,Publish,Ocean Animals,ocean-animals,Cute animals,4-8,,$9.99,Pages written,0,,,,Not yet,Not planned,,,Waiting for the Hugging Face token on GitHub
+5,2026-12-21,Mon,Publish,Ocean Animals,ocean-animals,Cute animals,4-8,,$9.99,Pages written,0,,,,Not yet,Not planned,,,Behind its date. Waiting for the Hugging Face token on GitHub
 6,2026-12-23,Wed,Standby,Unicorns,unicorns,"Unicorns, mermaids and magic",4-8,,$9.99,Pages written,0,,,,Not yet,Not planned,,,"Standby: build and check, then keep it to publish in a week with no new book. Standby book; drawn after the two Valentine books so they make Jan 3"
 7,2026-12-25,Fri,Publish,Love Bugs Valentine,valentine-animals,Cute animals,4-8,valentine,$9.99,Pages written,0,,,,Not yet,Not planned,,,Waiting for the Hugging Face token on GitHub
 8,2026-12-28,Mon,Publish,Valentine Sweethearts,valentine-magic,"Unicorns, mermaids and magic",4-8,valentine,$9.99,Pages written,0,,,,Not yet,Not planned,,,Waiting for the Hugging Face token on GitHub
