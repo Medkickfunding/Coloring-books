@@ -82,7 +82,7 @@
       "blocked_by": "Waiting for the Hugging Face token on GitHub",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "things-that-go",
+      "book": "dinosaurs",
       "last_run": "2026-12-22T17:51:08Z"
     },
     {
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-22T17:52:32Z"
+  "updated": "2026-12-22T17:54:07Z"
 }
