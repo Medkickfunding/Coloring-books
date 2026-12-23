@@ -1,0 +1,12 @@
+ambulance
+canoe
+combine
+firetruck
+hotairballoon
+monstertruck
+motorcycle
+subway
+taxi
+towtruck
+train
+trolley

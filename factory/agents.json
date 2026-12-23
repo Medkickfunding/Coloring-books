@@ -82,8 +82,8 @@
       "blocked_by": "Waiting for the Hugging Face token on GitHub",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "dinosaurs",
-      "last_run": "2026-12-22T17:51:08Z"
+      "book": "ocean-animals",
+      "last_run": "2026-12-23T17:51:47Z"
     },
     {
       "id": "inspector",
@@ -116,7 +116,7 @@
       "status": "idle",
       "doing": "Nothing to do right now",
       "book": "",
-      "last_run": "2026-12-22T17:52:38Z"
+      "last_run": "2026-12-23T17:53:25Z"
     },
     {
       "id": "checker",
@@ -129,9 +129,9 @@
       "schedule": "Mon to Sat 1 PM",
       "verb": "Checking every page of",
       "blocked_by": "",
-      "status": "idle",
-      "doing": "Nothing to do right now",
-      "book": "",
+      "status": "working",
+      "doing": "Checking every page of Dinosaurs and 1 more",
+      "book": "dinosaurs",
       "last_run": "2026-12-22T17:52:32Z"
     },
     {
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-22T17:54:07Z"
+  "updated": "2026-12-23T17:53:25Z"
 }
