@@ -1,48 +1,9 @@
 {
-  "date": "2026-12-22",
-  "missing": [
-    "dolphin",
-    "clownfish",
-    "jellyfish",
-    "crab",
-    "shark",
-    "orca",
-    "seal",
-    "seaotter",
-    "walrus",
-    "penguin",
-    "puffin",
-    "pufferfish",
-    "lobster",
-    "shrimp",
-    "squid",
-    "urchin",
-    "hermitcrab",
-    "coral",
-    "swordfish",
-    "angelfish",
-    "humpback",
-    "sealion",
-    "beluga",
-    "hammerhead",
-    "whaleshark",
-    "anglerfish",
-    "seaslug",
-    "mantaray",
-    "flyingfish",
-    "eel",
-    "parrotfish",
-    "pelican",
-    "seagull",
-    "anemone",
-    "krill",
-    "sanddollar",
-    "seacucumber",
-    "albatross",
-    "horseshoecrab",
-    "mantisshrimp",
-    "seadragon",
-    "tuna"
-  ],
-  "flagged": {}
+  "date": "2026-12-24",
+  "missing": [],
+  "flagged": {
+    "orca": [
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ]
+  }
 }

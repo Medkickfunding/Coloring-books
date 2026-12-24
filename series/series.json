@@ -31,6 +31,13 @@
       "ages": "4-7",
       "cover": "shelf/things-that-go.jpg",
       "amazon_url": ""
+    },
+    {
+      "key": "ocean-animals",
+      "title": "Ocean Animals",
+      "ages": "4-8",
+      "cover": "shelf/ocean-animals.jpg",
+      "amazon_url": ""
     }
   ]
 }

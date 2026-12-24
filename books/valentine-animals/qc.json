@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-24",
+  "missing": [
+    "horse",
+    "chick",
+    "squirrel",
+    "deer",
+    "dog",
+    "cat",
+    "hamster",
+    "llama",
+    "tiger",
+    "zebra",
+    "hippo",
+    "dinosaur",
+    "caterpillar",
+    "snail",
+    "parrot",
+    "puppies"
+  ],
+  "flagged": {
+    "puppy": [
+      "too much black (40%)",
+      "frame or border",
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "otter": [
+      "too much black (30%)",
+      "large solid black area (wheel, leg, tree or window filled in?)"
+    ],
+    "turtle": [
+      "cut off in a straight line at the bottom"
+    ],
+    "seal": [
+      "almost empty"
+    ]
+  }
+}

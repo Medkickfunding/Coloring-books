@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stages": [
     "idea",
     "planned",
@@ -186,7 +186,7 @@
       "title": "Ocean Animals",
       "niche": "animals",
       "ages": "4-8",
-      "stage": "planned",
+      "stage": "packaged",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -201,10 +201,21 @@
           "date": "2026-12-04",
           "stage": "planned",
           "by": "planner"
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "pictures",
+          "by": "artist"
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "packaged",
+          "by": "packer"
         }
       ],
       "publish_date": "2026-12-21",
-      "kind": "coloring"
+      "kind": "coloring",
+      "cover_thumb": "series/shelf/ocean-animals.jpg"
     },
     {
       "key": "unicorns",
