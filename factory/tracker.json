@@ -73,7 +73,7 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "reviewed",
+      "stage": "awaiting_approval",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -141,11 +141,23 @@
           "date": "2026-12-25",
           "stage": "reviewed",
           "by": "reviewer"
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "saved",
+          "by": "saver"
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "awaiting_approval",
+          "by": "saver"
         }
       ],
       "publish_date": "2026-12-16",
       "cover_thumb": "series/shelf/dinosaurs.jpg",
-      "kind": "coloring"
+      "kind": "coloring",
+      "drive_url": "https://drive.google.com/drive/folders/1KmtPhw9s25iFP5oIOb6NgiqU_ADL63JU",
+      "pdf_url": "https://drive.google.com/file/d/19s4TTryjtoOeyZOLN9RCPuRAeI2o62i-/view"
     },
     {
       "key": "things-that-go",

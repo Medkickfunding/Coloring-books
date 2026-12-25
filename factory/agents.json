@@ -14,9 +14,9 @@
       "schedule": "Mo's hourly check",
       "verb": "",
       "blocked_by": "",
-      "status": "idle",
-      "doing": "Watching the chain; nothing waits for you",
-      "book": "",
+      "status": "needs_you",
+      "doing": "Dinosaurs is ready for you to upload",
+      "book": "dinosaurs",
       "last_run": ""
     },
     {
@@ -162,10 +162,10 @@
       "schedule": "Mon to Sat 3 PM",
       "verb": "Saving to Drive",
       "blocked_by": "",
-      "status": "working",
-      "doing": "Saving to Drive Dinosaurs",
-      "book": "dinosaurs",
-      "last_run": ""
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": "2026-12-25T00:17:07Z"
     },
     {
       "id": "tally",
@@ -199,5 +199,5 @@
       "last_run": ""
     }
   ],
-  "updated": "2026-12-25T00:15:51Z"
+  "updated": "2026-12-25T00:17:07Z"
 }

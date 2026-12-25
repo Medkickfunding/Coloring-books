@@ -1,6 +1,14 @@
 {
   "updated": "2026-12-25",
-  "waiting_for_your_yes": [],
+  "waiting_for_your_yes": [
+    {
+      "key": "dinosaurs",
+      "title": "Dinosaurs",
+      "drive_url": "https://drive.google.com/drive/folders/1KmtPhw9s25iFP5oIOb6NgiqU_ADL63JU",
+      "pdf_url": "https://drive.google.com/file/d/19s4TTryjtoOeyZOLN9RCPuRAeI2o62i-/view",
+      "since": "2026-12-25"
+    }
+  ],
   "strategy_day": "",
   "strategy_today": "",
   "message_hint": "If waiting_for_your_yes is not empty, WhatsApp Sadik once per book: title, the drive_url of its folder, that it is ready for him to look over and upload to KDP, and the checklist factory/KDP_UPLOAD.md. He tells the book-ai-projects chat \"uploaded <title>\" when done."
