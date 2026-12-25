@@ -1,4 +1,3 @@
-bluewhale
 manatee
 narwhal
 octopus
@@ -10,7 +9,6 @@ dolphin
 clownfish
 jellyfish
 crab
-seal
 seaotter
 walrus
 penguin
@@ -23,7 +21,6 @@ urchin
 hermitcrab
 coral
 swordfish
-angelfish
 humpback
 beluga
 hammerhead
@@ -35,12 +32,10 @@ flyingfish
 eel
 parrotfish
 pelican
-seagull
 anemone
 krill
 sanddollar
 seacucumber
-albatross
 horseshoecrab
 mantisshrimp
 seadragon

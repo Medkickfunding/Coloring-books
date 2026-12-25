@@ -1,25 +1,12 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "goal": 48,
   "books_per_week": 3,
   "live": 2,
   "in_review": 0,
   "uploaded": 0,
-  "done": 5,
-  "waiting_for_upload": [
-    {
-      "key": "dinosaurs",
-      "title": "Dinosaurs"
-    },
-    {
-      "key": "things-that-go",
-      "title": "Things That Go"
-    },
-    {
-      "key": "ocean-animals",
-      "title": "Ocean Animals"
-    }
-  ],
+  "done": 3,
+  "waiting_for_upload": [],
   "in_progress": [
     {
       "key": "unicorns",
@@ -41,7 +28,7 @@
     }
   ],
   "weeks_left": 15,
-  "finish_by": "2027-04-08",
+  "finish_by": "2027-04-09",
   "niches": [
     {
       "id": "toddler",
@@ -124,7 +111,7 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "packaged",
+      "stage": "reviewed",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -143,7 +130,7 @@
       "title": "Things That Go",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "packaged",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -162,7 +149,7 @@
       "title": "Ocean Animals",
       "niche": "animals",
       "ages": "4-8",
-      "stage": "packaged",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -295,9 +282,9 @@
       "schedule": "Mon to Sat 6 AM",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "valentine-animals",
+      "book": "things-that-go",
       "last_run": "2026-12-24T18:02:10Z",
-      "current_job": "Love Bugs Valentine (planned) and 2 more",
+      "current_job": "Things That Go (rejected) and 4 more",
       "boss": false
     },
     {
@@ -332,11 +319,11 @@
       "role": "Looks at every page and both covers at full size against Sadik's cleanup rules and sends back anything wonky.",
       "runs": "Book checker routine, daily 1 PM",
       "schedule": "Mon to Sat 1 PM",
-      "status": "working",
-      "doing": "Checking every page of Dinosaurs and 2 more",
-      "book": "dinosaurs",
-      "last_run": "2026-12-22T17:52:32Z",
-      "current_job": "Dinosaurs (packaged) and 2 more",
+      "status": "idle",
+      "doing": "Nothing to do right now",
+      "book": "",
+      "last_run": "2026-12-25T00:15:51Z",
+      "current_job": "idle",
       "boss": false
     },
     {
@@ -348,7 +335,7 @@
       "status": "idle",
       "doing": "Nothing to do right now",
       "book": "",
-      "last_run": "",
+      "last_run": "2026-12-25T00:15:51Z",
       "current_job": "idle",
       "boss": false
     },
@@ -358,11 +345,11 @@
       "role": "After the Reviewer passes a book, makes its Drive folder (AI business > Books > name) and puts every file in it.",
       "runs": "Book reviewer routine",
       "schedule": "Mon to Sat 3 PM",
-      "status": "idle",
-      "doing": "Nothing to do right now",
-      "book": "",
+      "status": "working",
+      "doing": "Saving to Drive Dinosaurs",
+      "book": "dinosaurs",
       "last_run": "",
-      "current_job": "idle",
+      "current_job": "Dinosaurs (reviewed)",
       "boss": false
     },
     {

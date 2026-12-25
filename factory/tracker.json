@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stages": [
     "idea",
     "planned",
@@ -73,14 +73,14 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "packaged",
+      "stage": "reviewed",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "Redrawn pages are in. Rebuild with factory/redraw.py apply, then Checker",
+      "notes": "Checked Dec 25 page by page; page 19 Dilophosaurus looks off, can be redrawn on request",
       "history": [
         {
           "date": "2026-11-30",
@@ -136,6 +136,11 @@
           "date": "2026-12-23",
           "stage": "packaged",
           "by": "builder"
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "reviewed",
+          "by": "reviewer"
         }
       ],
       "publish_date": "2026-12-16",
@@ -147,14 +152,14 @@
       "title": "Things That Go",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "packaged",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "Redrawn pages are in. Rebuild with factory/redraw.py apply, then Checker",
+      "notes": "redo: motorcycle, subway, trolley, towtruck, canoe (blob, blank, frame only, odd shapes)",
       "history": [
         {
           "date": "2026-11-30",
@@ -175,6 +180,11 @@
           "date": "2026-12-23",
           "stage": "packaged",
           "by": "builder"
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "rejected",
+          "by": "checker"
         }
       ],
       "publish_date": "2026-12-18",
@@ -186,7 +196,7 @@
       "title": "Ocean Animals",
       "niche": "animals",
       "ages": "4-8",
-      "stage": "packaged",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -195,7 +205,7 @@
       "planned_week": "2026-12-07",
       "season": "",
       "live_by": "",
-      "notes": "",
+      "notes": "redo: seal, albatross (broken), bluewhale, sealion, seagull, angelfish (frames)",
       "history": [
         {
           "date": "2026-12-04",
@@ -211,6 +221,11 @@
           "date": "2026-12-24",
           "stage": "packaged",
           "by": "packer"
+        },
+        {
+          "date": "2026-12-25",
+          "stage": "rejected",
+          "by": "checker"
         }
       ],
       "publish_date": "2026-12-21",
