@@ -1,2 +1,4 @@
 hotairballoon
 monstertruck
+motorcycle
+canoe

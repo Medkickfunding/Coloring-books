@@ -5,8 +5,13 @@
   "live": 2,
   "in_review": 0,
   "uploaded": 0,
-  "done": 2,
-  "waiting_for_upload": [],
+  "done": 3,
+  "waiting_for_upload": [
+    {
+      "key": "dinosaurs",
+      "title": "Dinosaurs"
+    }
+  ],
   "in_progress": [
     {
       "key": "unicorns",
@@ -27,8 +32,8 @@
       "week": "2026-12-21"
     }
   ],
-  "weeks_left": 16,
-  "finish_by": "2027-04-17",
+  "weeks_left": 15,
+  "finish_by": "2027-04-10",
   "niches": [
     {
       "id": "toddler",
@@ -111,14 +116,14 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "rejected",
+      "stage": "packaged",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "publish_date": "2026-12-16",
+      "publish_date": "2026-12-30",
       "live_by": "",
       "drive_url": "https://drive.google.com/drive/folders/1KmtPhw9s25iFP5oIOb6NgiqU_ADL63JU",
       "pdf_url": "https://drive.google.com/file/d/19s4TTryjtoOeyZOLN9RCPuRAeI2o62i-/view",
@@ -137,7 +142,7 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "publish_date": "2026-12-18",
+      "publish_date": "2027-01-01",
       "live_by": "",
       "drive_url": "",
       "pdf_url": "",
@@ -156,7 +161,7 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "2026-12-07",
-      "publish_date": "2026-12-21",
+      "publish_date": "2027-01-04",
       "live_by": "",
       "drive_url": "",
       "pdf_url": "",
@@ -175,7 +180,7 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "2026-12-07",
-      "publish_date": "2026-12-30",
+      "publish_date": "2027-01-06",
       "live_by": "",
       "drive_url": "",
       "pdf_url": "",
@@ -194,7 +199,7 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "2026-12-21",
-      "publish_date": "2026-12-25",
+      "publish_date": "2027-01-08",
       "live_by": "2027-01-20",
       "drive_url": "",
       "pdf_url": "",
@@ -213,7 +218,7 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "2026-12-21",
-      "publish_date": "2026-12-28",
+      "publish_date": "2027-01-11",
       "live_by": "2027-01-20",
       "drive_url": "",
       "pdf_url": "",
@@ -268,10 +273,10 @@
       "runs": "Book planner routine",
       "schedule": "Sun, Tue, Thu 4 PM",
       "status": "working",
-      "doing": "Writing pages for Love Bugs Valentine and 2 more",
-      "book": "valentine-animals",
+      "doing": "Writing pages for Unicorns and 2 more",
+      "book": "unicorns",
       "last_run": "",
-      "current_job": "Love Bugs Valentine (planned) and 2 more",
+      "current_job": "Unicorns (planned) and 2 more",
       "boss": false
     },
     {
@@ -282,9 +287,9 @@
       "schedule": "Mon to Sat 6 AM",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "dinosaurs",
-      "last_run": "2026-12-24T18:02:10Z",
-      "current_job": "Dinosaurs (rejected) and 5 more",
+      "book": "things-that-go",
+      "last_run": "2026-12-26T17:00:11Z",
+      "current_job": "Things That Go (rejected) and 4 more",
       "boss": false
     },
     {
@@ -309,7 +314,7 @@
       "status": "idle",
       "doing": "Nothing to do right now",
       "book": "",
-      "last_run": "2026-12-23T17:53:25Z",
+      "last_run": "2026-12-26T17:01:04Z",
       "current_job": "idle",
       "boss": false
     },
@@ -319,11 +324,11 @@
       "role": "Looks at every page and both covers at full size against Sadik's cleanup rules and sends back anything wonky.",
       "runs": "Book checker routine, daily 1 PM",
       "schedule": "Mon to Sat 1 PM",
-      "status": "idle",
-      "doing": "Nothing to do right now",
-      "book": "",
+      "status": "working",
+      "doing": "Checking every page of Dinosaurs",
+      "book": "dinosaurs",
       "last_run": "2026-12-25T00:15:51Z",
-      "current_job": "idle",
+      "current_job": "Dinosaurs (packaged)",
       "boss": false
     },
     {
@@ -381,7 +386,7 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-30",
       "day": "Wed",
       "key": "dinosaurs",
       "title": "Dinosaurs",
@@ -389,11 +394,13 @@
       "niche_name": "Dinosaurs, trucks and space",
       "season": "",
       "live_by": "",
-      "stage": "built",
-      "plan": "publish"
+      "stage": "rejected",
+      "plan": "publish",
+      "build": "2026-12-26",
+      "review": "2026-12-29"
     },
     {
-      "date": "2026-12-18",
+      "date": "2027-01-01",
       "day": "Fri",
       "key": "things-that-go",
       "title": "Things That Go",
@@ -401,11 +408,13 @@
       "niche_name": "Dinosaurs, trucks and space",
       "season": "",
       "live_by": "",
-      "stage": "built",
-      "plan": "publish"
+      "stage": "rejected",
+      "plan": "publish",
+      "build": "2026-12-26",
+      "review": "2026-12-31"
     },
     {
-      "date": "2026-12-21",
+      "date": "2027-01-04",
       "day": "Mon",
       "key": "ocean-animals",
       "title": "Ocean Animals",
@@ -413,11 +422,13 @@
       "niche_name": "Cute animals",
       "season": "",
       "live_by": "",
-      "stage": "planned",
-      "plan": "publish"
+      "stage": "rejected",
+      "plan": "publish",
+      "build": "2026-12-31",
+      "review": "2027-01-03"
     },
     {
-      "date": "2026-12-23",
+      "date": "2027-01-06",
       "day": "Wed",
       "key": "unicorns",
       "title": "Unicorns",
@@ -426,10 +437,12 @@
       "season": "",
       "live_by": "",
       "stage": "planned",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-01-02",
+      "review": "2027-01-05"
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-01-08",
       "day": "Fri",
       "key": "valentine-animals",
       "title": "Love Bugs Valentine",
@@ -437,11 +450,13 @@
       "niche_name": "Cute animals",
       "season": "valentine",
       "live_by": "2027-01-20",
-      "stage": "idea",
-      "plan": "publish"
+      "stage": "planned",
+      "plan": "publish",
+      "build": "2027-01-04",
+      "review": "2027-01-07"
     },
     {
-      "date": "2026-12-28",
+      "date": "2027-01-11",
       "day": "Mon",
       "key": "valentine-magic",
       "title": "Valentine Sweethearts",
@@ -449,72 +464,14 @@
       "niche_name": "Unicorns, mermaids and magic",
       "season": "valentine",
       "live_by": "2027-01-20",
-      "stage": "idea",
-      "plan": "publish"
+      "stage": "planned",
+      "plan": "publish",
+      "build": "2027-01-07",
+      "review": "2027-01-10"
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-13",
       "day": "Wed",
-      "key": "farm-friends",
-      "title": "Farm Friends",
-      "niche": "toddler",
-      "niche_name": "Toddler first coloring",
-      "season": "",
-      "live_by": "",
-      "stage": "idea",
-      "plan": "publish"
-    },
-    {
-      "date": "2027-01-01",
-      "day": "Fri",
-      "key": "capybara",
-      "title": "Capybara and Friends",
-      "niche": "animals",
-      "niche_name": "Cute animals",
-      "season": "",
-      "live_by": "",
-      "stage": "idea",
-      "plan": "standby"
-    },
-    {
-      "date": "2027-01-04",
-      "day": "Mon",
-      "key": "construction-trucks",
-      "title": "Construction Trucks",
-      "niche": "dinos-trucks",
-      "niche_name": "Dinosaurs, trucks and space",
-      "season": "",
-      "live_by": "",
-      "stage": "idea",
-      "plan": "publish"
-    },
-    {
-      "date": "2027-01-06",
-      "day": "Wed",
-      "key": "mermaids",
-      "title": "Mermaids",
-      "niche": "magic",
-      "niche_name": "Unicorns, mermaids and magic",
-      "season": "",
-      "live_by": "",
-      "stage": "idea",
-      "plan": "publish"
-    },
-    {
-      "date": "2027-01-08",
-      "day": "Fri",
-      "key": "first-foods",
-      "title": "Yummy First Foods",
-      "niche": "toddler",
-      "niche_name": "Toddler first coloring",
-      "season": "",
-      "live_by": "",
-      "stage": "idea",
-      "plan": "standby"
-    },
-    {
-      "date": "2027-01-11",
-      "day": "Mon",
       "key": "easter-toddler",
       "title": "Easter Basket",
       "niche": "toddler",
@@ -522,11 +479,55 @@
       "season": "easter",
       "live_by": "2027-02-20",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-01-09",
+      "review": "2027-01-12"
     },
     {
-      "date": "2027-01-13",
+      "date": "2027-01-15",
+      "day": "Fri",
+      "key": "farm-friends",
+      "title": "Farm Friends",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea",
+      "plan": "standby",
+      "build": "2027-01-11",
+      "review": "2027-01-14"
+    },
+    {
+      "date": "2027-01-18",
+      "day": "Mon",
+      "key": "capybara",
+      "title": "Capybara and Friends",
+      "niche": "animals",
+      "niche_name": "Cute animals",
+      "season": "",
+      "live_by": "",
+      "stage": "idea",
+      "plan": "publish",
+      "build": "2027-01-14",
+      "review": "2027-01-17"
+    },
+    {
+      "date": "2027-01-20",
       "day": "Wed",
+      "key": "construction-trucks",
+      "title": "Construction Trucks",
+      "niche": "dinos-trucks",
+      "niche_name": "Dinosaurs, trucks and space",
+      "season": "",
+      "live_by": "",
+      "stage": "idea",
+      "plan": "standby",
+      "build": "2027-01-16",
+      "review": "2027-01-19"
+    },
+    {
+      "date": "2027-01-22",
+      "day": "Fri",
       "key": "easter-magic",
       "title": "Easter Bunnies",
       "niche": "magic",
@@ -534,11 +535,13 @@
       "season": "easter",
       "live_by": "2027-02-20",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-01-18",
+      "review": "2027-01-21"
     },
     {
-      "date": "2027-01-15",
-      "day": "Fri",
+      "date": "2027-01-25",
+      "day": "Mon",
       "key": "cats-dogs",
       "title": "Cats and Dogs",
       "niche": "animals",
@@ -546,11 +549,13 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "publish",
+      "build": "2027-01-21",
+      "review": "2027-01-24"
     },
     {
-      "date": "2027-01-18",
-      "day": "Mon",
+      "date": "2027-01-27",
+      "day": "Wed",
       "key": "space",
       "title": "Outer Space",
       "niche": "dinos-trucks",
@@ -558,10 +563,40 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-01-23",
+      "review": "2027-01-26"
     },
     {
-      "date": "2027-01-20",
+      "date": "2027-01-29",
+      "day": "Fri",
+      "key": "mermaids",
+      "title": "Mermaids",
+      "niche": "magic",
+      "niche_name": "Unicorns, mermaids and magic",
+      "season": "",
+      "live_by": "",
+      "stage": "idea",
+      "plan": "standby",
+      "build": "2027-01-25",
+      "review": "2027-01-28"
+    },
+    {
+      "date": "2027-02-01",
+      "day": "Mon",
+      "key": "first-foods",
+      "title": "Yummy First Foods",
+      "niche": "toddler",
+      "niche_name": "Toddler first coloring",
+      "season": "",
+      "live_by": "",
+      "stage": "idea",
+      "plan": "publish",
+      "build": "2027-01-28",
+      "review": "2027-01-31"
+    },
+    {
+      "date": "2027-02-03",
       "day": "Wed",
       "key": "jungle",
       "title": "Jungle Animals",
@@ -570,10 +605,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-01-30",
+      "review": "2027-02-02"
     },
     {
-      "date": "2027-01-22",
+      "date": "2027-02-05",
       "day": "Fri",
       "key": "silly-dinosaurs",
       "title": "Silly Dinosaurs",
@@ -582,10 +619,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-02-01",
+      "review": "2027-02-04"
     },
     {
-      "date": "2027-01-25",
+      "date": "2027-02-08",
       "day": "Mon",
       "key": "princesses",
       "title": "Princesses",
@@ -594,10 +633,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-04",
+      "review": "2027-02-07"
     },
     {
-      "date": "2027-01-27",
+      "date": "2027-02-10",
       "day": "Wed",
       "key": "my-house",
       "title": "Things in My House",
@@ -606,10 +647,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-06",
+      "review": "2027-02-09"
     },
     {
-      "date": "2027-01-29",
+      "date": "2027-02-12",
       "day": "Fri",
       "key": "axolotl",
       "title": "Axolotls",
@@ -618,10 +661,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-02-08",
+      "review": "2027-02-11"
     },
     {
-      "date": "2027-02-01",
+      "date": "2027-02-15",
       "day": "Mon",
       "key": "robots",
       "title": "Robots",
@@ -630,10 +675,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-11",
+      "review": "2027-02-14"
     },
     {
-      "date": "2027-02-03",
+      "date": "2027-02-17",
       "day": "Wed",
       "key": "fairies",
       "title": "Fairies",
@@ -642,10 +689,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-13",
+      "review": "2027-02-16"
     },
     {
-      "date": "2027-02-05",
+      "date": "2027-02-19",
       "day": "Fri",
       "key": "abc-animals",
       "title": "ABC Animals",
@@ -654,10 +703,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-02-15",
+      "review": "2027-02-18"
     },
     {
-      "date": "2027-02-08",
+      "date": "2027-02-22",
       "day": "Mon",
       "key": "woodland",
       "title": "Woodland Animals",
@@ -666,10 +717,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-18",
+      "review": "2027-02-21"
     },
     {
-      "date": "2027-02-10",
+      "date": "2027-02-24",
       "day": "Wed",
       "key": "trains",
       "title": "Trains",
@@ -678,10 +731,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-20",
+      "review": "2027-02-23"
     },
     {
-      "date": "2027-02-12",
+      "date": "2027-02-26",
       "day": "Fri",
       "key": "sweets",
       "title": "Cute Sweets and Treats",
@@ -690,10 +745,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-02-22",
+      "review": "2027-02-25"
     },
     {
-      "date": "2027-02-15",
+      "date": "2027-03-01",
       "day": "Mon",
       "key": "count-123",
       "title": "Count to 20",
@@ -702,10 +759,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-25",
+      "review": "2027-02-28"
     },
     {
-      "date": "2027-02-17",
+      "date": "2027-03-03",
       "day": "Wed",
       "key": "bugs",
       "title": "Bugs and Butterflies",
@@ -714,10 +773,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-02-27",
+      "review": "2027-03-02"
     },
     {
-      "date": "2027-02-19",
+      "date": "2027-03-05",
       "day": "Fri",
       "key": "sharks",
       "title": "Sharks",
@@ -726,10 +787,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-03-01",
+      "review": "2027-03-04"
     },
     {
-      "date": "2027-02-22",
+      "date": "2027-03-08",
       "day": "Mon",
       "key": "baby-dragons",
       "title": "Baby Dragons",
@@ -738,10 +801,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-03-04",
+      "review": "2027-03-07"
     },
     {
-      "date": "2027-02-24",
+      "date": "2027-03-10",
       "day": "Wed",
       "key": "shapes-colors",
       "title": "Shapes and Colors",
@@ -750,10 +815,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-03-06",
+      "review": "2027-03-09"
     },
     {
-      "date": "2027-02-26",
+      "date": "2027-03-12",
       "day": "Fri",
       "key": "birds",
       "title": "Birds",
@@ -762,10 +829,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-03-08",
+      "review": "2027-03-11"
     },
     {
-      "date": "2027-03-01",
+      "date": "2027-03-15",
       "day": "Mon",
       "key": "rescue",
       "title": "Fire Trucks and Rescue Heroes",
@@ -774,10 +843,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-03-11",
+      "review": "2027-03-14"
     },
     {
-      "date": "2027-03-03",
+      "date": "2027-03-17",
       "day": "Wed",
       "key": "magic-pets",
       "title": "Magical Pets",
@@ -786,10 +857,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-03-13",
+      "review": "2027-03-16"
     },
     {
-      "date": "2027-03-05",
+      "date": "2027-03-19",
       "day": "Fri",
       "key": "bedtime",
       "title": "Bedtime Snuggles",
@@ -798,10 +871,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-03-15",
+      "review": "2027-03-18"
     },
     {
-      "date": "2027-03-08",
+      "date": "2027-03-22",
       "day": "Mon",
       "key": "arctic",
       "title": "Polar Animals",
@@ -810,10 +885,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-03-18",
+      "review": "2027-03-21"
     },
     {
-      "date": "2027-03-10",
+      "date": "2027-03-24",
       "day": "Wed",
       "key": "monster-trucks",
       "title": "Monster Trucks",
@@ -822,10 +899,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-03-20",
+      "review": "2027-03-23"
     },
     {
-      "date": "2027-03-12",
+      "date": "2027-03-26",
       "day": "Fri",
       "key": "rainbows",
       "title": "Rainbows and Sunshine",
@@ -834,10 +913,12 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "standby"
+      "plan": "standby",
+      "build": "2027-03-22",
+      "review": "2027-03-25"
     },
     {
-      "date": "2027-03-15",
+      "date": "2027-03-29",
       "day": "Mon",
       "key": "sloths",
       "title": "Sloths and Slow Friends",
@@ -846,7 +927,9 @@
       "season": "",
       "live_by": "",
       "stage": "idea",
-      "plan": "publish"
+      "plan": "publish",
+      "build": "2027-03-25",
+      "review": "2027-03-28"
     }
   ]
 }
