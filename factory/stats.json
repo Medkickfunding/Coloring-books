@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "books_per_week": 3,
   "publish_per_week": 2,
   "total_planned": 41,
   "standby": 12,
   "live": 2,
   "in_review": 0,
-  "ready_to_upload": 1,
-  "in_progress": 5,
+  "ready_to_upload": 0,
+  "in_progress": 6,
   "ideas": 33,
   "series": [
     {
@@ -39,8 +39,8 @@
       "total": 10,
       "live": 0,
       "in_review": 0,
-      "ready_to_upload": 1,
-      "in_progress": 1,
+      "ready_to_upload": 0,
+      "in_progress": 2,
       "ideas": 8
     },
     {
@@ -73,13 +73,15 @@
     }
   ],
   "behind": [
+    "Dinosaurs",
     "Things That Go",
     "Ocean Animals",
-    "Unicorns"
+    "Unicorns",
+    "Love Bugs Valentine"
   ],
   "next_due": {
-    "date": "2026-12-25",
-    "title": "Love Bugs Valentine"
+    "date": "2026-12-28",
+    "title": "Valentine Sweethearts"
   },
   "note": "Counts only. Copies sold and money are in the private sireenai-hub book/public/data/sales.json."
 }

@@ -42,6 +42,8 @@ Ages 4-8
 
 - Flat 2D kawaii cartoon: round faces, two matching dot eyes with a shine, a small smile, cheek blush in the lightest gray only.
 - The same style as the cover art, so the cover looks like a colored page from the book.
+- Faces: big head, huge round eyes with a big pupil and a small white shine, a happy smile (see reference_face_deinonychus.png). Never two-dot eyes.
+- Correct limb count, written into each picture's prompt ("standing on four sturdy legs" or "two legs and two small arms, one on each side").
 - Whole subject inside the picture with white space on all sides. The subject fills about 70 to 80 percent of the art box.
 - All outlines closed. No solid black, no gray fills, no shading, no letters or numbers in the art.
 - Correct body parts and counts for the kind of animal, dinosaur or vehicle.

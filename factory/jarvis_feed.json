@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "goal": 48,
   "books_per_week": 3,
   "live": 2,
   "in_review": 0,
   "uploaded": 0,
-  "done": 3,
+  "done": 2,
   "waiting_for_upload": [],
   "in_progress": [
     {
@@ -27,8 +27,8 @@
       "week": "2026-12-21"
     }
   ],
-  "weeks_left": 15,
-  "finish_by": "2027-04-09",
+  "weeks_left": 16,
+  "finish_by": "2027-04-17",
   "niches": [
     {
       "id": "toddler",
@@ -111,7 +111,7 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "awaiting_approval",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -228,11 +228,11 @@
       "role": "Boss. Watches the whole chain and WhatsApps Sadik when a book is in Drive and ready for him to upload.",
       "runs": "Mo's hourly check (jarvis-project)",
       "schedule": "Mo's hourly check",
-      "status": "needs_you",
-      "doing": "Dinosaurs is ready for you to upload",
-      "book": "dinosaurs",
+      "status": "idle",
+      "doing": "Watching the chain; nothing waits for you",
+      "book": "",
       "last_run": "",
-      "current_job": "Dinosaurs (awaiting_approval)",
+      "current_job": "idle",
       "boss": true
     },
     {
@@ -282,9 +282,9 @@
       "schedule": "Mon to Sat 6 AM",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "things-that-go",
+      "book": "dinosaurs",
       "last_run": "2026-12-24T18:02:10Z",
-      "current_job": "Things That Go (rejected) and 4 more",
+      "current_job": "Dinosaurs (rejected) and 5 more",
       "boss": false
     },
     {

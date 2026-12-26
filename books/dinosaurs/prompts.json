@@ -1,7 +1,7 @@
 {
   "book": "dinosaurs",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "negative": "dot eyes, tiny eyes, small eyes, missing pupils, extra legs, missing legs, three legs, extra arms, two hands on one side, scribbled feathers, sketchy lines, crude, childish scribble, gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "redraw": true,
@@ -9,112 +9,132 @@
     {
       "key": "baryonyx",
       "name": "baryonyx",
-      "prompt": "A cute friendly cartoon a friendly baryonyx dinosaur with a long snout standing by a river, legs left white, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby baryonyx dinosaur with a long crocodile-like snout, standing on two strong legs with two small arms, one arm on each side, beside a small river, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "pachyrhinosaurus",
       "name": "pachyrhinosaurus",
-      "prompt": "A cute friendly cartoon a friendly pachyrhinosaurus dinosaur with a bumpy nose and frill, two small leafy trees drawn as outlines only, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby pachyrhinosaurus dinosaur with a big bony bump on its nose and a small frill, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "argentinosaurus",
       "name": "argentinosaurus",
-      "prompt": "A cute friendly cartoon a huge friendly long-necked argentinosaurus dinosaur, legs and tree trunk left white, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby argentinosaurus, a huge long-necked dinosaur with a long tail, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "triceratops",
       "name": "triceratops",
-      "prompt": "A cute friendly cartoon a friendly triceratops dinosaur with three horns and a frill, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby triceratops dinosaur with exactly three horns (two long horns above the eyes and one small horn on the nose) and a round frill, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "edmontosaurus",
       "name": "edmontosaurus",
-      "prompt": "A cute friendly cartoon a friendly duck-billed edmontosaurus dinosaur walking on grass, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby edmontosaurus, a duck-billed dinosaur with a wide flat beak, standing on four sturdy legs, all four feet visible, on grass, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "gallimimus",
       "name": "gallimimus",
-      "prompt": "A cute friendly cartoon a friendly gallimimus dinosaur running like an ostrich, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby gallimimus dinosaur shaped like an ostrich with a long neck and a small beak, running on two long legs, two small arms, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "psittacosaurus",
       "name": "psittacosaurus",
-      "prompt": "A cute friendly cartoon a small friendly psittacosaurus dinosaur with a parrot beak, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby psittacosaurus dinosaur with a parrot-like beak, standing on two strong legs with two small arms, one arm on each side, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "coelophysis",
       "name": "coelophysis",
-      "prompt": "A cute friendly cartoon a slim friendly coelophysis dinosaur running, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby coelophysis, a slim little dinosaur with a long neck and long tail, standing on two strong legs with two small arms, one arm on each side, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "pachycephalosaurus",
       "name": "pachycephalosaurus",
-      "prompt": "A cute friendly cartoon a friendly pachycephalosaurus dinosaur with a round dome head, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby pachycephalosaurus dinosaur with a thick round dome on top of its head, standing on two strong legs with two small arms, one arm on each side, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "saurolophus",
       "name": "saurolophus",
-      "prompt": "A cute friendly cartoon a friendly saurolophus dinosaur with a pointed crest on its head, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby saurolophus dinosaur with one pointed spike crest on the back of its head, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "amargasaurus",
       "name": "amargasaurus",
-      "prompt": "A cute friendly cartoon a friendly amargasaurus dinosaur with two rows of spines along its neck, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby amargasaurus, a long-necked dinosaur with two rows of tall spines along its neck, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "corythosaurus",
       "name": "corythosaurus",
-      "prompt": "A cute friendly cartoon a friendly corythosaurus dinosaur with a round helmet crest, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby corythosaurus dinosaur with a round helmet-shaped crest on its head, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "dilophosaurus",
       "name": "dilophosaurus",
-      "prompt": "A cute friendly cartoon a friendly dilophosaurus dinosaur with two crests on its head, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby dilophosaurus dinosaur with two thin rounded crests side by side on top of its head, standing on two strong legs with two small arms, one arm on each side, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "parasaurolophus",
       "name": "parasaurolophus",
-      "prompt": "A cute friendly cartoon a friendly parasaurolophus dinosaur with a long tube crest, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby parasaurolophus dinosaur with one long curved tube crest going back from its head, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "styracosaurus",
       "name": "styracosaurus",
-      "prompt": "A cute friendly cartoon a friendly styracosaurus dinosaur with long spikes around its frill, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby styracosaurus dinosaur with one nose horn and long spikes around its frill, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "therizinosaurus",
       "name": "therizinosaurus",
-      "prompt": "A cute friendly cartoon a friendly therizinosaurus dinosaur with long claws, standing upright, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby therizinosaurus dinosaur with a round belly and long gentle claws on its two arms, standing upright on two legs, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "archaeopteryx",
       "name": "archaeopteryx",
-      "prompt": "A cute friendly cartoon a friendly archaeopteryx with feathered wings folded, perched on a short branch, both wings fully inside the picture, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby archaeopteryx, a small feathered dinosaur bird with two wings made of a few big clean rounded feathers, two legs and a long feathered tail, perched on a short branch, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "maiasaura",
       "name": "maiasaura",
-      "prompt": "A cute friendly cartoon a friendly maiasaura mother dinosaur beside a nest of eggs, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute mother maiasaura dinosaur, standing on four sturdy legs, all four feet visible, beside a nest with three eggs, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "ichthyosaurus",
       "name": "ichthyosaurus",
-      "prompt": "A cute friendly cartoon a prehistoric ichthyosaurus sea reptile with a long narrow toothy snout, a big round eye, four flippers and a tall tail fin, swimming among bubbles, clearly a reptile and not a dolphin, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby ichthyosaurus, a sea reptile with a long narrow snout, four flippers and a tall tail fin, swimming among a few bubbles, no legs, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "compsognathus",
       "name": "compsognathus",
-      "prompt": "A cute friendly cartoon a small friendly compsognathus dinosaur the size of a chicken, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby compsognathus, a small chicken-sized dinosaur, standing on two strong legs with two small arms, one arm on each side, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "lambeosaurus",
       "name": "lambeosaurus",
-      "prompt": "A cute friendly cartoon a friendly lambeosaurus dinosaur with a hatchet-shaped crest, belly and legs left white, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby lambeosaurus dinosaur with a hatchet-shaped crest on its head, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "stegosaurus",
       "name": "stegosaurus",
-      "prompt": "A cute friendly cartoon a friendly stegosaurus with plates on its back and tail spikes, belly and legs left white, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole body from head to tail and all feet visible, not a close-up"
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby stegosaurus dinosaur with a row of big plates on its back and four spikes on its tail, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
+    },
+    {
+      "key": "carnotaurus",
+      "name": "carnotaurus",
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby carnotaurus dinosaur with two short horns above its eyes, standing on two strong legs with two small arms, one arm on each side, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
+    },
+    {
+      "key": "velociraptor",
+      "name": "velociraptor",
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby velociraptor dinosaur, standing on two strong legs with two small arms, one arm on each side, running, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
+    },
+    {
+      "key": "giganotosaurus",
+      "name": "giganotosaurus",
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby giganotosaurus dinosaur, standing on two strong legs with two small arms, one arm on each side, next to one small palm tree, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
+    },
+    {
+      "key": "protoceratops",
+      "name": "protoceratops",
+      "prompt": "Children's coloring book page, black and white line art only. A single cute baby protoceratops dinosaur with a small frill and a parrot beak, standing on four sturdy legs, all four feet visible, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole body from head to tail and every foot visible. Pure white background, flat vector style, polished professional illustration."
     }
   ],
   "cover_art": {

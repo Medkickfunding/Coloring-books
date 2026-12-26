@@ -1,259 +1,259 @@
 {
   "book": "valentine-animals",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "negative": "dot eyes, tiny eyes, small eyes, missing pupils, extra legs, missing legs, three legs, extra arms, two hands on one side, scribbled feathers, sketchy lines, crude, childish scribble, gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "pictures": [
     {
       "key": "puppy",
       "name": "Puppy with a Heart",
-      "prompt": "A cute friendly cartoon a cute Puppy with a Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Puppy with a Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "kitten",
       "name": "Kitten with a Card",
-      "prompt": "A cute friendly cartoon a cute Kitten with a Card, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Kitten with a Card, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "bunny",
       "name": "Bunny with a Rose",
-      "prompt": "A cute friendly cartoon a cute Bunny with a Rose, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Bunny with a Rose, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "bear",
       "name": "Teddy Bear Hug",
-      "prompt": "A cute friendly cartoon a cute Teddy Bear Hug, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Teddy Bear Hug, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "panda",
       "name": "Panda with Balloons",
-      "prompt": "A cute friendly cartoon a cute Panda with Balloons, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Panda with Balloons, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "owl",
       "name": "Owl with Hearts",
-      "prompt": "A cute friendly cartoon a cute Owl with Hearts, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Owl with Hearts, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "penguin",
       "name": "Penguin Pair",
-      "prompt": "A cute friendly cartoon a cute Penguin Pair, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Penguin Pair, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "otter",
       "name": "Otters Holding Hands",
-      "prompt": "A cute friendly cartoon a cute Otters Holding Hands, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Otters Holding Hands, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "ladybug",
       "name": "Ladybug Love Bug",
-      "prompt": "A cute friendly cartoon a cute Ladybug Love Bug, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Ladybug Love Bug, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "bee",
       "name": "Bee Mine Bee",
-      "prompt": "A cute friendly cartoon a cute Bee Mine Bee, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Bee Mine Bee, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "butterfly",
       "name": "Butterfly with Heart Wings",
-      "prompt": "A cute friendly cartoon a cute Butterfly with Heart Wings, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Butterfly with Heart Wings, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "elephant",
       "name": "Elephant with a Heart Balloon",
-      "prompt": "A cute friendly cartoon a cute Elephant with a Heart Balloon, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Elephant with a Heart Balloon, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "giraffe",
       "name": "Giraffe with a Bow",
-      "prompt": "A cute friendly cartoon a cute Giraffe with a Bow, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Giraffe with a Bow, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "lion",
       "name": "Lion with a Rose",
-      "prompt": "A cute friendly cartoon a cute Lion with a Rose, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Lion with a Rose, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "monkey",
       "name": "Monkey with a Banana Heart",
-      "prompt": "A cute friendly cartoon a cute Monkey with a Banana Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Monkey with a Banana Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "koala",
       "name": "Koala Cuddle",
-      "prompt": "A cute friendly cartoon a cute Koala Cuddle, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Koala Cuddle, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "sloth",
       "name": "Sloth with a Sign",
-      "prompt": "A cute friendly cartoon a cute Sloth with a Sign, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sloth with a Sign, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "fox",
       "name": "Fox with Flowers",
-      "prompt": "A cute friendly cartoon a cute Fox with Flowers, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Fox with Flowers, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "raccoon",
       "name": "Raccoon with Candy",
-      "prompt": "A cute friendly cartoon a cute Raccoon with Candy, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Raccoon with Candy, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "hedgehog",
       "name": "Hedgehog with a Heart",
-      "prompt": "A cute friendly cartoon a cute Hedgehog with a Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Hedgehog with a Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "mouse",
       "name": "Mouse with Cheese Heart",
-      "prompt": "A cute friendly cartoon a cute Mouse with Cheese Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Mouse with Cheese Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "frog",
       "name": "Frog Prince",
-      "prompt": "A cute friendly cartoon a cute Frog Prince, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Frog Prince, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "turtle",
       "name": "Turtle with a Letter",
-      "prompt": "A cute friendly cartoon a cute Turtle with a Letter, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Turtle with a Letter, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "duck",
       "name": "Duck with a Heart",
-      "prompt": "A cute friendly cartoon a cute Duck with a Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Duck with a Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "swan",
       "name": "Swan Pair",
-      "prompt": "A cute friendly cartoon a cute Swan Pair, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Swan Pair, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "lovebird",
       "name": "Lovebirds",
-      "prompt": "A cute friendly cartoon a cute Lovebirds, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Lovebirds, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "flamingo",
       "name": "Flamingo with a Bow",
-      "prompt": "A cute friendly cartoon a cute Flamingo with a Bow, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Flamingo with a Bow, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "dolphin",
       "name": "Dolphin with Hearts",
-      "prompt": "A cute friendly cartoon a cute Dolphin with Hearts, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Dolphin with Hearts, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "octopus",
       "name": "Octopus with Valentines",
-      "prompt": "A cute friendly cartoon a cute Octopus with Valentines, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Octopus with Valentines, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "whale",
       "name": "Whale with a Heart Spout",
-      "prompt": "A cute friendly cartoon a cute Whale with a Heart Spout, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Whale with a Heart Spout, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seal",
       "name": "Seal with a Rose",
-      "prompt": "A cute friendly cartoon a cute Seal with a Rose, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Seal with a Rose, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "pig",
       "name": "Piglet with a Cupcake",
-      "prompt": "A cute friendly cartoon a cute Piglet with a Cupcake, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Piglet with a Cupcake, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "cow",
       "name": "Cow with a Heart Spot",
-      "prompt": "A cute friendly cartoon a cute Cow with a Heart Spot, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Cow with a Heart Spot, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "lamb",
       "name": "Lamb with a Ribbon",
-      "prompt": "A cute friendly cartoon a cute Lamb with a Ribbon, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Lamb with a Ribbon, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "horse",
       "name": "Pony with Heart Ribbons",
-      "prompt": "A cute friendly cartoon a cute Pony with Heart Ribbons, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Pony with Heart Ribbons, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "chick",
       "name": "Chick in a Heart",
-      "prompt": "A cute friendly cartoon a cute Chick in a Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Chick in a Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "squirrel",
       "name": "Squirrel with an Acorn Heart",
-      "prompt": "A cute friendly cartoon a cute Squirrel with an Acorn Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Squirrel with an Acorn Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "deer",
       "name": "Fawn with Flowers",
-      "prompt": "A cute friendly cartoon a cute Fawn with Flowers, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Fawn with Flowers, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "dog",
       "name": "Dog with a Bone Heart",
-      "prompt": "A cute friendly cartoon a cute Dog with a Bone Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Dog with a Bone Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "cat",
       "name": "Cat in a Heart Box",
-      "prompt": "A cute friendly cartoon a cute Cat in a Heart Box, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Cat in a Heart Box, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "hamster",
       "name": "Hamster with Treats",
-      "prompt": "A cute friendly cartoon a cute Hamster with Treats, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Hamster with Treats, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "llama",
       "name": "Llama with a Heart",
-      "prompt": "A cute friendly cartoon a cute Llama with a Heart, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Llama with a Heart, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "tiger",
       "name": "Tiger Cub with a Balloon",
-      "prompt": "A cute friendly cartoon a cute Tiger Cub with a Balloon, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Tiger Cub with a Balloon, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "zebra",
       "name": "Zebra with Hearts",
-      "prompt": "A cute friendly cartoon a cute Zebra with Hearts, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Zebra with Hearts, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "hippo",
       "name": "Hippo with a Cake",
-      "prompt": "A cute friendly cartoon a cute Hippo with a Cake, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Hippo with a Cake, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "dinosaur",
       "name": "Baby Dino Valentine",
-      "prompt": "A cute friendly cartoon a cute Baby Dino Valentine, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Baby Dino Valentine, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "caterpillar",
       "name": "Caterpillar with Hearts",
-      "prompt": "A cute friendly cartoon a cute Caterpillar with Hearts, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Caterpillar with Hearts, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "snail",
       "name": "Snail with a Heart Shell",
-      "prompt": "A cute friendly cartoon a cute Snail with a Heart Shell, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Snail with a Heart Shell, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "parrot",
       "name": "Parrot with a Card",
-      "prompt": "A cute friendly cartoon a cute Parrot with a Card, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Parrot with a Card, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "puppies",
       "name": "Two Puppies Sharing",
-      "prompt": "A cute friendly cartoon a cute Two Puppies Sharing, little hearts around, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Two Puppies Sharing, little hearts around, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     }
   ],
   "cover_art": {

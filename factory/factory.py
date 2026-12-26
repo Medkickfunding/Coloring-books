@@ -42,14 +42,20 @@ LEGACY = {'dinosaurs', 'things-that-go'}  # older books: the run only redraws pa
 LEAD_WEEKS = 3          # start a seasonal book this many weeks before its live_by date
 
 # Picture rules come from skills/kids-coloring-interior-style and skills/coloring-page-checker.
-STYLE = ("A cute friendly cartoon {what}, drawn as simple black outline clip art: thick clean black lines, flat 2D, "
-         "no color, no shading, every shape left white inside, isolated on a plain white background, full body visible{extra}")
+STYLE = ("Children's coloring book page, black and white line art only. A single {what}, big head, huge round "
+         "eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large "
+         "and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for "
+         "coloring, no shading, no gray, no hatching, no solid black fills except the pupils{extra}. Pure white "
+         "background, flat vector style, polished professional illustration.")
+# Dec 25: Sadik rejected the clip-art prompt's pages as primitive (two-dot eyes, wrong leg counts, scribbled feathers).
+# This is the wording the first Dinosaurs pages were drawn with (the faces he likes, e.g. Deinonychus), plus the eyes
+# spelled out. Leg and arm counts go in each subject's text. isolate() cleans the frames this wording sometimes adds.
 # Dec 19: "children's coloring book ... wide white margin" made Qwen draw frames and patterned borders around most
 # pictures, so the style no longer says coloring, page or margin, and isolate() cleans up what still comes back.
 # Dec 18: the old style text ("kids coloring book page ... wheels and legs left white") made Qwen draw wheels on
 # dinosaurs, paper sheets, book mockups and sticker outlines. "wheels" is added to the negative for any picture
 # whose prompt does not ask for wheels (see images()).
-NEG = ('gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, '
+NEG = ('dot eyes, tiny eyes, small eyes, missing pupils, extra legs, missing legs, three legs, extra arms, two hands on one side, scribbled feathers, sketchy lines, crude, childish scribble, gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, '
        'sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, '
        'numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, '
        'broken lines, scary face')

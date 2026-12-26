@@ -1,259 +1,259 @@
 {
   "book": "ocean-animals",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "negative": "dot eyes, tiny eyes, small eyes, missing pupils, extra legs, missing legs, three legs, extra arms, two hands on one side, scribbled feathers, sketchy lines, crude, childish scribble, gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "pictures": [
     {
       "key": "dolphin",
       "name": "Dolphin",
-      "prompt": "A cute friendly cartoon a cute Dolphin swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Dolphin swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "bluewhale",
       "name": "Blue Whale",
-      "prompt": "A cute friendly cartoon a cute Blue Whale swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Blue Whale swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "octopus",
       "name": "Octopus",
-      "prompt": "A cute friendly cartoon a cute Octopus swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Octopus swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seaturtle",
       "name": "Sea Turtle",
-      "prompt": "A cute friendly cartoon a cute Sea Turtle swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Turtle swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "clownfish",
       "name": "Clownfish",
-      "prompt": "A cute friendly cartoon a cute Clownfish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Clownfish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seahorse",
       "name": "Seahorse",
-      "prompt": "A cute friendly cartoon a cute Seahorse swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Seahorse swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seastar",
       "name": "Sea Star",
-      "prompt": "A cute friendly cartoon a cute Sea Star swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Star swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "jellyfish",
       "name": "Jellyfish",
-      "prompt": "A cute friendly cartoon a cute Jellyfish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Jellyfish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "crab",
       "name": "Crab",
-      "prompt": "A cute friendly cartoon a cute Crab swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Crab swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "shark",
       "name": "Shark",
-      "prompt": "A cute friendly cartoon a cute Shark swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Shark swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "orca",
       "name": "Orca",
-      "prompt": "A cute friendly cartoon a cute Orca swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Orca swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seal",
       "name": "Seal",
-      "prompt": "A cute friendly cartoon a cute Seal swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Seal swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seaotter",
       "name": "Sea Otter",
-      "prompt": "A cute friendly cartoon a cute Sea Otter swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Otter swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "walrus",
       "name": "Walrus",
-      "prompt": "A cute friendly cartoon a cute Walrus swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Walrus swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "penguin",
       "name": "Penguin",
-      "prompt": "A cute friendly cartoon a cute Penguin swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Penguin swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "puffin",
       "name": "Puffin",
-      "prompt": "A cute friendly cartoon a cute Puffin swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Puffin swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "manatee",
       "name": "Manatee",
-      "prompt": "A cute friendly cartoon a cute Manatee swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Manatee swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "narwhal",
       "name": "Narwhal",
-      "prompt": "A cute friendly cartoon a cute Narwhal swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Narwhal swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "pufferfish",
       "name": "Pufferfish",
-      "prompt": "A cute friendly cartoon a cute Pufferfish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Pufferfish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "stingray",
       "name": "Stingray",
-      "prompt": "A cute friendly cartoon a cute Stingray swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Stingray swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "lobster",
       "name": "Lobster",
-      "prompt": "A cute friendly cartoon a cute Lobster swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Lobster swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "shrimp",
       "name": "Cleaner Shrimp",
-      "prompt": "A cute friendly cartoon a cute Cleaner Shrimp swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Cleaner Shrimp swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "squid",
       "name": "Giant Squid",
-      "prompt": "A cute friendly cartoon a cute Giant Squid swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Giant Squid swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "urchin",
       "name": "Sea Urchin",
-      "prompt": "A cute friendly cartoon a cute Sea Urchin swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Urchin swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "hermitcrab",
       "name": "Hermit Crab",
-      "prompt": "A cute friendly cartoon a cute Hermit Crab swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Hermit Crab swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "coral",
       "name": "Coral",
-      "prompt": "A cute friendly cartoon a cute Coral swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Coral swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "swordfish",
       "name": "Swordfish",
-      "prompt": "A cute friendly cartoon a cute Swordfish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Swordfish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "angelfish",
       "name": "Angelfish",
-      "prompt": "A cute friendly cartoon a cute Angelfish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Angelfish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "humpback",
       "name": "Humpback Whale",
-      "prompt": "A cute friendly cartoon a cute Humpback Whale swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Humpback Whale swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "sealion",
       "name": "Sea Lion",
-      "prompt": "A cute friendly cartoon a cute Sea Lion swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Lion swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "beluga",
       "name": "Beluga Whale",
-      "prompt": "A cute friendly cartoon a cute Beluga Whale swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Beluga Whale swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "hammerhead",
       "name": "Hammerhead Shark",
-      "prompt": "A cute friendly cartoon a cute Hammerhead Shark swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Hammerhead Shark swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "whaleshark",
       "name": "Whale Shark",
-      "prompt": "A cute friendly cartoon a cute Whale Shark swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Whale Shark swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "anglerfish",
       "name": "Anglerfish",
-      "prompt": "A cute friendly cartoon a cute Anglerfish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Anglerfish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seaslug",
       "name": "Sea Slug",
-      "prompt": "A cute friendly cartoon a cute Sea Slug swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Slug swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "mantaray",
       "name": "Manta Ray",
-      "prompt": "A cute friendly cartoon a cute Manta Ray swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Manta Ray swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "flyingfish",
       "name": "Flying Fish",
-      "prompt": "A cute friendly cartoon a cute Flying Fish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Flying Fish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "eel",
       "name": "Moray Eel",
-      "prompt": "A cute friendly cartoon a cute Moray Eel swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Moray Eel swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "parrotfish",
       "name": "Parrotfish",
-      "prompt": "A cute friendly cartoon a cute Parrotfish swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Parrotfish swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "pelican",
       "name": "Pelican",
-      "prompt": "A cute friendly cartoon a cute Pelican swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Pelican swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seagull",
       "name": "Seagull",
-      "prompt": "A cute friendly cartoon a cute Seagull swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Seagull swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "anemone",
       "name": "Sea Anemone",
-      "prompt": "A cute friendly cartoon a cute Sea Anemone swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Anemone swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "krill",
       "name": "Krill",
-      "prompt": "A cute friendly cartoon a cute Krill swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Krill swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "sanddollar",
       "name": "Sand Dollar",
-      "prompt": "A cute friendly cartoon a cute Sand Dollar swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sand Dollar swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seacucumber",
       "name": "Sea Cucumber",
-      "prompt": "A cute friendly cartoon a cute Sea Cucumber swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sea Cucumber swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "albatross",
       "name": "Albatross",
-      "prompt": "A cute friendly cartoon a cute Albatross swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Albatross swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "horseshoecrab",
       "name": "Horseshoe Crab",
-      "prompt": "A cute friendly cartoon a cute Horseshoe Crab swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Horseshoe Crab swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "mantisshrimp",
       "name": "Mantis Shrimp",
-      "prompt": "A cute friendly cartoon a cute Mantis Shrimp swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Mantis Shrimp swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "seadragon",
       "name": "Leafy Sea Dragon",
-      "prompt": "A cute friendly cartoon a cute Leafy Sea Dragon swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Leafy Sea Dragon swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "tuna",
       "name": "Tuna",
-      "prompt": "A cute friendly cartoon a cute Tuna swimming, simple bubbles and waves, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Tuna swimming, simple bubbles and waves, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     }
   ],
   "cover_art": {

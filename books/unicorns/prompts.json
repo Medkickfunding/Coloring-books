@@ -1,259 +1,259 @@
 {
   "book": "unicorns",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "negative": "dot eyes, tiny eyes, small eyes, missing pupils, extra legs, missing legs, three legs, extra arms, two hands on one side, scribbled feathers, sketchy lines, crude, childish scribble, gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "pictures": [
     {
       "key": "rainbow",
       "name": "Rainbow Unicorn",
-      "prompt": "A cute friendly cartoon a cute Rainbow Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Rainbow Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "baby",
       "name": "Baby Unicorn",
-      "prompt": "A cute friendly cartoon a cute Baby Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Baby Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "mermaid",
       "name": "Mermaid Unicorn",
-      "prompt": "A cute friendly cartoon a cute Mermaid Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Mermaid Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "caticorn",
       "name": "Caticorn",
-      "prompt": "A cute friendly cartoon a cute Caticorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Caticorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "llamacorn",
       "name": "Llamacorn",
-      "prompt": "A cute friendly cartoon a cute Llamacorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Llamacorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "cupcake",
       "name": "Cupcake Unicorn",
-      "prompt": "A cute friendly cartoon a cute Cupcake Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Cupcake Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "sleepy",
       "name": "Sleepy Unicorn",
-      "prompt": "A cute friendly cartoon a cute Sleepy Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Sleepy Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "princess",
       "name": "Princess Unicorn",
-      "prompt": "A cute friendly cartoon a cute Princess Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Princess Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "flying",
       "name": "Flying Unicorn",
-      "prompt": "A cute friendly cartoon a cute Flying Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Flying Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "reading",
       "name": "Bookworm Unicorn",
-      "prompt": "A cute friendly cartoon a cute Bookworm Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Bookworm Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "painting",
       "name": "Painter Unicorn",
-      "prompt": "A cute friendly cartoon a cute Painter Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Painter Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "skating",
       "name": "Roller Skating Unicorn",
-      "prompt": "A cute friendly cartoon a cute Roller Skating Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Roller Skating Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "surfing",
       "name": "Surfer Unicorn",
-      "prompt": "A cute friendly cartoon a cute Surfer Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Surfer Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "baking",
       "name": "Baker Unicorn",
-      "prompt": "A cute friendly cartoon a cute Baker Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Baker Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "tea",
       "name": "Tea Party Unicorn",
-      "prompt": "A cute friendly cartoon a cute Tea Party Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Tea Party Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "camping",
       "name": "Camping Unicorn",
-      "prompt": "A cute friendly cartoon a cute Camping Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Camping Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "picnic",
       "name": "Picnic Unicorn",
-      "prompt": "A cute friendly cartoon a cute Picnic Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Picnic Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "umbrella",
       "name": "Rainy Day Unicorn",
-      "prompt": "A cute friendly cartoon a cute Rainy Day Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Rainy Day Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "guitar",
       "name": "Rock Star Unicorn",
-      "prompt": "A cute friendly cartoon a cute Rock Star Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Rock Star Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "soccer",
       "name": "Soccer Unicorn",
-      "prompt": "A cute friendly cartoon a cute Soccer Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Soccer Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "chef",
       "name": "Chef Unicorn",
-      "prompt": "A cute friendly cartoon a cute Chef Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Chef Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "astronaut",
       "name": "Astronaut Unicorn",
-      "prompt": "A cute friendly cartoon a cute Astronaut Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Astronaut Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "doctor",
       "name": "Doctor Unicorn",
-      "prompt": "A cute friendly cartoon a cute Doctor Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Doctor Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "teacher",
       "name": "Teacher Unicorn",
-      "prompt": "A cute friendly cartoon a cute Teacher Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Teacher Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "balloon",
       "name": "Balloon Ride Unicorn",
-      "prompt": "A cute friendly cartoon a cute Balloon Ride Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Balloon Ride Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "swimming",
       "name": "Swimming Unicorn",
-      "prompt": "A cute friendly cartoon a cute Swimming Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Swimming Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "teddy",
       "name": "Unicorn and Teddy",
-      "prompt": "A cute friendly cartoon a cute Unicorn and Teddy, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Unicorn and Teddy, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "puppy",
       "name": "Unicorn and Puppy",
-      "prompt": "A cute friendly cartoon a cute Unicorn and Puppy, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Unicorn and Puppy, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "bunny",
       "name": "Unicorn and Bunny",
-      "prompt": "A cute friendly cartoon a cute Unicorn and Bunny, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Unicorn and Bunny, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "birthday",
       "name": "Birthday Unicorn",
-      "prompt": "A cute friendly cartoon a cute Birthday Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Birthday Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "icecream",
       "name": "Ice Cream Unicorn",
-      "prompt": "A cute friendly cartoon a cute Ice Cream Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Ice Cream Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "donut",
       "name": "Donut Unicorn",
-      "prompt": "A cute friendly cartoon a cute Donut Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Donut Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "castle",
       "name": "Castle Unicorn",
-      "prompt": "A cute friendly cartoon a cute Castle Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Castle Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "moon",
       "name": "Moon Unicorn",
-      "prompt": "A cute friendly cartoon a cute Moon Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Moon Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "star",
       "name": "Star Unicorn",
-      "prompt": "A cute friendly cartoon a cute Star Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Star Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "flower",
       "name": "Flower Unicorn",
-      "prompt": "A cute friendly cartoon a cute Flower Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Flower Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "butterfly",
       "name": "Butterfly Unicorn",
-      "prompt": "A cute friendly cartoon a cute Butterfly Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Butterfly Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "snow",
       "name": "Snowy Unicorn",
-      "prompt": "A cute friendly cartoon a cute Snowy Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Snowy Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "beach",
       "name": "Beach Unicorn",
-      "prompt": "A cute friendly cartoon a cute Beach Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Beach Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "ballerina",
       "name": "Ballerina Unicorn",
-      "prompt": "A cute friendly cartoon a cute Ballerina Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Ballerina Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "pajama",
       "name": "Pajama Unicorn",
-      "prompt": "A cute friendly cartoon a cute Pajama Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Pajama Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "gardener",
       "name": "Gardener Unicorn",
-      "prompt": "A cute friendly cartoon a cute Gardener Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Gardener Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "pirate",
       "name": "Pirate Unicorn",
-      "prompt": "A cute friendly cartoon a cute Pirate Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Pirate Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "superhero",
       "name": "Super Unicorn",
-      "prompt": "A cute friendly cartoon a cute Super Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Super Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "bike",
       "name": "Bike Riding Unicorn",
-      "prompt": "A cute friendly cartoon a cute Bike Riding Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Bike Riding Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "kite",
       "name": "Kite Flying Unicorn",
-      "prompt": "A cute friendly cartoon a cute Kite Flying Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Kite Flying Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "heart",
       "name": "Heart Unicorn",
-      "prompt": "A cute friendly cartoon a cute Heart Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Heart Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "family",
       "name": "Unicorn Family",
-      "prompt": "A cute friendly cartoon a cute Unicorn Family, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Unicorn Family, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "dragon",
       "name": "Unicorn and Baby Dragon",
-      "prompt": "A cute friendly cartoon a cute Unicorn and Baby Dragon, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Unicorn and Baby Dragon, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "magic",
       "name": "Magic Wand Unicorn",
-      "prompt": "A cute friendly cartoon a cute Magic Wand Unicorn, simple stars and clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, simple scene with a ground line and one or two background items, small stars and hearts in the sky"
+      "prompt": "Children's coloring book page, black and white line art only. A single a cute Magic Wand Unicorn, simple stars and clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, simple scene with a ground line and one or two background items, small stars and hearts in the sky. Pure white background, flat vector style, polished professional illustration."
     }
   ],
   "cover_art": {

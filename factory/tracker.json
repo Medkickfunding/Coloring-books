@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "stages": [
     "idea",
     "planned",
@@ -73,14 +73,14 @@
       "title": "Dinosaurs",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "awaiting_approval",
+      "stage": "rejected",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "Checked Dec 25 page by page; page 19 Dilophosaurus looks off, can be redrawn on request",
+      "notes": "Dec 25 his review: primitive drawings, dot eyes, wrong leg/arm counts. 26 pages redraw with the original face prompt",
       "history": [
         {
           "date": "2026-11-30",
@@ -151,6 +151,11 @@
           "date": "2026-12-25",
           "stage": "awaiting_approval",
           "by": "saver"
+        },
+        {
+          "date": "2026-12-26",
+          "stage": "rejected",
+          "by": "sadik"
         }
       ],
       "publish_date": "2026-12-16",

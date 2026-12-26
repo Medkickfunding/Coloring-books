@@ -57,6 +57,19 @@ Colorable
 - No gray, screentone or black background.
 - No letters, numbers or badges inside the art (a stray "4-7" on the Train page is a fail).
 
+## Faces and drawing quality (his Dec 25 review of Dinosaurs)
+
+He rejected a whole book as "primitive". Every page must pass all of these, by eye, at full size:
+- Eyes: big round eyes with a large pupil and a small white shine in each eye, like the Deinonychus page
+  (skills/kids-coloring-interior-style/reference_face_deinonychus.png). Two plain dots for eyes is a fail.
+- A clear happy mouth. A face with only dots and a line is a fail.
+- Count every limb. A four-legged dinosaur or animal shows four legs and four feet; a two-legged one shows two legs
+  and two arms, one arm on each side. Three legs, a fifth foot, or two hands on one side is a fail.
+- Feathers, scales, frills and plates are a few clean rounded shapes, never scribbles or hairy strokes.
+- Smooth, even, thick outlines. Wobbly, sketchy, blobby or lumpy shapes, or a body that reads as a blob, is a fail.
+- It looks like a page from a book a parent would pay $9.99 for. If it looks like a quick doodle, it fails.
+- The whole book is held to the same face style as its best page; one page drawn in a different style is a fail.
+
 ## Book pages and covers
 
 - Page number sits above the copyright line.

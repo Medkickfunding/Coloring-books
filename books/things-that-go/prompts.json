@@ -1,7 +1,7 @@
 {
   "book": "things-that-go",
   "space": "mcp-tools/Qwen-Image",
-  "negative": "gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
+  "negative": "dot eyes, tiny eyes, small eyes, missing pupils, extra legs, missing legs, three legs, extra arms, two hands on one side, scribbled feathers, sketchy lines, crude, childish scribble, gray, grey background, shading, shadow, gray fill, color, screentone, solid black fill, black background, sticker, white halo outline, border, frame, paper sheet, book, page mockup, photo, 3D render, text, letters, numbers, watermark, silhouette, cropped, cut off, extra limbs, missing legs, extra eyes, uneven eyes, broken lines, scary face",
   "aspect_ratio": "1:1",
   "steps": 16,
   "redraw": true,
@@ -9,62 +9,62 @@
     {
       "key": "firetruck",
       "name": "firetruck",
-      "prompt": "A cute friendly cartoon a fire truck with a ladder, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a fire truck with a ladder, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "hotairballoon",
       "name": "hotairballoon",
-      "prompt": "A cute friendly cartoon a hot air balloon with wide stripes left white, basket underneath, a few clouds, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a hot air balloon with wide stripes left white, basket underneath, a few clouds, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "monstertruck",
       "name": "monstertruck",
-      "prompt": "A cute friendly cartoon a monster truck with giant tires on a small hill, hill and tires left white, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a monster truck with giant tires on a small hill, hill and tires left white, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "motorcycle",
       "name": "motorcycle",
-      "prompt": "A cute friendly cartoon a motorcycle, both tires left white with simple spokes, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a motorcycle, both tires left white with simple spokes, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "trolley",
       "name": "trolley",
-      "prompt": "A cute friendly cartoon a trolley car on rails, two small round trees drawn as outlines only, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a trolley car on rails, two small round trees drawn as outlines only, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "subway",
       "name": "subway",
-      "prompt": "A cute friendly cartoon a subway train coming out of a tunnel, windows and tunnel left white, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a subway train coming out of a tunnel, windows and tunnel left white, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "train",
       "name": "train",
-      "prompt": "A cute friendly cartoon a train engine with a puff of smoke, plain sky with nothing written in it, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a train engine with a puff of smoke, plain sky with nothing written in it, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "taxi",
       "name": "taxi",
-      "prompt": "A cute friendly cartoon one taxi car parked on a street, one small building behind it, the whole car inside the picture, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single one taxi car parked on a street, one small building behind it, the whole car inside the picture, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "towtruck",
       "name": "towtruck",
-      "prompt": "A cute friendly cartoon a tow truck pulling a small car, bold dark outlines, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a tow truck pulling a small car, bold dark outlines, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "combine",
       "name": "combine",
-      "prompt": "A cute friendly cartoon a combine harvester in a field, the whole machine inside the picture, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a combine harvester in a field, the whole machine inside the picture, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "ambulance",
       "name": "ambulance",
-      "prompt": "A cute friendly cartoon an ambulance, the whole vehicle inside the picture, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single an ambulance, the whole vehicle inside the picture, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     },
     {
       "key": "canoe",
       "name": "canoe",
-      "prompt": "A cute friendly cartoon a canoe on a small pond, the water drawn as a closed round pond shape with white space around it, drawn as simple black outline clip art: thick clean black lines, flat 2D, no color, no shading, every shape left white inside, isolated on a plain white background, full body visible, the whole vehicle visible, wheels drawn as white circles with black outlines"
+      "prompt": "Children's coloring book page, black and white line art only. A single a canoe on a small pond, the water drawn as a closed round pond shape with white space around it, big head, huge round eyes with big pupils and a small white shine in each eye, a happy smiling mouth, chubby simple body, large and centered. Very thick bold clean smooth black outlines, big simple shapes, large open white areas for coloring, no shading, no gray, no hatching, no solid black fills except the pupils, the whole vehicle visible, wheels drawn as white circles with black outlines. Pure white background, flat vector style, polished professional illustration."
     }
   ],
   "cover_art": {
