@@ -44,18 +44,21 @@ DINO = {
     'protoceratops': 'cute baby protoceratops dinosaur with a small frill and a parrot beak, standing on four sturdy legs, all four feet visible',
 }
 VEH = {
-    'firetruck': 'a fire truck with a ladder',
     'hotairballoon': 'a hot air balloon with wide stripes left white, basket underneath, a few clouds',
     'monstertruck': 'a monster truck with giant tires on a small hill, hill and tires left white',
-    'motorcycle': 'a motorcycle, both tires left white with simple spokes',
-    'trolley': 'a trolley car on rails, two small round trees drawn as outlines only',
-    'subway': 'a subway train coming out of a tunnel, windows and tunnel left white',
-    'train': 'a train engine with a puff of smoke, plain sky with nothing written in it',
-    'taxi': 'one taxi car parked on a street, one small building behind it, the whole car inside the picture',
-    'towtruck': 'a tow truck pulling a small car, bold dark outlines',
-    'combine': 'a combine harvester in a field, the whole machine inside the picture',
-    'ambulance': 'an ambulance, the whole vehicle inside the picture',
-    'canoe': 'a canoe on a small pond, the water drawn as a closed round pond shape with white space around it',
+    'firetruck': 'cute fire truck with a ladder and a happy face, round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a simple road drawn as two smooth lines under the wheels',
+    'train': 'cute train engine with a happy face and a puff of smoke, on train tracks drawn as two rails with ties, round wheels as full circles',
+    'ambulance': 'cute ambulance with a happy face and a cross on its side, round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a simple road drawn as two smooth lines under the wheels',
+    'taxi': 'cute taxi car with a TAXI sign on the roof and a happy face, round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a simple road drawn as two smooth lines under the wheels, one small building behind it',
+    'motorcycle': 'cute motorcycle with a happy face and a cute smiling cartoon rider wearing a round helmet with big round eyes with a shine and a happy smile, drawn in the same friendly style as the vehicle sitting on it, two round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a simple road drawn as two smooth lines under the wheels',
+    'subway': 'cute subway train with a happy face coming out of a tunnel, on train tracks drawn as two rails, round wheels as full circles',
+    'trolley': 'cute trolley car with a happy face on rails in a street, round wheels as full circles, a pole up to an overhead wire, two small round trees',
+    'towtruck': 'cute tow truck with a happy face pulling a small car, round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a simple road drawn as two smooth lines under the wheels',
+    'canoe': 'cute canoe with a happy face on a small pond, the water drawn as a few smooth wave lines, a paddle resting across it',
+    'combine': 'cute combine harvester with a happy face in a wheat field, big round wheels as full circles, a ground line of soil and wheat',
+    'forklift': 'cute forklift with a happy face lifting a box on its forks, a cute smiling cartoon driver with big round eyes with a shine and a happy smile, drawn in the same friendly style as the vehicle sitting in the seat, round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a warehouse floor drawn as a ground line',
+    'mailtruck': 'cute mail truck with a happy face and an envelope on its side, round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a simple road drawn as two smooth lines under the wheels, a small mailbox on a post beside the road',
+    'bicycle': 'a cute smiling cartoon little boy wearing a round helmet, showing two small front teeth when he smiles with big round eyes with a shine and a happy smile, drawn in the same friendly style as the vehicle riding a bicycle, two round wheels drawn as full perfect circles with a white hub, the bottom of each wheel touching the ground line, on a park path drawn as a ground line',
 }
 LISTS = {'dinosaurs': (DINO, 'books/dino'), 'things-that-go': (VEH, 'books/veh')}
 
@@ -65,7 +68,7 @@ def prompts(key):
     d = os.path.join(F.BOOKS, key)
     pics = []
     for k, what in subjects.items():
-        extra = ', ' + WHOLE if key == 'dinosaurs' else ', the whole vehicle visible, wheels drawn as white circles with black outlines'
+        extra = ', ' + WHOLE if key == 'dinosaurs' else ', the whole vehicle visible with the ground under it'
         pics.append({'key': k, 'name': k, 'prompt': F.STYLE.format(what=what, extra=extra)})
     # The run always adds the cover art job; point it at a file that already exists so nothing is drawn for it.
     os.makedirs(os.path.join(d, 'cover_art'), exist_ok=True)

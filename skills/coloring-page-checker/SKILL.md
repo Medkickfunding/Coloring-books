@@ -70,6 +70,13 @@ He rejected a whole book as "primitive". Every page must pass all of these, by e
 - It looks like a page from a book a parent would pay $9.99 for. If it looks like a quick doodle, it fails.
 - The whole book is held to the same face style as its best page; one page drawn in a different style is a fail.
 
+- People (drivers, riders, kids) are drawn like the driver on the Things That Go Car page: a cute, friendly cartoon
+  person with big shiny eyes and a happy smile. A stiff, faceless or mannequin-like figure is a fail. A smiling kid
+  shows two small front teeth, never one.
+- Wheels are full round circles with a white hub, sitting on the ground. Oval, flat-bottomed or dented wheels fail.
+- Every vehicle stands on something: a road, rails, a floor, a path, water or a field drawn as a ground line. A vehicle
+  floating on white is a fail (his Dec 25 notes: Forklift, Mail Truck and every page without ground).
+
 ## Book pages and covers
 
 - Page number sits above the copyright line.

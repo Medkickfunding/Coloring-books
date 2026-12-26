@@ -176,7 +176,7 @@
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "redo: motorcycle, subway, trolley, towtruck, canoe (blob, blank, frame only, odd shapes)",
+      "notes": "Dec 25 his notes: cute people like the Car driver, round wheels, ground under every vehicle, two front teeth; 13 pages redraw",
       "history": [
         {
           "date": "2026-11-30",
@@ -202,6 +202,11 @@
           "date": "2026-12-25",
           "stage": "rejected",
           "by": "checker"
+        },
+        {
+          "date": "2026-12-26",
+          "stage": "rejected",
+          "by": "sadik"
         }
       ],
       "publish_date": "2026-12-18",

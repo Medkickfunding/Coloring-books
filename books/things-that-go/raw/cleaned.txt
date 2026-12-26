@@ -1,7 +1,2 @@
-firetruck
 hotairballoon
 monstertruck
-train
-taxi
-combine
-ambulance
