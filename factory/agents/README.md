@@ -59,3 +59,10 @@ Sales and money are never written here: they go to the private repo sireenai-hub
 Mark an agent as stuck with `python3 factory/factory.py agent artist "Waiting for ..."`, clear it with an empty reason.
 
 Drive: AI business (id 1usudYn-tGUmSPTZ-u_PabnVUg7M0H80f) > Books (id 1kOpZV0Jxt1lTD_f5mJYfiIGGIELqaFd3) > one folder per book.
+
+## For Mo (master agent)
+The schedule lives in factory/calendar.json (raw: https://raw.githubusercontent.com/Medkickfunding/Coloring-books/main/factory/calendar.json).
+Each entry in `books`: `build` = the day the factory draws it, `review` = Sadik's review day, `date` = his KDP upload day,
+`plan` = publish or standby (standby books are built and checked, then wait for a week with a free upload slot).
+Where a book stands right now: factory/tracker.json `stage` (rejected = being redrawn, awaiting_approval = waiting for his review).
+Written feedback for each draft: books/KEY/feedback.md.

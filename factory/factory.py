@@ -818,6 +818,8 @@ def mark_standby(rows):
             spare = [r for r in wk if not r.get('season')]
             if spare:
                 spare[-1]['plan'] = 'standby'
+            elif len(wk) > 2:
+                wk[-1]['plan'] = 'standby'  # all seasonal: still only 2 uploads a week
     return rows
 
 
@@ -874,6 +876,12 @@ def calendar(a):
         rows.append({'date': str(d), 'day': d.strftime('%a'), 'key': s['key'], 'title': s['title'], 'niche': n['id'],
                      'niche_name': n['name'], 'season': s.get('season', ''), 'live_by': s.get('live_by', ''), 'stage': 'idea'})
     mark_standby(rows)
+    for r in rows:
+        d = dt.date.fromisoformat(r['date'])
+        b = d - dt.timedelta(days=4)
+        if b.weekday() == 6:
+            b -= dt.timedelta(days=1)
+        r['build'], r['review'] = str(b), str(d - dt.timedelta(days=1))  # factory draws; Sadik reviews; date = KDP upload
     cal = {'made': str(today()), 'start': str(start), 'weeks': a.weeks, 'publish_days': 'Mon, Wed, Fri',
            'publish_per_week': 2, 'books': rows}
     if a.dry_run:
