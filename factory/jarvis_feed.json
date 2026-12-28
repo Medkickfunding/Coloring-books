@@ -1,15 +1,19 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "goal": 48,
   "books_per_week": 3,
   "live": 2,
   "in_review": 0,
   "uploaded": 0,
-  "done": 3,
+  "done": 4,
   "waiting_for_upload": [
     {
       "key": "dinosaurs",
       "title": "Dinosaurs"
+    },
+    {
+      "key": "things-that-go",
+      "title": "Things That Go"
     }
   ],
   "in_progress": [
@@ -33,7 +37,7 @@
     }
   ],
   "weeks_left": 15,
-  "finish_by": "2027-04-10",
+  "finish_by": "2027-04-12",
   "niches": [
     {
       "id": "toddler",
@@ -135,7 +139,7 @@
       "title": "Things That Go",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "rejected",
+      "stage": "packaged",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -287,9 +291,9 @@
       "schedule": "Mon to Sat 6 AM",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "things-that-go",
-      "last_run": "2026-12-26T17:00:11Z",
-      "current_job": "Things That Go (rejected) and 4 more",
+      "book": "ocean-animals",
+      "last_run": "2026-12-28T21:26:08Z",
+      "current_job": "Ocean Animals (rejected) and 3 more",
       "boss": false
     },
     {
@@ -314,7 +318,7 @@
       "status": "idle",
       "doing": "Nothing to do right now",
       "book": "",
-      "last_run": "2026-12-26T17:01:04Z",
+      "last_run": "2026-12-28T21:29:27Z",
       "current_job": "idle",
       "boss": false
     },
@@ -325,10 +329,10 @@
       "runs": "Book checker routine, daily 1 PM",
       "schedule": "Mon to Sat 1 PM",
       "status": "working",
-      "doing": "Checking every page of Dinosaurs",
+      "doing": "Checking every page of Dinosaurs and 1 more",
       "book": "dinosaurs",
       "last_run": "2026-12-25T00:15:51Z",
-      "current_job": "Dinosaurs (packaged)",
+      "current_job": "Dinosaurs (packaged) and 1 more",
       "boss": false
     },
     {

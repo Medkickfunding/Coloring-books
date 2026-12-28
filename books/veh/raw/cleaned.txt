@@ -1,8 +1,11 @@
 ambulance
+bicycle
 canoe
 combine
 firetruck
+forklift
 hotairballoon
+mailtruck
 monstertruck
 motorcycle
 subway

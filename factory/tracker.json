@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "stages": [
     "idea",
     "planned",
@@ -179,14 +179,14 @@
       "title": "Things That Go",
       "niche": "dinos-trucks",
       "ages": "4-7",
-      "stage": "rejected",
+      "stage": "packaged",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
       "asin": "",
       "amazon_url": "",
       "planned_week": "",
-      "notes": "Dec 25 his notes: cute people like the Car driver, round wheels, ground under every vehicle, two front teeth; 13 pages redraw",
+      "notes": "Redrawn pages are in. Rebuild with factory/redraw.py apply, then Checker",
       "history": [
         {
           "date": "2026-11-30",
@@ -217,6 +217,16 @@
           "date": "2026-12-26",
           "stage": "rejected",
           "by": "sadik"
+        },
+        {
+          "date": "2026-12-28",
+          "stage": "built",
+          "by": "artist"
+        },
+        {
+          "date": "2026-12-28",
+          "stage": "packaged",
+          "by": "builder"
         }
       ],
       "publish_date": "2027-01-01",
