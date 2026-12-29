@@ -1,0 +1,16 @@
+dolphin
+bluewhale
+octopus
+seaturtle
+clownfish
+seastar
+jellyfish
+orca
+walrus
+pufferfish
+stingray
+lobster
+shrimp
+urchin
+coral
+swordfish
