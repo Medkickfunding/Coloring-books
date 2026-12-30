@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "goal": 48,
   "books_per_week": 3,
   "live": 2,
   "in_review": 0,
   "uploaded": 0,
-  "done": 4,
+  "done": 5,
   "waiting_for_upload": [
     {
       "key": "dinosaurs",
@@ -14,6 +14,10 @@
     {
       "key": "things-that-go",
       "title": "Things That Go"
+    },
+    {
+      "key": "ocean-animals",
+      "title": "Ocean Animals"
     }
   ],
   "in_progress": [
@@ -37,7 +41,7 @@
     }
   ],
   "weeks_left": 15,
-  "finish_by": "2027-04-12",
+  "finish_by": "2027-04-14",
   "niches": [
     {
       "id": "toddler",
@@ -158,7 +162,7 @@
       "title": "Ocean Animals",
       "niche": "animals",
       "ages": "4-8",
-      "stage": "rejected",
+      "stage": "packaged",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -291,9 +295,9 @@
       "schedule": "Mon to Sat 6 AM",
       "status": "waiting",
       "doing": "Waiting for the Hugging Face token on GitHub",
-      "book": "ocean-animals",
-      "last_run": "2026-12-28T21:26:08Z",
-      "current_job": "Ocean Animals (rejected) and 3 more",
+      "book": "unicorns",
+      "last_run": "2026-12-30T18:41:16Z",
+      "current_job": "Unicorns (planned) and 2 more",
       "boss": false
     },
     {
@@ -329,10 +333,10 @@
       "runs": "Book checker routine, daily 1 PM",
       "schedule": "Mon to Sat 1 PM",
       "status": "working",
-      "doing": "Checking every page of Dinosaurs and 1 more",
+      "doing": "Checking every page of Dinosaurs and 2 more",
       "book": "dinosaurs",
       "last_run": "2026-12-25T00:15:51Z",
-      "current_job": "Dinosaurs (packaged) and 1 more",
+      "current_job": "Dinosaurs (packaged) and 2 more",
       "boss": false
     },
     {

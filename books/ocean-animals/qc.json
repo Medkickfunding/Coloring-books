@@ -1,29 +1,6 @@
 {
-  "date": "2026-12-29",
-  "missing": [
-    "humpback",
-    "sealion",
-    "beluga",
-    "hammerhead",
-    "whaleshark",
-    "anglerfish",
-    "seaslug",
-    "mantaray",
-    "flyingfish",
-    "eel",
-    "parrotfish",
-    "pelican",
-    "seagull",
-    "anemone",
-    "krill",
-    "sanddollar",
-    "seacucumber",
-    "albatross",
-    "horseshoecrab",
-    "mantisshrimp",
-    "seadragon",
-    "tuna"
-  ],
+  "date": "2026-12-30",
+  "missing": [],
   "flagged": {
     "seaotter": [
       "frame or border",

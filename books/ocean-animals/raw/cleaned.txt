@@ -14,3 +14,17 @@ shrimp
 urchin
 coral
 swordfish
+sealion
+hammerhead
+whaleshark
+seaslug
+mantaray
+flyingfish
+eel
+parrotfish
+pelican
+anemone
+albatross
+mantisshrimp
+seadragon
+tuna

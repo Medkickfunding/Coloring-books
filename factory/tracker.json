@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "stages": [
     "idea",
     "planned",
@@ -238,7 +238,7 @@
       "title": "Ocean Animals",
       "niche": "animals",
       "ages": "4-8",
-      "stage": "rejected",
+      "stage": "packaged",
       "paperback": "not_uploaded",
       "kindle": "skip",
       "price": "$9.99",
@@ -273,6 +273,16 @@
           "date": "2026-12-26",
           "stage": "rejected",
           "by": "sadik"
+        },
+        {
+          "date": "2026-12-30",
+          "stage": "pictures",
+          "by": "artist"
+        },
+        {
+          "date": "2026-12-30",
+          "stage": "packaged",
+          "by": "packer"
         }
       ],
       "publish_date": "2027-01-04",
